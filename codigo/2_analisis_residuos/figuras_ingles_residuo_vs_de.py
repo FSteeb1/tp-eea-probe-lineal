@@ -1,8 +1,8 @@
-"""Residuo del probe contra la DE humana (valencia, capa 20, test). Figura del grupo, en inglés,
+"""Residuo del probe contra la DE humana (valencia, capa 20, test). Figura en inglés,
 con el mismo estilo que la presentación de resultados. No entrena nada: lee los errores de test
-que guardó sofiallav2.ipynb.
+que guardó 01_ridge_por_capa.ipynb.
 
-Entrada: carpeta de datos del grupo (variable de entorno GLASGOW_PILOTO; ver el README).
+Entrada: carpeta de datos (variable de entorno GLASGOW_PILOTO; ver el README).
 Salida: figuras/fig4_residual_vs_SD.{png,pdf}, dentro de esta carpeta.
 """
 import os
@@ -14,8 +14,8 @@ import matplotlib.pyplot as plt
 from scipy.stats import spearmanr
 
 RAIZ_REPO = Path(__file__).resolve().parents[2]
-GRUPO = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
-BASE = GRUPO / "resultados_completo" / "palabra_completa_ultimo_token" / "VAL" / "ridge"
+DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
+BASE = DATOS / "resultados_completo" / "palabra_completa_ultimo_token" / "VAL" / "ridge"
 OUT = Path(__file__).parent / "figuras"; OUT.mkdir(exist_ok=True)
 plt.rcParams.update({
     "font.family": "DejaVu Sans", "font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9.5,

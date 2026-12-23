@@ -1,6 +1,6 @@
 # %% [markdown]
 # # Residuos del probe vs. output del LLM
-# Usa los residuos YA calculados por sofiallav2.ipynb (sección 10): test set, mejor capa.
+# Usa los residuos YA calculados por 01_ridge_por_capa.ipynb (sección 10): test set, mejor capa.
 # No reentrena nada. Sirve igual en Colab (pegar como celdas) o local.
 #
 # Residuo = predicción del probe − humanos_M  (positivo: el probe sobreestima)
@@ -18,9 +18,9 @@ DIMENSION = "VAL"
 EXPERIMENTO = "palabra_completa_ultimo_token"
 CAPA = 20  # mejor capa (R² test 0,839) según ridge_r2_por_capa_VAL.csv
 
-# Carpeta de datos del grupo: variable de entorno GLASGOW_PILOTO (ver el README). Si no está
+# Carpeta de datos: variable de entorno GLASGOW_PILOTO (ver el README). Si no está
 # definida, se usa datos/glasgow_piloto del repo. Pegado como celdas en un notebook no existe
-# __file__: en ese caso se supone que se corre desde codigo/analisis_residuos/.
+# __file__: en ese caso se supone que se corre desde codigo/2_analisis_residuos/.
 try:
     RAIZ_REPO = Path(__file__).resolve().parents[2]
 except NameError:
@@ -28,7 +28,7 @@ except NameError:
 CARPETA = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
 
 ENTRADA = CARPETA / "resultados_completo" / EXPERIMENTO / DIMENSION   # tabla.csv con el output de Gemma
-RIDGE = ENTRADA / "ridge"                                             # errores de test que guardó sofiallav2
+RIDGE = ENTRADA / "ridge"                                             # errores de test que guardó 01_ridge_por_capa
 SALIDA = RIDGE / "residuos_vs_output"
 SALIDA.mkdir(parents=True, exist_ok=True)
 

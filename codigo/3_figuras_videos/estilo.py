@@ -11,9 +11,9 @@ from matplotlib.ticker import FuncFormatter
 RAIZ = Path(__file__).resolve().parents[2]              # raíz del repositorio
 RES = RAIZ / "resultados"                               # tablas agregadas incluidas en el repo
 A9 = RES / "palabra_completa_ultimo_token" / "analisis_9dim"
-# Datos por palabra y modelos .npz del grupo (no están en el repo): variable de entorno
+# Datos por palabra y modelos .npz: variable de entorno
 # GLASGOW_PILOTO (ver el README); por defecto, datos/glasgow_piloto dentro del repo.
-GRUPO = Path(os.environ.get("GLASGOW_PILOTO", RAIZ / "datos" / "glasgow_piloto")) / "resultados_completo"
+DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ / "datos" / "glasgow_piloto")) / "resultados_completo"
 SALIDA = RAIZ / "figuras"                               # acá quedan los PNG y PDF
 SALIDA.mkdir(parents=True, exist_ok=True)
 

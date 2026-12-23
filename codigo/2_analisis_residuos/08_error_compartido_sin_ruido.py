@@ -11,8 +11,8 @@ Covarianza parcial dado M:  a·b·Var(T)·Var(ε)/Var(M) + Cov(u, v).
 El primer término es lo esperado solo por el ruido; el segundo es lo que nos interesa.
 Var(ε) se estima con el promedio de DE²/N. Intervalos: bootstrap por palabras (2.000 réplicas).
 
-Uso: python error_compartido_ruido.py
-Entrada: errores de test por palabra y tabla.csv de cada propiedad, en la carpeta de datos del grupo
+Uso: python 08_error_compartido_sin_ruido.py
+Entrada: errores de test por palabra y tabla.csv de cada propiedad, en la carpeta de datos
          (variable de entorno GLASGOW_PILOTO; ver el README).
 Salida: resultados/palabra_completa_ultimo_token/analisis_9dim/error_compartido_ruido.csv
 """
@@ -24,8 +24,8 @@ import pandas as pd
 
 # ---------- Rutas ----------
 RAIZ_REPO = Path(__file__).resolve().parents[2]
-GRUPO = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
-RAIZ = GRUPO / "resultados_completo" / "palabra_completa_ultimo_token"      # datos por palabra (no están en el repo)
+DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
+RAIZ = DATOS / "resultados_completo" / "palabra_completa_ultimo_token"      # datos por palabra
 SALIDA = RAIZ_REPO / "resultados" / "palabra_completa_ultimo_token" / "analisis_9dim" / "error_compartido_ruido.csv"
 
 DIMS = ["VAL", "AROU", "DOM", "GEND", "CNC", "IMAG", "FAM", "SIZE", "AOA"]

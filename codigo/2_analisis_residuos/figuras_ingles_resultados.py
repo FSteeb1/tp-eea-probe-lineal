@@ -1,7 +1,7 @@
-"""Figuras del grupo para la presentación de resultados (en inglés, estilo publicación).
-Lee salidas ya producidas por sofiallav2.ipynb y residuos_vs_output.py; no entrena nada.
+"""Figuras en inglés de la presentación de resultados (en inglés, estilo publicación).
+Lee salidas ya producidas por 01_ridge_por_capa.ipynb y 03_h2_residuos_vs_respuesta_valencia.py; no entrena nada.
 
-Entrada: carpeta de datos del grupo (variable de entorno GLASGOW_PILOTO; ver el README).
+Entrada: carpeta de datos (variable de entorno GLASGOW_PILOTO; ver el README).
 Salida: figuras/fig1_r2_by_layer, fig2_abs_residual_vs_output y fig3_shared_error (.png y .pdf),
 dentro de esta carpeta.
 """
@@ -14,8 +14,8 @@ import matplotlib.pyplot as plt
 from scipy.stats import spearmanr, pearsonr
 
 RAIZ_REPO = Path(__file__).resolve().parents[2]
-GRUPO = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
-BASE = GRUPO / "resultados_completo" / "palabra_completa_ultimo_token" / "VAL" / "ridge"
+DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
+BASE = DATOS / "resultados_completo" / "palabra_completa_ultimo_token" / "VAL" / "ridge"
 OUT = Path(__file__).parent / "figuras"; OUT.mkdir(exist_ok=True)
 CAPA = 20                              # capa de mayor R² de test en valencia
 
@@ -63,7 +63,7 @@ ax.legend(loc="lower right", handlelength=1.6)
 ax.set_title("Linear decodability of valence across Gemma 3 4B layers", loc="left")
 save(fig, "fig1_r2_by_layer")
 
-# ---------- Datos para las figuras de residuos (tabla que arma residuos_vs_output.py) ----------
+# ---------- Datos para las figuras de residuos (tabla que arma 03_h2_residuos_vs_respuesta_valencia.py) ----------
 d = pd.read_csv(BASE / "residuos_vs_output" / "tabla_residuos_output.csv")
 n = len(d)
 ctrl = d[["M", "M2", "SD", "amb"]].to_numpy(float)     # controles: M, M², DE humana y ambigüedad

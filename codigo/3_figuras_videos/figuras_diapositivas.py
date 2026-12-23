@@ -7,7 +7,7 @@ de 1 a 3 capas y el R² de test cambia en 0,012 como mucho (tabla capa_por_cv_gl
 Uso: python figuras_diapositivas.py
 
 Casi todo sale de las tablas de resultados/ incluidas en el repo. Dos figuras necesitan además los
-datos del grupo (variable de entorno GLASGOW_PILOTO, ver el README): la curva de CV contra λ lee el
+datos (variable de entorno GLASGOW_PILOTO, ver el README): la curva de CV contra λ lee el
 modelo ridge_modelos_VAL.npz y la del residuo contra M lee los errores de test por palabra. Si esa
 carpeta no está, esas dos se saltean con un aviso.
 """
@@ -17,10 +17,10 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
 
-from estilo import (A9, GRUPO, RES, ORDEN, NOMBRES, INK, ACC, GRY, BLUE,
+from estilo import (A9, DATOS, RES, ORDEN, NOMBRES, INK, ACC, GRY, BLUE,
                     coma, eje_con_coma, guardar)
 
-GLASGOW = GRUPO / "palabra_completa_ultimo_token"           # datos del grupo: .npz y errores por palabra
+GLASGOW = DATOS / "palabra_completa_ultimo_token"           # datos: .npz y errores por palabra
 GLASGOW_RES = RES / "palabra_completa_ultimo_token"         # copia en el repo de los R² por capa
 BASE_R2 = RES / "significado_palabra" / "ridge" / "ridge_r2_por_capa.csv"
 # Un color fijo por propiedad, el mismo en todas las figuras
@@ -30,7 +30,7 @@ P_GLASGOW, P_BASE = "prompt de Glasgow", "prompt base"
 
 
 def r2_glasgow(dim):
-    """R² de train, CV y test por capa de una propiedad (prompt de Glasgow), como lo guardó sofiallav2."""
+    """R² de train, CV y test por capa de una propiedad (prompt de Glasgow), como lo guardó 01_ridge_por_capa."""
     sufijo = "GEN" if dim == "GEND" else dim     # la carpeta es GEND pero el archivo dice GEN
     return pd.read_csv(GLASGOW_RES / dim / "ridge" / f"ridge_r2_por_capa_{sufijo}.csv")
 
@@ -119,7 +119,7 @@ def fig_prompts():
 def fig_h2():
     """H2. a: coeficiente de p_max sobre el |error| del probe (MCO, HC3, ± IC 95%);
     b: correlación entre el error del probe y el de la respuesta de Gemma. Lee la tabla de
-    analisis_9_dimensiones.ipynb."""
+    07_residuos_9_propiedades.ipynb."""
     t = pd.read_csv(A9 / "tabla_residuo_vs_output_9dim.csv").set_index("dim")
     y = np.arange(len(ORDEN))[::-1]
     fig, (a, b) = plt.subplots(1, 2, figsize=(8.6, 3.7), sharey=True,
@@ -150,7 +150,7 @@ def fig_h2():
 def tabla_techo(cv):
     """% del techo y % del error que es ruido humano, con la capa elegida por CV."""
     # El techo de R² (1 − media(DE²/N) / Var(M)) depende solo de los datos humanos;
-    # lo calcula analisis_9_dimensiones.ipynb. Acá se recalcula la proporción con la capa de CV.
+    # lo calcula 07_residuos_9_propiedades.ipynb. Acá se recalcula la proporción con la capa de CV.
     t = pd.read_csv(A9 / "tabla_techo_ruido_9dim_2prompts.csv")
     g = t[t.prompt == "original"].set_index("dim")
     se2 = g["% MSE que es ruido humano"] / 100 * cv.loc[g.index, "mse_capa_test"]   # promedio de DE²/N en test
@@ -193,7 +193,7 @@ def fig_techo(tt):
 
 def fig_cv_lambda():
     """Valencia: R² medio de CV contra λ en algunas capas; el punto marca el λ elegido.
-    Necesita ridge_modelos_VAL.npz (guarda el R² de CV para cada λ), que no está en el repo."""
+    Necesita ridge_modelos_VAL.npz (guarda el R² de CV para cada λ)."""
     m = np.load(GLASGOW / "VAL" / "ridge" / "ridge_modelos_VAL.npz")
     cv, alphas = m["cv_r2"], m["alphas"]
     capas = [0, 5, 10, 20, 30, 34]

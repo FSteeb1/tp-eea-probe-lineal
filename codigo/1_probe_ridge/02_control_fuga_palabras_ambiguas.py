@@ -2,21 +2,21 @@
 (misma palabra_base) van todas a train o todas a test?
 
 Prompt base ("what is the meaning of the word: {word}"): las activaciones no dependen de la
-propiedad, así que un solo archivo sirve para las nueve. Repite el ridge de sofiallav2.ipynb
+propiedad, así que un solo archivo sirve para las nueve. Repite el ridge de 01_ridge_por_capa.ipynb
 (StandardScaler en train, 25 alphas en logspace(0, 6), CV de 5 folds, alpha por máximo R² medio
 de CV) con dos particiones:
-  - aleatorio: la del grupo (splits/glasgow_split_aleatorio_seed42.csv). Sirve de control:
+  - aleatorio: la original (splits/glasgow_split_aleatorio_seed42.csv). Sirve de control:
     tiene que reproducir ridge_r2_por_capa.csv.
-  - agrupado: crear_split(modo="agrupado") de sofiallav2.ipynb, misma semilla.
+  - agrupado: crear_split(modo="agrupado") de 01_ridge_por_capa.ipynb, misma semilla.
 
 Ridge por autovalores: con G = Xc'Xc = V diag(w) V', beta(alpha) = V diag(1/(w+alpha)) V'Xc'y,
 así que una descomposición por ajuste alcanza para los 25 alphas y las 9 propiedades.
 
-Uso: python fuga_palabras_ambiguas.py [ruta_local_de_activaciones.npy]
+Uso: python 02_control_fuga_palabras_ambiguas.py [ruta_local_de_activaciones.npy]
 Necesita ~2 GB de RAM libre para las activaciones (se leen capa por capa con mmap).
 
 Rutas (ver el README del repositorio):
-  - GLASGOW_PILOTO: carpeta de datos del grupo, con resultados_completo/ y splits/.
+  - GLASGOW_PILOTO: carpeta de datos, con resultados_completo/ y splits/.
     Por defecto, datos/glasgow_piloto dentro del repo.
   - SALIDA_FUGA: dónde guardar las tablas. Por defecto, resultados/significado_palabra/fuga/.
 """
@@ -30,23 +30,23 @@ import pandas as pd
 
 # ---------- Rutas ----------
 RAIZ_REPO = Path(__file__).resolve().parents[2]
-# Carpeta de datos del grupo (tabla.csv, activaciones .npy, partición). En Colab, por ejemplo:
+# Carpeta de datos (tabla.csv, activaciones .npy, partición). En Colab, por ejemplo:
 #   os.environ["GLASGOW_PILOTO"] = "/content/drive/MyDrive/<carpeta_de_datos>"
-GRUPO = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
-BASE = GRUPO / "resultados_completo" / "significado_palabra"            # prompt base: tabla y activaciones
-GLASGOW = GRUPO / "resultados_completo" / "palabra_completa_ultimo_token"  # de acá salen las medias humanas
+DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_piloto"))
+BASE = DATOS / "resultados_completo" / "significado_palabra"            # prompt base: tabla y activaciones
+GLASGOW = DATOS / "resultados_completo" / "palabra_completa_ultimo_token"  # de acá salen las medias humanas
 SALIDA = Path(os.environ.get("SALIDA_FUGA", RAIZ_REPO / "resultados" / "significado_palabra" / "fuga"))
-# R² por capa que obtuvo el grupo con la partición aleatoria (copia incluida en el repo)
-R2_GRUPO = RAIZ_REPO / "resultados" / "significado_palabra" / "ridge" / "ridge_r2_por_capa.csv"
+# R² por capa del ajuste original, con la partición aleatoria
+R2_ORIGINAL = RAIZ_REPO / "resultados" / "significado_palabra" / "ridge" / "ridge_r2_por_capa.csv"
 
-# ---------- Parámetros (los mismos de sofiallav2.ipynb) ----------
+# ---------- Parámetros (los mismos de 01_ridge_por_capa.ipynb) ----------
 DIMS = ["VAL", "AROU", "DOM", "CNC", "IMAG", "FAM", "AOA", "SIZE", "GEND"]
 ALPHAS = np.logspace(0, 6, 25)          # grilla de regularización: 25 valores entre 1 y 1.000.000
 TEST_SIZE, N_FOLDS, SEED = 0.2, 5, 42   # 80/20, CV de 5 folds, semilla 42
 
 
 def crear_split_agrupado(df, test_size, n_folds, seed):
-    """Copia del modo "agrupado" de crear_split() en sofiallav2.ipynb.
+    """Copia del modo "agrupado" de crear_split() en 01_ridge_por_capa.ipynb.
 
     Todas las filas con la misma palabra_base (las acepciones de una palabra ambigua) van juntas
     a train o a test, y dentro del train, juntas al mismo fold."""
@@ -77,9 +77,9 @@ def crear_split_agrupado(df, test_size, n_folds, seed):
 
 
 def split_aleatorio(df):
-    """Lee la partición aleatoria del grupo (por palabra_id) y devuelve índices de train, de test y
+    """Lee la partición aleatoria (por palabra_id) y devuelve índices de train, de test y
     el fold de cada fila de train."""
-    s = pd.read_csv(GRUPO / "splits" / "glasgow_split_aleatorio_seed42.csv")
+    s = pd.read_csv(DATOS / "splits" / "glasgow_split_aleatorio_seed42.csv")
     m = df[["palabra_id"]].merge(s, on="palabra_id", how="left", validate="one_to_one")
     idx_train = np.where(m["split"] == "train")[0]
     idx_test = np.where(m["split"] == "test")[0]
@@ -174,12 +174,12 @@ def main():
         pd.DataFrame(filas).to_csv(SALIDA / "fuga_r2_por_capa.csv", index=False)
         print(f"capa {capa:2d} lista ({time.time() - t0:.0f} s)", flush=True)
 
-    # Control: con la partición aleatoria tiene que salir el mismo R² que obtuvo el grupo
+    # Control: con la partición aleatoria tiene que salir el mismo R² que el ajuste original
     res = pd.DataFrame(filas)
-    previo = pd.read_csv(R2_GRUPO)
-    chequeo = res[res.modo == "aleatorio"].merge(previo, on=["dimension", "layer"], suffixes=("", "_grupo"))
-    print("Diferencia máxima con el R² de test del grupo (control):",
-          f"{(chequeo.r2_test - chequeo.r2_test_grupo).abs().max():.2e}")
+    previo = pd.read_csv(R2_ORIGINAL)
+    chequeo = res[res.modo == "aleatorio"].merge(previo, on=["dimension", "layer"], suffixes=("", "_original"))
+    print("Diferencia máxima con el R² de test original (control):",
+          f"{(chequeo.r2_test - chequeo.r2_test_original).abs().max():.2e}")
 
     # Resumen: R² de test en la capa elegida por CV, con cada partición, y la diferencia entre ambas
     resumen = []

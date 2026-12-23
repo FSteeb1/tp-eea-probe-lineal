@@ -21,10 +21,10 @@ errores_test_*.csv
 tabla_residuos_output.csv
 respuesta_modelo_test_*.csv
 
-# Carpeta de datos del grupo (GLASGOW_PILOTO): solo se sube la partición
+# Carpeta de datos (GLASGOW_PILOTO): solo se sube la partición
 datos/glasgow_piloto/*
 !datos/glasgow_piloto/splits/
 
-# Figuras en inglés que generan los scripts del grupo y versiones PDF de las figuras
-codigo/analisis_residuos/figuras/
+# Figuras en inglés que generan los scripts figuras_ingles_* y versiones PDF de las figuras
+codigo/2_analisis_residuos/figuras/
 figuras/*.pdf
