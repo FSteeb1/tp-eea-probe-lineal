@@ -1,6 +1,5 @@
-# Probe lineal sobre Gemma 3 4B: ¿se pueden leer las normas de Glasgow en sus capas?
+# Trabajo final de **Enfoque Estadístico del Aprendizaje** (Maestría en Data Mining, UBA, 2026).
 
-Trabajo final de **Enfoque Estadístico del Aprendizaje** (Maestría en Data Mining, UBA, 2026).
 Autores: Fernando Steeb y Ailín Glagovsky.
 
 ## Vídeos
