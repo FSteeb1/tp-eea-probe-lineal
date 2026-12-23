@@ -1,19 +1,17 @@
 # Versiones fijas: las del entorno local (Python 3.9.6) donde corrieron los scripts de
-# codigo/3_figuras_videos/ y codigo/2_analisis_residuos/08_error_compartido_sin_ruido.py.
+# codigo/3_figuras_videos/ y codigo/2_analisis_residuos/. Probado también con Python 3.12.
 numpy==2.0.2
 pandas==2.3.3
 matplotlib==3.9.4
 scipy==1.13.1
 
-# Versiones mínimas: 01_ridge_por_capa.ipynb y los notebooks de residuos se corrieron en Google Colab
-# (noviembre de 2026) y no declaran versiones. En el entorno local había scikit-learn 1.6.1 y
-# torch 2.8.0 (CPU), pero no consta que se hayan usado para estos resultados.
+# Versiones mínimas: 01_ridge_por_capa.ipynb se corrió en Google Colab (noviembre de 2026); los notebooks
+# 03 y 04 y el script 06 se ejecutaron con Python 3.12, scikit-learn 1.10 y statsmodels 0.15.
 scikit-learn>=1.5
 statsmodels>=0.14
 torch>=2.4          # solo para 01_ridge_por_capa.ipynb (ridge en GPU)
 jupyter             # para correr los notebooks fuera de Colab
 
-# Solo para extraer activaciones de Gemma (Colab, GPU).
-# La versión de transformers figura en los info.json de resultados/:
+# Solo para 00_extraccion_activaciones.ipynb (Colab, GPU), que las instala al empezar:
 # transformers==5.22.1
 # accelerate

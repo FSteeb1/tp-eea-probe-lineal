@@ -25,6 +25,5 @@ respuesta_modelo_test_*.csv
 datos/glasgow_piloto/*
 !datos/glasgow_piloto/splits/
 
-# Figuras en inglés que generan los scripts figuras_ingles_* y versiones PDF de las figuras
-codigo/2_analisis_residuos/figuras/
+# Versiones PDF de las figuras
 figuras/*.pdf

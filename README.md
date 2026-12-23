@@ -30,17 +30,14 @@ tp-eea-probe-lineal/
 ├── requirements.txt
 ├── codigo/
 │   ├── 1_probe_ridge/
-│   │   ├── 01_ridge_por_capa.ipynb                          ridge por capa (Colab, GPU)
-│   │   └── 02_control_fuga_palabras_ambiguas.py             control de fuga por palabras ambiguas
+│   │   ├── 00_extraccion_activaciones.ipynb                 activaciones y respuesta de Gemma (Colab, GPU)
+│   │   ├── 01_ridge_por_capa.ipynb                          ridge por capa, prompt de Glasgow (Colab, GPU)
+│   │   └── 02_ridge_prompt_base_y_control_fuga.py           ridge por capa del prompt base y control de fuga
 │   ├── 2_analisis_residuos/
-│   │   ├── 03_h2_residuos_vs_respuesta_valencia.ipynb       H2 en valencia (también como .py)
-│   │   ├── 04_h2_residuos_vs_respuesta_3_propiedades.ipynb  H2 en valencia, dominancia y género
-│   │   ├── 05_h3_residuos_vs_desacuerdo_y_techo.ipynb       H3 y techo de ruido, tres propiedades
-│   │   ├── 06_probe_cuando_gemma_erra.ipynb                 el probe cuando la respuesta de Gemma falla
-│   │   ├── 07_residuos_9_propiedades.ipynb                  todo lo anterior en las nueve propiedades
-│   │   ├── 08_error_compartido_sin_ruido.py                 error compartido descontando el ruido de M
-│   │   ├── figuras_ingles_residuo_vs_de.py                  figura en inglés
-│   │   └── figuras_ingles_resultados.py                     figuras en inglés
+│   │   ├── 03_h2_residuos_vs_respuesta_valencia.ipynb       H2 en valencia
+│   │   ├── 04_residuos_9_propiedades.ipynb                  H2 y H3 en las nueve propiedades, techo de ruido
+│   │   ├── 05_error_compartido_sin_ruido.py                 error compartido descontando el ruido de M
+│   │   └── 06_h3_desacuerdo_y_ruido.py                      H3: error contra desacuerdo y lo esperable por ruido
 │   └── 3_figuras_videos/
 │       ├── estilo.py                                        rutas y estilo comunes
 │       ├── figuras_diapositivas.py                          figuras de los videos
@@ -51,7 +48,7 @@ tp-eea-probe-lineal/
 │   └── glasgow_split_aleatorio_seed42.csv                   partición train/test y folds
 ├── resultados/                                              tablas agregadas (sin datos por palabra)
 │   ├── palabra_completa_ultimo_token/                       prompt de Glasgow: R² por capa y análisis de residuos
-│   └── significado_palabra/                                 prompt base: R² por capa, permutaciones y fuga
+│   └── significado_palabra/                                 prompt base: R² por capa y control de fuga
 └── figuras/                                                 las figuras de los videos (PNG)
 ```
 
@@ -78,6 +75,7 @@ En Colab, después de montar Drive: `os.environ["GLASGOW_PILOTO"] = "/content/dr
 
 ```
 glasgow_piloto/
+├── 13428_2018_1099_MOESM2_ESM.csv                 normas de Glasgow (las lee el notebook 00)
 ├── splits/glasgow_split_aleatorio_seed42.csv      partición train/test y folds
 └── resultados_completo/
     ├── palabra_completa_ultimo_token/             prompt de Glasgow
@@ -89,7 +87,9 @@ glasgow_piloto/
     └── significado_palabra/                       prompt base («What is the meaning of the word X?»)
         ├── tabla.csv
         ├── activaciones_ultimo.npy
-        └── ridge/ridge_predicciones_test.npz
+        └── ridge/                                 lo que guarda 02_ridge_prompt_base_y_control_fuga.py
 ```
 
-**Orden.** Se corre en el orden de la numeración. `01_ridge_por_capa.ipynb` se corre una vez por propiedad, cambiando `DIMENSION` en la celda de configuración; conviene correrlo con GPU. Los demás no reentrenan: leen lo que guardó el 01. Las figuras de los videos se generan con `python codigo/3_figuras_videos/figuras_diapositivas.py` y `python codigo/3_figuras_videos/figuras_h3_desacuerdo.py`, que leen las tablas de `resultados/` (dos figuras usan además la carpeta de datos).
+La carpeta completa (unos 11 GB) está disponible a pedido. Las activaciones y las tablas por palabra también se pueden volver a generar con el notebook 00.
+
+**Orden.** Se corre en el orden de la numeración. `00_extraccion_activaciones.ipynb` se corre una vez por propiedad con el prompt de Glasgow y una vez con el prompt base, y `01_ridge_por_capa.ipynb`, una vez por propiedad; en los dos se cambia la celda de configuración y conviene usar GPU. El 02 ajusta el ridge del prompt base. Los de `2_analisis_residuos/` no reentrenan: leen lo que guardaron el 01 y el 02. Las figuras de los videos se generan con `python codigo/3_figuras_videos/figuras_diapositivas.py` y `python codigo/3_figuras_videos/figuras_h3_desacuerdo.py`, que leen las tablas de `resultados/` (dos figuras usan además la carpeta de datos).

@@ -1,12 +1,13 @@
-"""H3: |error del probe| contra la DE humana, en puntos de la escala.
+"""Figura de H3: |error del probe| contra la DE humana, en puntos de la escala, junto a lo esperado
+solo por el ruido de la media humana.
 
-Lee dos tablas ya calculadas (prompt de Glasgow, mejor capa, test n = 1.111):
-- tabla_residuo_vs_SD_ols_puntos.csv: MCO del |error| sobre DE (en puntos) + M + M² + ambigüedad, HC3.
-- tabla_residuo_vs_SD_mecanico.csv: pendiente esperada solo por el ruido de la media humana
-  (simulación), en unidades de DE estandarizada, igual que tabla_residuo_vs_SD_ols.csv.
+La pendiente esperada por ruido viene en DE estandarizada; se pasa a puntos dividiendo por el desvío
+de la DE en el test, que sale de b_z / b_puntos (la misma regresión en las dos escalas).
 
-Pasar de DE estandarizada a puntos es dividir por el desvío de la DE en el test. Ese desvío
-sale de las dos tablas observadas (b_z / b_puntos), que son la misma regresión: mismos p-valores.
+Uso: python figuras_h3_desacuerdo.py
+Entrada: tablas de 06_h3_desacuerdo_y_ruido.py (tabla_residuo_vs_SD_ols.csv, _ols_puntos.csv y
+_mecanico.csv), en resultados/.
+Salida: figuras/h3_*.png
 """
 import numpy as np
 import pandas as pd
@@ -15,8 +16,8 @@ from matplotlib.lines import Line2D
 
 from estilo import A9, ORDEN, NOMBRES, INK, ACC, GRY, BLUE, eje_con_coma, guardar
 
-# Coeficiente de la DE (b), IC 95% (lo, hi) y p-valor por propiedad, en puntos y en DE estandarizada,
-# y pendiente esperada solo por ruido (b_mecanico), en DE estandarizada
+# Coeficiente de la DE (b), IC 95% (lo, hi), p-valor y p-valor corregido por BH (p_bh) de cada propiedad,
+# en puntos y en DE estandarizada, y pendiente esperada solo por ruido (b_mecanico), en DE estandarizada
 pts = pd.read_csv(A9 / "tabla_residuo_vs_SD_ols_puntos.csv").set_index("dim")
 z = pd.read_csv(A9 / "tabla_residuo_vs_SD_ols.csv").set_index("dim")
 mec = pd.read_csv(A9 / "tabla_residuo_vs_SD_mecanico.csv").set_index("dim")
@@ -28,18 +29,19 @@ mec_pts = mec[["b_mecanico", "lo", "hi"]].div(desvio_DE, axis=0)
 pts["esperado"] = mec_pts.b_mecanico
 pts["mas_alla"] = pts.lo > pts.esperado               # el IC del observado deja afuera la ✕
 
-PIE = ("MCO con errores estándar robustos (HC3): coeficiente ± IC 95 %, controlando M, M² y ambigüedad.\n"
+PIE = ("MCO con errores estándar robustos (HC3): coeficiente ± IC 95 %, controlando M, M² y ambigüedad;\n"
+       "p-valores corregidos por Benjamini-Hochberg. "
        "Prompt de Glasgow, mejor capa, test n = 1.111.")
 
 
 def panel(ax, con_cruz):
-    """Un punto por propiedad con su IC 95% (rosa si p < 0,05); con con_cruz, la ✕ marca lo esperable por ruido."""
+    """Un punto por propiedad con su IC 95% (rosa si p_bh < 0,05); con con_cruz, la ✕ marca lo esperable por ruido."""
     y =np.arange(len(ORDEN))[::-1]
     for yi, d in zip(y, ORDEN):
         f = pts.loc[d]
         ax.errorbar(f.b, yi, xerr=[[f.b - f.lo], [f.hi - f.b]], fmt="none", ecolor=GRY,
                     elinewidth=1.2, capsize=3, zorder=1)
-        ax.plot(f.b, yi, "o", ms=7, color=ACC if f.p < .05 else INK, zorder=3)
+        ax.plot(f.b, yi, "o", ms=7, color=ACC if f.p_bh < .05 else INK, zorder=3)
         if con_cruz:
             ax.plot(f.esperado, yi, "x", ms=9, mew=2.2, color=BLUE, zorder=4)
     ax.axvline(0, color=GRY, lw=.9, zorder=0)
@@ -53,7 +55,7 @@ def figura(con_cruz, nombre):
     """Arma la figura completa (panel, leyenda y pie) y la guarda con el nombre dado."""
     fig, ax = plt.subplots(figsize=(6.6, 4.6))
     panel(ax, con_cruz)
-    marcas = [Line2D([], [], ls="", marker="o", ms=7, color=ACC, label="observado, p < 0,05"),
+    marcas = [Line2D([], [], ls="", marker="o", ms=7, color=ACC, label="observado, p < 0,05 (BH)"),
               Line2D([], [], ls="", marker="o", ms=7, color=INK, label="observado, no significativo")]
     if con_cruz:
         marcas.append(Line2D([], [], ls="", marker="x", ms=9, mew=2.2, color=BLUE,

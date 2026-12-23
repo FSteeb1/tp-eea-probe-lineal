@@ -1,15 +1,9 @@
-"""Figuras en castellano para las diapositivas y el video. Solo leen resultados guardados.
-
-Capa de cada propiedad: la de mayor R² de validación cruzada (no la de mayor R² de test).
-Con el prompt de Glasgow coincide con la de test en valencia y dominancia; en el resto se corre
-de 1 a 3 capas y el R² de test cambia en 0,012 como mucho (tabla capa_por_cv_glasgow.csv).
+"""Figuras de los videos. Para cada propiedad usa la capa de mayor R² de validación cruzada.
 
 Uso: python figuras_diapositivas.py
-
-Casi todo sale de las tablas de resultados/ incluidas en el repo. Dos figuras necesitan además los
-datos (variable de entorno GLASGOW_PILOTO, ver el README): la curva de CV contra λ lee el
-modelo ridge_modelos_VAL.npz y la del residuo contra M lee los errores de test por palabra. Si esa
-carpeta no está, esas dos se saltean con un aviso.
+Entrada: tablas de resultados/. La curva de CV contra λ y la del residuo contra M usan además la carpeta
+GLASGOW_PILOTO (ver el README); sin ella, esas dos se saltean.
+Salida: figuras/ y dos tablas en resultados/palabra_completa_ultimo_token/analisis_9dim/.
 """
 import numpy as np
 import pandas as pd
@@ -119,7 +113,7 @@ def fig_prompts():
 def fig_h2():
     """H2. a: coeficiente de p_max sobre el |error| del probe (MCO, HC3, ± IC 95%);
     b: correlación entre el error del probe y el de la respuesta de Gemma. Lee la tabla de
-    07_residuos_9_propiedades.ipynb."""
+    04_residuos_9_propiedades.ipynb."""
     t = pd.read_csv(A9 / "tabla_residuo_vs_output_9dim.csv").set_index("dim")
     y = np.arange(len(ORDEN))[::-1]
     fig, (a, b) = plt.subplots(1, 2, figsize=(8.6, 3.7), sharey=True,
@@ -150,7 +144,7 @@ def fig_h2():
 def tabla_techo(cv):
     """% del techo y % del error que es ruido humano, con la capa elegida por CV."""
     # El techo de R² (1 − media(DE²/N) / Var(M)) depende solo de los datos humanos;
-    # lo calcula 07_residuos_9_propiedades.ipynb. Acá se recalcula la proporción con la capa de CV.
+    # lo calcula 04_residuos_9_propiedades.ipynb. Acá se recalcula la proporción con la capa de CV.
     t = pd.read_csv(A9 / "tabla_techo_ruido_9dim_2prompts.csv")
     g = t[t.prompt == "original"].set_index("dim")
     se2 = g["% MSE que es ruido humano"] / 100 * cv.loc[g.index, "mse_capa_test"]   # promedio de DE²/N en test

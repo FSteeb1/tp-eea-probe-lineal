@@ -1,4 +1,4 @@
-"""Estilo común y rutas para las figuras en castellano del video. No entrena nada: lee CSV ya guardados."""
+"""Rutas y estilo comunes de las figuras de los videos."""
 import os
 from pathlib import Path
 

@@ -1,24 +1,20 @@
-"""Fuga por palabras ambiguas: ¿cuánto cambia el R² si las acepciones de una misma palabra
-(misma palabra_base) van todas a train o todas a test?
+"""Ridge por capa con el prompt base y control de fuga por palabras ambiguas.
 
-Prompt base ("what is the meaning of the word: {word}"): las activaciones no dependen de la
-propiedad, así que un solo archivo sirve para las nueve. Repite el ridge de 01_ridge_por_capa.ipynb
-(StandardScaler en train, 25 alphas en logspace(0, 6), CV de 5 folds, alpha por máximo R² medio
-de CV) con dos particiones:
-  - aleatorio: la original (splits/glasgow_split_aleatorio_seed42.csv). Sirve de control:
-    tiene que reproducir ridge_r2_por_capa.csv.
-  - agrupado: crear_split(modo="agrupado") de 01_ridge_por_capa.ipynb, misma semilla.
+Las activaciones del prompt base no dependen de la propiedad, así que un solo ajuste por capa sirve
+para las nueve. Usa el mismo procedimiento que 01_ridge_por_capa.ipynb con dos particiones:
+  - aleatoria (la de splits/): da los resultados del prompt base que usan el notebook 04 y las figuras;
+  - agrupada por palabra_base (las acepciones de una palabra van todas a train o todas a test):
+    se compara con la aleatoria para ver si hay fuga entre acepciones.
+El ridge se resuelve por autovalores (Xc'Xc = V diag(w) V'), así una sola descomposición por capa sirve
+para los 25 λ y las nueve propiedades.
 
-Ridge por autovalores: con G = Xc'Xc = V diag(w) V', beta(alpha) = V diag(1/(w+alpha)) V'Xc'y,
-así que una descomposición por ajuste alcanza para los 25 alphas y las 9 propiedades.
-
-Uso: python 02_control_fuga_palabras_ambiguas.py [ruta_local_de_activaciones.npy]
-Necesita ~2 GB de RAM libre para las activaciones (se leen capa por capa con mmap).
-
-Rutas (ver el README del repositorio):
-  - GLASGOW_PILOTO: carpeta de datos, con resultados_completo/ y splits/.
-    Por defecto, datos/glasgow_piloto dentro del repo.
-  - SALIDA_FUGA: dónde guardar las tablas. Por defecto, resultados/significado_palabra/fuga/.
+Uso: python 02_ridge_prompt_base_y_control_fuga.py [ruta_local_de_activaciones.npy]
+Entrada: carpeta GLASGOW_PILOTO (ver el README).
+Salida:
+  - resultados/significado_palabra/fuga/ (o SALIDA_FUGA): R² por capa con las dos particiones y resumen;
+  - GLASGOW_PILOTO/resultados_completo/significado_palabra/ridge/ (o SALIDA_RIDGE): predicciones de test
+    por capa (ridge_predicciones_test.npz) y capa elegida por CV (ridge_resumen_dimensiones.csv),
+    con la partición aleatoria.
 """
 import os
 import sys
@@ -36,6 +32,7 @@ DATOS = Path(os.environ.get("GLASGOW_PILOTO", RAIZ_REPO / "datos" / "glasgow_pil
 BASE = DATOS / "resultados_completo" / "significado_palabra"            # prompt base: tabla y activaciones
 GLASGOW = DATOS / "resultados_completo" / "palabra_completa_ultimo_token"  # de acá salen las medias humanas
 SALIDA = Path(os.environ.get("SALIDA_FUGA", RAIZ_REPO / "resultados" / "significado_palabra" / "fuga"))
+SALIDA_RIDGE = Path(os.environ.get("SALIDA_RIDGE", BASE / "ridge"))     # lo que lee el notebook 04
 # R² por capa del ajuste original, con la partición aleatoria
 R2_ORIGINAL = RAIZ_REPO / "resultados" / "significado_palabra" / "ridge" / "ridge_r2_por_capa.csv"
 
@@ -108,7 +105,8 @@ def ajustar(X, Y):
 
 
 def una_capa(X, Y, idx_train, idx_test, fold_tr):
-    """Ridge de una capa para las 9 propiedades: estandariza, elige alpha por CV y evalúa en test."""
+    """Ridge de una capa para las 9 propiedades: estandariza, elige alpha por CV y evalúa en test.
+    Devuelve una fila de resultados por propiedad y las predicciones de test (n_test, 9)."""
     # Estandarizar con media y desvío del train (como StandardScaler); el test usa los mismos
     Xtr, Xte = X[idx_train], X[idx_test]
     mu, sd = Xtr.mean(0), Xtr.std(0)
@@ -126,14 +124,28 @@ def una_capa(X, Y, idx_train, idx_test, fold_tr):
     # Reajustar con todo el train y el alpha elegido; el test se mira una sola vez, al final
     C, b0 = ajustar(Xtr, Ytr)(ALPHAS[np.unique(mejor)])
     pos = {a: i for i, a in enumerate(np.unique(mejor))}
-    filas = []
+    filas, preds = [], np.zeros_like(Yte)
     for j in range(Y.shape[1]):
         i = pos[mejor[j]]
-        pred = Xte @ C[i][:, j] + b0[i, j]
+        preds[:, j] = Xte @ C[i][:, j] + b0[i, j]
         ss = ((Yte[:, j] - Yte[:, j].mean()) ** 2).sum()
         filas.append({"best_alpha": ALPHAS[mejor[j]], "r2_cv": cv[mejor[j], j],
-                      "r2_test": 1 - ((Yte[:, j] - pred) ** 2).sum() / ss})
-    return filas
+                      "r2_test": 1 - ((Yte[:, j] - preds[:, j]) ** 2).sum() / ss})
+    return filas, preds
+
+
+def guardar_prompt_base(res, preds, tabla, Y, idx_test):
+    """Guarda, con la partición aleatoria, las predicciones de test de cada capa y la capa elegida por CV."""
+    SALIDA_RIDGE.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(SALIDA_RIDGE / "ridge_predicciones_test.npz",
+                        pred_test=np.stack(preds),                     # (capas, n_test, propiedades)
+                        y_test=Y[idx_test], idx_test=idx_test,
+                        palabra_id_test=tabla["palabra_id"].values[idx_test], dimensiones=np.array(DIMS))
+    aleatorio = res[res.modo == "aleatorio"]
+    elegida = aleatorio.loc[aleatorio.groupby("dimension").r2_cv.idxmax()]
+    elegida = elegida.rename(columns={"layer": "mejor_capa", "best_alpha": "alpha"})
+    elegida[["dimension", "mejor_capa", "alpha", "r2_cv", "r2_test"]].to_csv(
+        SALIDA_RIDGE / "ridge_resumen_dimensiones.csv", index=False)
 
 
 def main():
@@ -164,18 +176,22 @@ def main():
         print(f"{modo}: train {len(tr)}, test {len(te)}, palabra_base en ambos lados: {cruz}", flush=True)
 
     # Ridge capa por capa con cada partición; se guarda después de cada capa por si se corta
-    filas = []
+    filas, preds_aleatorio = [], []
     for capa in range(act.shape[1]):
         t0 = time.time()
         X = np.asarray(act[:, capa, :], dtype=np.float64)
         for modo, (tr, te, fold_tr) in particiones.items():
-            for d, f in zip(DIMS, una_capa(X, Y, tr, te, fold_tr)):
+            res_capa, preds = una_capa(X, Y, tr, te, fold_tr)
+            if modo == "aleatorio":
+                preds_aleatorio.append(preds)
+            for d, f in zip(DIMS, res_capa):
                 filas.append({"modo": modo, "dimension": d, "layer": capa, **f})
         pd.DataFrame(filas).to_csv(SALIDA / "fuga_r2_por_capa.csv", index=False)
         print(f"capa {capa:2d} lista ({time.time() - t0:.0f} s)", flush=True)
 
     # Control: con la partición aleatoria tiene que salir el mismo R² que el ajuste original
     res = pd.DataFrame(filas)
+    guardar_prompt_base(res, preds_aleatorio, tabla, Y, particiones["aleatorio"][1])
     previo = pd.read_csv(R2_ORIGINAL)
     chequeo = res[res.modo == "aleatorio"].merge(previo, on=["dimension", "layer"], suffixes=("", "_original"))
     print("Diferencia máxima con el R² de test original (control):",

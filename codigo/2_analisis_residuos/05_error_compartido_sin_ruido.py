@@ -1,19 +1,11 @@
-"""¿Probe y respuesta de Gemma se equivocan para el mismo lado más allá del ruido de la media humana?
+"""Error compartido entre el probe y la respuesta de Gemma, descontando el ruido de la media humana.
 
-El análisis original (fig3, diapositiva «Exploratorio») correlaciona la predicción del probe y la
-respuesta esperada de Gemma después de residualizar las dos por M, M², SD y ambigüedad. Pero M es una
-medición ruidosa del valor verdadero T (error estándar DE/√N). Controlar por una variable medida con
-error deja confusión residual: el probe y Gemma siguen compartiendo la parte de T que M no captura, y
-eso genera correlación aunque sus errores propios sean independientes.
+Con M = T + ε, pred = α + a·T + u y E = β + b·T + v, la covarianza parcial dado M es
+a·b·Var(T)·Var(ε)/Var(M) + Cov(u, v). El primer término se debe solo al ruido, con Var(ε) = promedio
+de DE²/N; se resta y los intervalos salen de un bootstrap sobre palabras (2.000 réplicas).
 
-Modelo (lineal):  M = T + ε,  pred = α + a·T + u,  E = β + b·T + v,  con ε independiente del resto.
-Covarianza parcial dado M:  a·b·Var(T)·Var(ε)/Var(M) + Cov(u, v).
-El primer término es lo esperado solo por el ruido; el segundo es lo que nos interesa.
-Var(ε) se estima con el promedio de DE²/N. Intervalos: bootstrap por palabras (2.000 réplicas).
-
-Uso: python 08_error_compartido_sin_ruido.py
-Entrada: errores de test por palabra y tabla.csv de cada propiedad, en la carpeta de datos
-         (variable de entorno GLASGOW_PILOTO; ver el README).
+Uso: python 05_error_compartido_sin_ruido.py
+Entrada: errores de test y tabla.csv de cada propiedad, en GLASGOW_PILOTO (ver el README).
 Salida: resultados/palabra_completa_ultimo_token/analisis_9dim/error_compartido_ruido.csv
 """
 import os
