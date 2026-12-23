@@ -1,15 +1,8 @@
-# Probe lineal sobre Gemma 3 4B: ¿se pueden leer las normas de Glasgow en sus capas?
+# Trabajo final de **Enfoque Estadístico del Aprendizaje** (Maestría en Data Mining, UBA, 2026).
 
-Trabajo final de **Enfoque Estadístico del Aprendizaje** (Maestría en Data Mining, UBA, 2026).
 Autores: Fernando Steeb y Ailín Glagovsky.
 
-| | |
-|---|---|
-| **Diapositivas** | [docs/diapositivas_probe_lineal.pdf](docs/diapositivas_probe_lineal.pdf) (38 diapositivas) |
-
-## Los videos
-
-Son 5 videos. 
+## Vídeos
 
 | # | Video | Duración |
 |---|---|---|
@@ -20,7 +13,7 @@ Son 5 videos.
 | 5 | Resumen, conclusiones y limitaciones | 7:13 |
 | - | Duración total | 35:28 |
 
-Las diapositivas de los cinco videos están en [docs/diapositivas_probe_lineal.pdf](docs/diapositivas_probe_lineal.pdf).
+Las diapositivas de los 5 vídeos están en [docs/diapositivas_probe_lineal.pdf](docs/diapositivas_probe_lineal.pdf).
 
 ## Estructura del repositorio
 
@@ -40,10 +33,10 @@ tp-eea-probe-lineal/
 │   │   └── 06_h3_desacuerdo_y_ruido.py                      H3: error contra desacuerdo y lo esperable por ruido
 │   └── 3_figuras_videos/
 │       ├── estilo.py                                        rutas y estilo comunes
-│       ├── figuras_diapositivas.py                          figuras de los videos
+│       ├── figuras_diapositivas.py                          figuras de los vídeos
 │       └── figuras_h3_desacuerdo.py                         figuras de H3, en puntos de la escala
 ├── docs/
-│   └── diapositivas_probe_lineal.pdf                        diapositivas de los videos
+│   └── diapositivas_probe_lineal.pdf                        diapositivas de los vídeos
 ├── datos/glasgow_piloto/splits/
 │   └── glasgow_split_aleatorio_seed42.csv                   partición train/test y folds
 ├── resultados/                                              tablas agregadas (sin datos por palabra)
@@ -52,17 +45,15 @@ tp-eea-probe-lineal/
 └── figuras/                                                 las figuras de los videos (PNG)
 ```
 
-El número al principio de cada notebook o script indica el orden en que se corre: cada uno usa lo que guardaron los anteriores. Los scripts que empiezan con `figuras_` no calculan nada nuevo, solo dibujan a partir de tablas ya guardadas, y `estilo.py` es un módulo que importan los otros dos de su carpeta.
+El número al principio de cada notebook o script indica el orden en que se corre. Los scripts que empiezan con `figuras_` no calculan nada nuevo, solo dibujan a partir de tablas ya guardadas, y `estilo.py` es un módulo que importan los otros dos de su carpeta.
 
 ## Cómo reproducir los resultados
-
-Todo está en Python.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**Datos.** Las calificaciones humanas son las normas de Glasgow: Scott, G. G., Keitel, A., Becirspahic, M., Yao, B. y Sereno, S. C. (2019). The Glasgow Norms: Ratings of 5,500 words on nine scales. *Behavior Research Methods, 51*, 1258–1270. https://doi.org/10.3758/s13428-018-1099-3 (el CSV está en el material suplementario). El modelo de lenguaje es Gemma 3 4B instruct (`unsloth/gemma-3-4b-it`).
+**Datos.** Usamos las normas de Glasgow: Scott, G. G., Keitel, A., Becirspahic, M., Yao, B. y Sereno, S. C. (2019). The Glasgow Norms: Ratings of 5,500 words on nine scales. *Behavior Research Methods, 51*, 1258–1270. https://doi.org/10.3758/s13428-018-1099-3 (el CSV está en el material suplementario). El modelo de lenguaje es Gemma 3 4B instruct (`unsloth/gemma-3-4b-it`).
 
 **Carpeta de datos.** Los notebooks y scripts leen las activaciones, las tablas por palabra y los modelos ridge de una carpeta que se indica con la variable de entorno `GLASGOW_PILOTO`:
 
