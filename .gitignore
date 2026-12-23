@@ -1,0 +1,30 @@
+# Archivos que crea Google Drive o el sistema
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datos pesados: activaciones (.npy) y modelos ridge (.npz)
+*.npy
+*.npz
+
+# Normas de Glasgow y tablas por palabra derivadas de ellas: no se redistribuyen
+13428_2018_1099_MOESM2_ESM.csv
+tabla.csv
+errores_test_*.csv
+tabla_residuos_output.csv
+respuesta_modelo_test_*.csv
+
+# Carpeta de datos del grupo (GLASGOW_PILOTO): solo se sube la partición
+datos/glasgow_piloto/*
+!datos/glasgow_piloto/splits/
+
+# Figuras en inglés que generan los scripts del grupo y versiones PDF de las figuras
+codigo/analisis_residuos/figuras/
+figuras/*.pdf

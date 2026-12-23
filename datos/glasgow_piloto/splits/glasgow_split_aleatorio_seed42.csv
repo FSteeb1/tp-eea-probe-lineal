@@ -1,0 +1,5554 @@
+palabra_id,palabra,palabra_base,split,fold
+0,abattoir,abattoir,train,1
+1,abbey,abbey,train,3
+2,abbreviate,abbreviate,train,3
+3,abdicate,abdicate,train,4
+4,abdication,abdication,train,4
+5,abdomen,abdomen,train,4
+6,abdominal,abdominal,train,1
+7,abduct,abduct,train,1
+8,abducted,abducted,test,-1
+9,abduction,abduction,train,4
+10,aberration,aberration,train,3
+11,abide,abide,train,2
+12,ability,ability,test,-1
+13,able,able,train,3
+14,abode,abode,train,0
+15,abortion,abortion,test,-1
+16,abroad,abroad,train,4
+17,abrupt,abrupt,test,-1
+18,absorb,absorb,train,2
+19,abstract,abstract,train,0
+20,absurd,absurd,train,2
+21,absurdly,absurdly,train,3
+22,abundance,abundance,train,2
+23,abundant,abundant,test,-1
+24,abuse,abuse,train,1
+25,abuser,abuser,train,0
+26,abyss,abyss,test,-1
+27,academic,academic,train,3
+28,accelerate,accelerate,train,3
+29,accent,accent,test,-1
+30,accept,accept,train,1
+31,acceptance,acceptance,train,0
+32,access,access,train,0
+33,accident,accident,test,-1
+34,accidental,accidental,train,4
+35,accordion,accordion,train,2
+36,accountant,accountant,train,3
+37,accuse,accuse,test,-1
+38,accused,accused,train,3
+39,ace,ace,train,1
+40,ache,ache,train,3
+41,aches,aches,train,2
+42,achieve,achieve,train,2
+43,achieved,achieved,test,-1
+44,achievement,achievement,test,-1
+45,acorn,acorn,train,0
+46,acquire,acquire,train,3
+47,acrobat,acrobat,test,-1
+48,activate,activate,train,1
+49,active,active,train,2
+50,activity,activity,train,2
+51,actor,actor,train,0
+52,actress,actress,train,1
+53,actual,actual,train,3
+54,actually,actually,train,3
+55,acute,acute,train,4
+56,adage,adage,train,1
+57,adapt,adapt,train,2
+58,add,add,train,1
+59,addict,addict,train,2
+60,addicted,addicted,train,3
+61,addition,addition,test,-1
+62,address,address,train,0
+63,address (postal),address,test,-1
+64,address (speak to),address,train,4
+65,adequate,adequate,test,-1
+66,adjective,adjective,train,4
+67,adjust,adjust,train,1
+68,admiral,admiral,train,0
+69,admire,admire,test,-1
+70,admired,admired,test,-1
+71,adopt,adopt,train,3
+72,adorable,adorable,train,2
+73,adore,adore,train,0
+74,adult,adult,train,3
+75,adultery,adultery,train,0
+76,adults,adults,train,1
+77,advanced,advanced,train,3
+78,advantage,advantage,train,2
+79,adventure,adventure,test,-1
+80,adverb,adverb,test,-1
+81,adverse,adverse,train,1
+82,adversity,adversity,train,1
+83,advice,advice,train,0
+84,advise,advise,test,-1
+85,advisor,advisor,train,2
+86,advisors,advisors,train,2
+87,aeroplane,aeroplane,train,2
+88,afar,afar,test,-1
+89,affair,affair,train,3
+90,affect,affect,test,-1
+91,affection,affection,train,2
+92,affectionate,affectionate,train,0
+93,afford,afford,test,-1
+94,affordable,affordable,train,3
+95,afraid,afraid,test,-1
+96,after,after,train,0
+97,afterlife,afterlife,train,1
+98,age,age,train,4
+99,aged,aged,train,0
+100,agent,agent,test,-1
+101,aggression,aggression,train,3
+102,aggressive,aggressive,test,-1
+103,agile,agile,train,0
+104,agility,agility,train,2
+105,agony,agony,train,3
+106,agree,agree,test,-1
+107,agreement,agreement,test,-1
+108,aid,aid,train,0
+109,aim,aim,test,-1
+110,aim (objective),aim,train,3
+111,aim (target),aim,train,0
+112,air,air,train,1
+113,airplane,airplane,train,0
+114,airport,airport,train,4
+115,aisle,aisle,train,2
+116,albatross,albatross,train,4
+117,album,album,train,4
+118,alcohol,alcohol,train,2
+119,alcoholic,alcoholic,train,4
+120,alert,alert,train,0
+121,algebra,algebra,test,-1
+122,alien,alien,train,0
+123,alimony,alimony,train,2
+124,alive,alive,train,0
+125,all,all,train,4
+126,allergy,allergy,train,3
+127,alley,alley,train,4
+128,alligator,alligator,train,2
+129,allow,allow,train,3
+130,allowed,allowed,train,4
+131,allure,allure,train,1
+132,aloft,aloft,test,-1
+133,alone,alone,train,4
+134,aloof,aloof,train,0
+135,aloud,aloud,test,-1
+136,altar,altar,train,1
+137,alter,alter,train,4
+138,altitude,altitude,train,1
+139,amateur,amateur,train,0
+140,amaze,amaze,train,2
+141,amazing,amazing,train,1
+142,ambassador,ambassador,train,3
+143,amber,amber,train,4
+144,ambition,ambition,test,-1
+145,ambulance,ambulance,train,3
+146,ammunition,ammunition,train,4
+147,amount,amount,train,2
+148,amphibian,amphibian,train,3
+149,amplifier,amplifier,test,-1
+150,amplify,amplify,train,0
+151,amputate,amputate,test,-1
+152,amuse,amuse,train,0
+153,amusement,amusement,train,3
+154,amusing,amusing,train,4
+155,analogue,analogue,train,1
+156,analyst,analyst,train,0
+157,anchor,anchor,test,-1
+158,ancient,ancient,train,3
+159,anecdote,anecdote,train,2
+160,angel,angel,train,4
+161,anger,anger,train,4
+162,angle,angle,train,1
+163,angry,angry,train,2
+164,anguish,anguish,train,3
+165,animal,animal,train,3
+166,animals,animals,train,0
+167,animosity,animosity,test,-1
+168,ankle,ankle,test,-1
+169,annoy,annoy,train,0
+170,annoyance,annoyance,train,0
+171,annoying,annoying,train,3
+172,answer,answer,train,2
+173,ant,ant,train,1
+174,anteater,anteater,train,0
+175,antelope,antelope,train,0
+176,anthem,anthem,train,1
+177,anthropology,anthropology,test,-1
+178,anticipation,anticipation,train,1
+179,anus,anus,test,-1
+180,anxiety,anxiety,train,0
+181,anxious,anxious,test,-1
+182,apathy,apathy,train,2
+183,ape,ape,test,-1
+184,apex,apex,test,-1
+185,apologize,apologize,train,3
+186,apology,apology,train,3
+187,appalling,appalling,train,2
+188,appear,appear,train,0
+189,appearance,appearance,train,4
+190,appeared,appeared,train,4
+191,applause,applause,train,0
+192,apple,apple,train,0
+193,Apple (brand),Apple,train,1
+194,apple (fruit),apple,train,0
+195,appliance,appliance,train,0
+196,applied,applied,train,0
+197,apply,apply,train,4
+198,appoint,appoint,train,0
+199,appointment,appointment,test,-1
+200,appreciate,appreciate,train,4
+201,approval,approval,train,3
+202,approve,approve,train,4
+203,apricot,apricot,test,-1
+204,apron,apron,train,1
+205,aptitude,aptitude,train,0
+206,arch,arch,train,4
+207,archaeology,archaeology,train,3
+208,archer,archer,test,-1
+209,archery,archery,train,1
+210,architect,architect,test,-1
+211,archive,archive,train,0
+212,argue,argue,train,2
+213,argument,argument,train,3
+214,arise,arise,train,0
+215,aristocracy,aristocracy,train,3
+216,aristocratic,aristocratic,train,2
+217,arm,arm,train,0
+218,arm (limb),arm,train,0
+219,arm (weapon),arm,test,-1
+220,armadillo,armadillo,train,0
+221,armed,armed,test,-1
+222,armour,armour,train,1
+223,armoury,armoury,train,4
+224,arms,arms,train,4
+225,arms (limbs),arms,train,4
+226,arms (weapons),arms,train,2
+227,army,army,test,-1
+228,aroma,aroma,test,-1
+229,arouse,arouse,train,0
+230,aroused,aroused,test,-1
+231,array,array,train,2
+232,arrest,arrest,train,4
+233,arrested,arrested,test,-1
+234,arrive,arrive,train,2
+235,arrogant,arrogant,train,4
+236,arrow,arrow,train,3
+237,arrows,arrows,train,2
+238,arse,arse,train,0
+239,arsehole,arsehole,test,-1
+240,arson,arson,test,-1
+241,art,art,train,4
+242,artist,artist,train,4
+243,arts,arts,train,2
+244,ascend,ascend,train,3
+245,ascent,ascent,test,-1
+246,ashamed,ashamed,train,1
+247,ashes,ashes,train,0
+248,aspect,aspect,test,-1
+249,aspirin,aspirin,train,4
+250,ass,ass,train,3
+251,ass (donkey),ass,test,-1
+252,ass (insult),ass,test,-1
+253,assassin,assassin,train,4
+254,assassinate,assassinate,test,-1
+255,assault,assault,train,4
+256,asshole,asshole,train,1
+257,assist,assist,train,0
+258,assistant,assistant,train,1
+259,assuring,assuring,test,-1
+260,asteroid,asteroid,train,4
+261,asthma,asthma,train,2
+262,astonish,astonish,train,4
+263,astonished,astonished,test,-1
+264,astronaut,astronaut,train,1
+265,astronomer,astronomer,train,2
+266,astronomy,astronomy,train,1
+267,athletic,athletic,train,1
+268,athletics,athletics,train,1
+269,atmosphere,atmosphere,train,3
+270,atom,atom,train,0
+271,atomic,atomic,train,3
+272,atoms,atoms,test,-1
+273,atrocious,atrocious,train,3
+274,atrocity,atrocity,train,0
+275,attack,attack,train,2
+276,attacker,attacker,train,1
+277,attempt,attempt,train,3
+278,attendant,attendant,train,0
+279,attention,attention,test,-1
+280,attic,attic,train,4
+281,attitude,attitude,train,2
+282,attract,attract,train,2
+283,attraction,attraction,train,0
+284,attractive,attractive,train,3
+285,attribute,attribute,train,3
+286,auction,auction,test,-1
+287,auctioneer,auctioneer,test,-1
+288,audience,audience,train,1
+289,auditorium,auditorium,train,0
+290,aunt,aunt,test,-1
+291,authentic,authentic,test,-1
+292,author,author,test,-1
+293,autopsy,autopsy,test,-1
+294,autumn,autumn,train,3
+295,avalanche,avalanche,train,0
+296,avenge,avenge,test,-1
+297,avenue,avenue,test,-1
+298,award,award,train,0
+299,awarded,awarded,train,1
+300,aware,aware,train,3
+301,away,away,train,4
+302,awe,awe,train,4
+303,awesome,awesome,train,2
+304,awful,awful,train,2
+305,awkward,awkward,train,0
+306,axe,axe,train,3
+307,axle,axle,train,2
+308,baboon,baboon,test,-1
+309,baby,baby,train,0
+310,background,background,train,3
+311,bacon,bacon,train,3
+312,bacteria,bacteria,train,0
+313,bad,bad,train,2
+314,badge,badge,train,0
+315,badger,badger,test,-1
+316,bag,bag,train,3
+317,baggage,baggage,train,3
+318,bail,bail,train,0
+319,bait,bait,test,-1
+320,bake,bake,train,4
+321,baker,baker,train,0
+322,bald,bald,test,-1
+323,ball,ball,train,2
+324,ball (dance),ball,test,-1
+325,ball (sphere),ball,train,0
+326,balloon,balloon,train,0
+327,ballroom,ballroom,train,3
+328,bamboo,bamboo,train,1
+329,ban,ban,train,3
+330,banal,banal,train,0
+331,banana,banana,train,1
+332,band,band,train,0
+333,band (music),band,test,-1
+334,band (ribbon),band,test,-1
+335,bandage,bandage,train,4
+336,bandit,bandit,test,-1
+337,bandits,bandits,train,4
+338,bang,bang,train,3
+339,banjo,banjo,test,-1
+340,bank,bank,train,2
+341,bank (money),bank,train,3
+342,bank (rely),bank,train,1
+343,bank (river),bank,train,1
+344,banker,banker,train,2
+345,bankrupt,bankrupt,train,3
+346,banks,banks,test,-1
+347,banks (money),banks,train,2
+348,banks (river),banks,train,3
+349,banner,banner,train,2
+350,bar,bar,test,-1
+351,bar (legal),bar,test,-1
+352,bar (metal),bar,train,3
+353,bar (musical),bar,train,1
+354,bar (pub),bar,test,-1
+355,bare,bare,train,0
+356,barely,barely,train,0
+357,barge,barge,train,4
+358,barge (boat),barge,train,1
+359,barge (push),barge,train,2
+360,bark,bark,train,0
+361,bark (dog),bark,train,2
+362,bark (tree),bark,train,3
+363,barley,barley,train,2
+364,barn,barn,train,4
+365,barnacle,barnacle,train,2
+366,baroque,baroque,train,0
+367,barrage,barrage,test,-1
+368,barrel,barrel,train,0
+369,barrier,barrier,train,2
+370,basement,basement,train,1
+371,basket,basket,test,-1
+372,basketball,basketball,train,2
+373,bass,bass,test,-1
+374,bass (fish),bass,train,3
+375,bass (guitar),bass,train,3
+376,bassoon,bassoon,train,0
+377,bastard,bastard,train,3
+378,bastards,bastards,train,0
+379,bat,bat,train,4
+380,bat (animal),bat,train,3
+381,bat (club),bat,test,-1
+382,bath,bath,train,1
+383,bathroom,bathroom,train,1
+384,battered,battered,train,4
+385,battery,battery,train,3
+386,battle,battle,train,1
+387,bayonet,bayonet,test,-1
+388,bazooka,bazooka,train,4
+389,beach,beach,train,2
+390,bead,bead,train,3
+391,beagle,beagle,train,4
+392,beak,beak,train,2
+393,beaker,beaker,test,-1
+394,bean,bean,train,3
+395,bear,bear,train,4
+396,beard,beard,train,1
+397,beast,beast,train,1
+398,beat,beat,train,2
+399,beat (hit),beat,train,2
+400,beat (mix),beat,train,3
+401,beat (rhythm),beat,test,-1
+402,beaten,beaten,train,0
+403,beautician,beautician,train,3
+404,beautiful,beautiful,train,4
+405,beauty,beauty,train,2
+406,beaver,beaver,train,2
+407,become,become,train,2
+408,bed,bed,train,0
+409,bee,bee,train,3
+410,beef,beef,test,-1
+411,beehive,beehive,train,0
+412,beer,beer,train,4
+413,beet,beet,train,1
+414,beetle,beetle,test,-1
+415,befall,befall,train,0
+416,beg,beg,test,-1
+417,beggar,beggar,train,4
+418,begin,begin,test,-1
+419,beginning,beginning,train,3
+420,behalf,behalf,train,0
+421,behave,behave,train,2
+422,behaviour,behaviour,test,-1
+423,behind,behind,train,1
+424,beige,beige,train,2
+425,belfry,belfry,test,-1
+426,belief,belief,test,-1
+427,believe,believe,train,3
+428,bell,bell,test,-1
+429,belly,belly,test,-1
+430,belong,belong,train,1
+431,belt,belt,train,3
+432,bench,bench,train,0
+433,bend,bend,train,0
+434,beneficial,beneficial,train,1
+435,benefit,benefit,train,2
+436,bereavement,bereavement,train,1
+437,berry,berry,test,-1
+438,best,best,test,-1
+439,betray,betray,test,-1
+440,betrayal,betrayal,train,2
+441,beverage,beverage,train,3
+442,beware,beware,train,1
+443,bicycle,bicycle,test,-1
+444,bid,bid,train,3
+445,bigot,bigot,train,0
+446,bike,bike,train,1
+447,billion,billion,test,-1
+448,binder,binder,train,2
+449,biology,biology,train,1
+450,bird,bird,train,0
+451,birth,birth,train,0
+452,birthday,birthday,train,0
+453,biscuit,biscuit,test,-1
+454,bishop,bishop,train,3
+455,bison,bison,train,4
+456,bit,bit,train,2
+457,bit (bite),bit,test,-1
+458,bit (horse bridal),bit,train,3
+459,bit (small amount),bit,train,3
+460,bitch,bitch,train,2
+461,bitchy,bitchy,train,0
+462,bitter,bitter,train,2
+463,bizarre,bizarre,train,0
+464,black,black,train,2
+465,blackmail,blackmail,test,-1
+466,blacksmith,blacksmith,train,4
+467,blade,blade,train,4
+468,blame,blame,test,-1
+469,bland,bland,train,2
+470,blank,blank,train,4
+471,blasphemy,blasphemy,test,-1
+472,blaze,blaze,test,-1
+473,blazes,blazes,test,-1
+474,bleak,bleak,train,4
+475,blend,blend,train,1
+476,blender,blender,train,0
+477,bless,bless,train,3
+478,blessed,blessed,test,-1
+479,blessing,blessing,test,-1
+480,blessings,blessings,train,2
+481,blimp,blimp,train,3
+482,blind,blind,train,2
+483,bliss,bliss,train,0
+484,blister,blister,train,1
+485,block,block,test,-1
+486,bloke,bloke,test,-1
+487,blond,blond,train,2
+488,blonde,blonde,train,4
+489,blood,blood,train,2
+490,bloody,bloody,train,0
+491,bloom,bloom,test,-1
+492,blossom,blossom,train,4
+493,blouse,blouse,train,2
+494,blow,blow,train,0
+495,blow (hit),blow,train,0
+496,blow (wind),blow,train,2
+497,blubber,blubber,test,-1
+498,blubber (cry),blubber,train,0
+499,blubber (fat),blubber,train,4
+500,blue,blue,train,1
+501,blueberry,blueberry,test,-1
+502,bluff,bluff,train,4
+503,blunder,blunder,train,3
+504,blunt,blunt,train,4
+505,board,board,test,-1
+506,board (enter),board,train,0
+507,board (executive),board,train,0
+508,board (wooden),board,train,0
+509,boarded,boarded,train,2
+510,boast,boast,train,4
+511,boastful,boastful,train,0
+512,boat,boat,train,4
+513,body,body,train,3
+514,boil,boil,train,3
+515,boiler,boiler,train,3
+516,bold,bold,train,2
+517,bollocks,bollocks,train,0
+518,bomb,bomb,train,0
+519,bomber,bomber,train,3
+520,bond,bond,train,3
+521,bondage,bondage,train,2
+522,bonds,bonds,train,2
+523,bonds (money),bonds,train,4
+524,bonds (restraints),bonds,train,4
+525,bone,bone,train,4
+526,bones,bones,train,3
+527,bongo,bongo,test,-1
+528,bonnet,bonnet,train,1
+529,bonus,bonus,train,3
+530,book,book,test,-1
+531,book (read),book,train,1
+532,book (reserve),book,train,1
+533,bookcase,bookcase,test,-1
+534,boom,boom,test,-1
+535,boost,boost,train,0
+536,boot,boot,train,3
+537,boot (car),boot,train,4
+538,boot (evict),boot,test,-1
+539,boot (shoe),boot,train,4
+540,bored,bored,train,0
+541,boredom,boredom,train,2
+542,boring,boring,train,2
+543,born,born,train,0
+544,borrow,borrow,test,-1
+545,bosom,bosom,train,3
+546,boss,boss,train,1
+547,botanist,botanist,train,1
+548,botany,botany,train,3
+549,bother,bother,test,-1
+550,bottle,bottle,train,1
+551,bottom,bottom,train,0
+552,bought,bought,train,3
+553,boulder,boulder,test,-1
+554,bounce,bounce,train,1
+555,bouncy,bouncy,test,-1
+556,bound,bound,train,3
+557,bouquet,bouquet,train,1
+558,bout,bout,train,1
+559,bow,bow,train,4
+560,bow (bend),bow,train,2
+561,bow (ribbon),bow,test,-1
+562,bow (ship),bow,train,4
+563,bow (weapon),bow,train,4
+564,bowel,bowel,train,0
+565,bowl,bowl,train,0
+566,box,box,train,0
+567,box (container),box,train,0
+568,box (sport),box,train,0
+569,boxer,boxer,train,4
+570,boxer (dog),boxer,train,1
+571,boxer (fighter),boxer,train,3
+572,boxing,boxing,train,1
+573,boy,boy,train,1
+574,boycott,boycott,train,4
+575,bra,bra,train,3
+576,bracelet,bracelet,test,-1
+577,bracket,bracket,test,-1
+578,brain,brain,train,1
+579,brainy,brainy,train,0
+580,brake,brake,train,4
+581,brand,brand,train,1
+582,brass,brass,test,-1
+583,brasserie,brasserie,train,3
+584,brassiere,brassiere,test,-1
+585,brave,brave,train,0
+586,bravery,bravery,test,-1
+587,brazen,brazen,train,2
+588,breach,breach,train,3
+589,bread,bread,test,-1
+590,break,break,train,3
+591,break (destroy),break,train,3
+592,break (luck),break,train,1
+593,break (rest),break,train,2
+594,breakfast,breakfast,train,0
+595,breast,breast,train,4
+596,breasts,breasts,train,0
+597,breeze,breeze,train,2
+598,brew,brew,test,-1
+599,brewer,brewer,test,-1
+600,bribe,bribe,train,4
+601,bridal,bridal,train,1
+602,bridal (horse),bridal,train,0
+603,bridal (marriage),bridal,train,3
+604,bride,bride,train,0
+605,bridegroom,bridegroom,test,-1
+606,bridesmaid,bridesmaid,train,4
+607,bridesmaids,bridesmaids,train,3
+608,bridge,bridge,train,4
+609,bridge (card game),bridge,train,3
+610,bridge (structure),bridge,train,1
+611,brief,brief,test,-1
+612,bright,bright,train,1
+613,bright (light),bright,train,0
+614,bright (smart),bright,train,3
+615,brilliant,brilliant,train,0
+616,brilliant (great),brilliant,train,4
+617,brilliant (intelligent),brilliant,train,1
+618,brilliant (luminous),brilliant,train,0
+619,brink,brink,train,2
+620,brisk,brisk,train,1
+621,broccoli,broccoli,train,0
+622,broken,broken,train,0
+623,bronze,bronze,train,4
+624,broom,broom,test,-1
+625,brother,brother,test,-1
+626,brow,brow,test,-1
+627,brown,brown,train,0
+628,brunch,brunch,train,3
+629,brunette,brunette,train,3
+630,brush,brush,train,2
+631,brushed,brushed,train,1
+632,brutal,brutal,train,2
+633,brute,brute,train,0
+634,bubble,bubble,train,3
+635,bubbly,bubbly,train,4
+636,buffalo,buffalo,train,3
+637,bugle,bugle,train,1
+638,build,build,train,4
+639,builder,builder,train,1
+640,building,building,train,1
+641,bulb,bulb,train,2
+642,bulb (light),bulb,test,-1
+643,bulb (plant),bulb,train,0
+644,bulge,bulge,train,0
+645,bulk,bulk,train,4
+646,bull,bull,train,4
+647,bulldozer,bulldozer,train,1
+648,bullet,bullet,train,1
+649,bullish,bullish,train,2
+650,bully,bully,train,0
+651,bundle,bundle,train,2
+652,bungalow,bungalow,train,0
+653,bunk,bunk,test,-1
+654,bunk (bed),bunk,test,-1
+655,bunk (truant),bunk,test,-1
+656,bunny,bunny,train,2
+657,buoy,buoy,test,-1
+658,burden,burden,train,1
+659,burger,burger,train,4
+660,burglar,burglar,train,1
+661,burglary,burglary,train,3
+662,burgle,burgle,train,2
+663,burial,burial,train,4
+664,burn,burn,train,2
+665,burner,burner,train,1
+666,burnt,burnt,train,4
+667,burst,burst,train,4
+668,bury,bury,train,0
+669,bus,bus,train,1
+670,business,business,test,-1
+671,businessman,businessman,train,4
+672,bust,bust,train,2
+673,bust (break),bust,train,4
+674,bust (breasts),bust,train,0
+675,bust (sculpture),bust,train,4
+676,busy,busy,test,-1
+677,busybody,busybody,test,-1
+678,butcher,butcher,train,1
+679,butler,butler,train,0
+680,butt,butt,train,0
+681,butter,butter,test,-1
+682,butterfly,butterfly,train,1
+683,button,button,test,-1
+684,buy,buy,train,3
+685,buzzard,buzzard,train,2
+686,cabin,cabin,train,3
+687,cabinet,cabinet,train,2
+688,cabinet (closet),cabinet,train,3
+689,cabinet (council),cabinet,train,2
+690,cacti,cacti,train,0
+691,cactus,cactus,test,-1
+692,cafe,cafe,train,3
+693,cake,cake,test,-1
+694,cakes,cakes,train,3
+695,calcium,calcium,train,1
+696,calculus,calculus,test,-1
+697,calendar,calendar,train,2
+698,calf,calf,train,4
+699,calf (cow),calf,train,4
+700,calf (muscle),calf,train,1
+701,call,call,train,0
+702,call (shout),call,train,2
+703,call (telephone),call,train,2
+704,call (visit),call,train,3
+705,calm,calm,test,-1
+706,camel,camel,train,0
+707,camera,camera,train,2
+708,camouflage,camouflage,train,0
+709,camp,camp,train,4
+710,camp (effeminate),camp,train,2
+711,camp (tents),camp,test,-1
+712,camper,camper,test,-1
+713,campus,campus,train,4
+714,canal,canal,train,2
+715,cancer,cancer,train,3
+716,candidate,candidate,train,4
+717,candle,candle,train,4
+718,candy,candy,test,-1
+719,candyfloss,candyfloss,train,2
+720,cane,cane,train,0
+721,cane (beat),cane,test,-1
+722,cane (stick),cane,train,3
+723,cane (sugar),cane,train,4
+724,cannon,cannon,test,-1
+725,canoe,canoe,train,0
+726,canyon,canyon,train,3
+727,cap,cap,train,1
+728,cap (hat),cap,train,4
+729,cap (limit),cap,train,1
+730,capable,capable,test,-1
+731,capacity,capacity,test,-1
+732,cape,cape,train,4
+733,captivate,captivate,test,-1
+734,captivating,captivating,test,-1
+735,captive,captive,train,2
+736,capture,capture,train,0
+737,car,car,test,-1
+738,caravan,caravan,train,3
+739,carbohydrate,carbohydrate,train,2
+740,carbon,carbon,train,4
+741,carcass,carcass,train,2
+742,card,card,test,-1
+743,care,care,train,2
+744,career,career,train,0
+745,careful,careful,train,0
+746,caress,caress,test,-1
+747,carnival,carnival,test,-1
+748,carol,carol,test,-1
+749,carp,carp,train,3
+750,carpenter,carpenter,train,3
+751,carpet,carpet,test,-1
+752,carriage,carriage,train,0
+753,carrot,carrot,train,4
+754,carry,carry,train,3
+755,carve,carve,train,0
+756,case,case,train,0
+757,case (container),case,train,0
+758,case (instance),case,train,2
+759,case (legal),case,train,0
+760,cash,cash,train,4
+761,cashier,cashier,train,1
+762,casino,casino,train,3
+763,cast,cast,test,-1
+764,cast (actors),cast,test,-1
+765,cast (plaster bandage),cast,test,-1
+766,cast (throw),cast,train,4
+767,castle,castle,train,2
+768,casual,casual,train,3
+769,casualty,casualty,train,4
+770,cat,cat,train,4
+771,catapult,catapult,train,1
+772,catastrophe,catastrophe,train,2
+773,catch,catch,train,1
+774,catch (a ball),catch,train,3
+775,catch (drawback),catch,train,4
+776,catch (restraint),catch,test,-1
+777,catch (romantic),catch,train,0
+778,caterpillar,caterpillar,train,3
+779,cathedral,cathedral,train,2
+780,cattle,cattle,train,2
+781,caught,caught,train,1
+782,cauliflower,cauliflower,train,2
+783,caution,caution,train,0
+784,cautious,cautious,train,4
+785,cave,cave,train,1
+786,caviar,caviar,train,2
+787,cavity,cavity,test,-1
+788,cease,cease,train,2
+789,ceiling,ceiling,train,0
+790,celebrate,celebrate,train,0
+791,celebration,celebration,train,3
+792,celebrity,celebrity,train,3
+793,celery,celery,train,3
+794,cell,cell,test,-1
+795,cell (biological),cell,train,3
+796,cell (jail),cell,train,1
+797,cellar,cellar,train,4
+798,cello,cello,test,-1
+799,cells,cells,train,2
+800,cement,cement,test,-1
+801,cemetery,cemetery,train,1
+802,cervix,cervix,train,0
+803,chain,chain,test,-1
+804,chair,chair,train,4
+805,chair (head),chair,test,-1
+806,chair (seat),chair,train,3
+807,chalice,chalice,test,-1
+808,chalk,chalk,train,3
+809,chameleon,chameleon,train,1
+810,champion,champion,test,-1
+811,chance,chance,test,-1
+812,chandelier,chandelier,test,-1
+813,change,change,train,3
+814,change (coins),change,train,3
+815,change (transform),change,train,4
+816,chaos,chaos,train,1
+817,chaotic,chaotic,train,1
+818,chapel,chapel,train,1
+819,charge,charge,train,2
+820,charge (card),charge,train,1
+821,charge (dependent),charge,train,2
+822,charge (electric),charge,train,3
+823,charge (price),charge,train,4
+824,charge (rush),charge,train,3
+825,charity,charity,train,4
+826,charlatan,charlatan,train,3
+827,charm,charm,train,3
+828,charm (lucky),charm,train,0
+829,charm (social allure),charm,test,-1
+830,charming,charming,train,4
+831,chasm,chasm,train,0
+832,chauffeur,chauffeur,train,3
+833,cheap,cheap,test,-1
+834,check,check,train,2
+835,cheek,cheek,train,1
+836,cheer,cheer,train,1
+837,cheer (happiness),cheer,train,3
+838,cheer (support),cheer,test,-1
+839,cheerful,cheerful,train,1
+840,cheers,cheers,train,1
+841,cheese,cheese,train,0
+842,cheetah,cheetah,test,-1
+843,chef,chef,train,0
+844,chemist,chemist,train,2
+845,chemistry,chemistry,train,2
+846,chemistry (rapport),chemistry,train,4
+847,chemistry (science),chemistry,train,1
+848,cheque,cheque,test,-1
+849,cherry,cherry,train,3
+850,chess,chess,train,2
+851,chest,chest,train,4
+852,chest (cabinet),chest,train,1
+853,chest (torso),chest,train,4
+854,chestnut,chestnut,train,4
+855,chew,chew,train,2
+856,chewy,chewy,test,-1
+857,chief,chief,train,0
+858,chihuahua,chihuahua,train,2
+859,child,child,train,0
+860,children,children,train,4
+861,chime,chime,train,3
+862,chimpanzee,chimpanzee,train,0
+863,chin,chin,train,4
+864,chip,chip,train,0
+865,chipmunk,chipmunk,test,-1
+866,chips,chips,train,1
+867,chisel,chisel,train,2
+868,chocolate,chocolate,train,0
+869,choir,choir,train,0
+870,choke,choke,train,4
+871,choked,choked,train,0
+872,choose,choose,train,3
+873,choral,choral,train,3
+874,chord,chord,train,1
+875,chose,chose,train,1
+876,Christmas,Christmas,train,4
+877,chubby,chubby,test,-1
+878,chunk,chunk,train,4
+879,church,church,test,-1
+880,chute,chute,train,1
+881,cigar,cigar,test,-1
+882,cigarette,cigarette,train,2
+883,cinema,cinema,train,1
+884,circle,circle,train,3
+885,circuit,circuit,train,3
+886,circular,circular,train,3
+887,circulate,circulate,train,0
+888,circulation,circulation,train,1
+889,circumstances,circumstances,test,-1
+890,circus,circus,train,2
+891,citation,citation,train,2
+892,cite,cite,train,3
+893,city,city,test,-1
+894,civilian,civilian,train,4
+895,civilization,civilization,train,4
+896,civilized,civilized,test,-1
+897,clam,clam,train,1
+898,clan,clan,test,-1
+899,clarinet,clarinet,train,4
+900,class,class,train,2
+901,class (school),class,train,4
+902,class (status),class,train,3
+903,classical,classical,test,-1
+904,classify,classify,train,1
+905,clause,clause,train,1
+906,claw,claw,train,3
+907,claws,claws,test,-1
+908,claymore,claymore,train,1
+909,clean,clean,train,1
+910,cleaner,cleaner,train,1
+911,cleaner (maid),cleaner,test,-1
+912,cleaner (more clean),cleaner,train,1
+913,clear,clear,train,3
+914,clergy,clergy,train,3
+915,clever,clever,test,-1
+916,click,click,train,2
+917,client,client,train,3
+918,cliff,cliff,train,4
+919,climate,climate,train,4
+920,climax,climax,train,3
+921,climb,climb,train,1
+922,climber,climber,train,3
+923,cling,cling,train,1
+924,clingy,clingy,train,4
+925,cloak,cloak,test,-1
+926,clock,clock,test,-1
+927,clone,clone,train,0
+928,close,close,train,4
+929,close (near),close,train,1
+930,close (stairwell),close,train,1
+931,closure,closure,train,0
+932,cloth,cloth,test,-1
+933,clothes,clothes,train,3
+934,clothing,clothing,train,3
+935,cloud,cloud,train,3
+936,cloud (sky),cloud,train,3
+937,cloud (spoil),cloud,train,0
+938,cloudy,cloudy,train,3
+939,clove,clove,train,3
+940,clover,clover,train,2
+941,clown,clown,train,1
+942,club,club,train,1
+943,club (card suit),club,train,3
+944,club (disco),club,test,-1
+945,club (hit),club,train,0
+946,club (organisation),club,train,3
+947,club (tool),club,train,2
+948,clue,clue,train,1
+949,clueless,clueless,train,0
+950,clumsy,clumsy,train,3
+951,cluster,cluster,train,3
+952,clutch,clutch,test,-1
+953,clutch (bag),clutch,train,4
+954,clutch (car),clutch,train,4
+955,clutch (grab),clutch,train,3
+956,clutter,clutter,train,4
+957,coach,coach,train,0
+958,coach (bus),coach,train,1
+959,coach (trainer),coach,train,4
+960,coarse,coarse,train,0
+961,coast,coast,train,2
+962,coast (beach),coast,train,2
+963,coast (glide),coast,train,3
+964,coaster,coaster,test,-1
+965,coat,coat,train,1
+966,coat (cover),coat,train,3
+967,coat (jacket),coat,train,1
+968,cobble,cobble,train,2
+969,cock,cock,test,-1
+970,cock (bird),cock,train,3
+971,cock (dick),cock,train,4
+972,cock (tilt),cock,train,1
+973,cockerel,cockerel,train,1
+974,cockney,cockney,train,3
+975,cockroach,cockroach,train,4
+976,cocktail,cocktail,train,1
+977,cod,cod,test,-1
+978,code,code,test,-1
+979,coerce,coerce,train,1
+980,coffee,coffee,train,4
+981,coffin,coffin,train,1
+982,coin,coin,train,2
+983,coke,coke,train,3
+984,coke (coal),coke,train,3
+985,coke (cocaine),coke,train,1
+986,coke (cola),coke,train,2
+987,cola,cola,train,3
+988,cold,cold,train,3
+989,cold (illness),cold,train,3
+990,cold (temperature),cold,train,1
+991,collage,collage,train,4
+992,collar,collar,train,3
+993,collate,collate,train,0
+994,collect,collect,test,-1
+995,college,college,train,4
+996,colonel,colonel,test,-1
+997,colony,colony,train,2
+998,colour,colour,train,2
+999,column,column,train,0
+1000,comb,comb,train,2
+1001,combat,combat,train,0
+1002,combatant,combatant,test,-1
+1003,combustion,combustion,train,1
+1004,comedian,comedian,train,2
+1005,comedy,comedy,train,2
+1006,comet,comet,train,0
+1007,comfort,comfort,train,3
+1008,comfortable,comfortable,train,2
+1009,comma,comma,train,2
+1010,command,command,train,0
+1011,commander,commander,train,1
+1012,commanding,commanding,train,4
+1013,comment,comment,train,3
+1014,committee,committee,train,2
+1015,common,common,train,4
+1016,communication,communication,train,4
+1017,compare,compare,train,1
+1018,comparison,comparison,train,0
+1019,compass,compass,train,1
+1020,compete,compete,test,-1
+1021,competence,competence,train,4
+1022,competent,competent,test,-1
+1023,competition,competition,train,1
+1024,complement,complement,train,0
+1025,complete,complete,test,-1
+1026,complex,complex,train,2
+1027,complex (behaviour),complex,train,0
+1028,complex (buildings),complex,train,4
+1029,complex (difficult),complex,train,0
+1030,complicated,complicated,train,0
+1031,compliment,compliment,train,2
+1032,compose,compose,test,-1
+1033,composer,composer,test,-1
+1034,compute,compute,train,0
+1035,computer,computer,train,2
+1036,comrade,comrade,train,2
+1037,conceal,conceal,train,2
+1038,concealed,concealed,test,-1
+1039,concentrate,concentrate,test,-1
+1040,concept,concept,train,3
+1041,conceptual,conceptual,train,0
+1042,concert,concert,train,0
+1043,conclude,conclude,train,2
+1044,conclusion,conclusion,test,-1
+1045,concoct,concoct,train,4
+1046,concoction,concoction,test,-1
+1047,concrete,concrete,test,-1
+1048,condemn,condemn,train,2
+1049,condescend,condescend,test,-1
+1050,condescending,condescending,train,3
+1051,conductor,conductor,train,0
+1052,confer,confer,train,0
+1053,conference,conference,train,2
+1054,confess,confess,train,1
+1055,confetti,confetti,test,-1
+1056,confide,confide,train,0
+1057,confidence,confidence,test,-1
+1058,confident,confident,train,2
+1059,confirm,confirm,train,4
+1060,confirmation,confirmation,train,4
+1061,conform,conform,train,0
+1062,conformity,conformity,train,4
+1063,confuse,confuse,train,4
+1064,confused,confused,train,1
+1065,confusion,confusion,train,3
+1066,connect,connect,train,4
+1067,connection,connection,train,2
+1068,connoisseur,connoisseur,train,0
+1069,conquer,conquer,train,4
+1070,conqueror,conqueror,train,1
+1071,conquest,conquest,test,-1
+1072,consent,consent,train,2
+1073,console,console,test,-1
+1074,consonant,consonant,test,-1
+1075,construction,construction,test,-1
+1076,consult,consult,train,4
+1077,contain,contain,train,4
+1078,container,container,train,2
+1079,contempt,contempt,train,2
+1080,contend,contend,train,2
+1081,contender,contender,train,4
+1082,content,content,train,4
+1083,content (contents),content,train,2
+1084,content (happy),content,test,-1
+1085,contents,contents,train,1
+1086,context,context,test,-1
+1087,continent,continent,train,3
+1088,continental,continental,train,1
+1089,contract,contract,train,1
+1090,contract (agreement),contract,test,-1
+1091,contract (catch),contract,train,1
+1092,contribute,contribute,train,2
+1093,contribution,contribution,train,2
+1094,convene,convene,test,-1
+1095,convener,convener,test,-1
+1096,convent,convent,train,0
+1097,convention,convention,test,-1
+1098,convert,convert,train,3
+1099,convict,convict,train,2
+1100,conviction,conviction,train,2
+1101,convoy,convoy,test,-1
+1102,cook,cook,train,0
+1103,cooker,cooker,test,-1
+1104,cool,cool,train,1
+1105,cool (popular),cool,train,1
+1106,cool (temperature),cool,train,1
+1107,cooperate,cooperate,train,3
+1108,copy,copy,train,0
+1109,coral,coral,train,3
+1110,cord,cord,train,1
+1111,core,core,train,3
+1112,cork,cork,train,2
+1113,corn,corn,train,0
+1114,corn (foot),corn,train,0
+1115,corn (maize),corn,test,-1
+1116,corner,corner,train,0
+1117,corner (edge),corner,test,-1
+1118,corner (surround),corner,train,4
+1119,cornered,cornered,train,0
+1120,cornflour,cornflour,train,3
+1121,corporation,corporation,test,-1
+1122,corpse,corpse,train,4
+1123,corridor,corridor,train,1
+1124,corrupt,corrupt,train,2
+1125,cortex,cortex,train,2
+1126,cost,cost,test,-1
+1127,costly,costly,train,1
+1128,costume,costume,test,-1
+1129,cosy,cosy,test,-1
+1130,cottage,cottage,train,1
+1131,cotton,cotton,train,3
+1132,couch,couch,train,2
+1133,couch (express),couch,train,2
+1134,couch (sofa),couch,train,2
+1135,cough,cough,train,0
+1136,councillor,councillor,train,3
+1137,counsellor,counsellor,train,1
+1138,count,count,train,1
+1139,count (numbers),count,train,4
+1140,count (title),count,train,2
+1141,counter,counter,train,4
+1142,counter (keeping account),counter,train,2
+1143,counter (oppose),counter,train,1
+1144,counter (worktop),counter,test,-1
+1145,country,country,train,4
+1146,county,county,train,1
+1147,coup,coup,train,4
+1148,couple,couple,train,4
+1149,couple (a few),couple,train,0
+1150,couple (romantic pair),couple,train,4
+1151,courage,courage,train,0
+1152,courageous,courageous,train,1
+1153,course,course,train,2
+1154,course (class),course,train,4
+1155,course (path),course,train,4
+1156,court,court,train,4
+1157,court (law),court,train,0
+1158,court (sport),court,test,-1
+1159,court (woo),court,train,1
+1160,courtship,courtship,train,4
+1161,courtyard,courtyard,train,0
+1162,cover,cover,train,0
+1163,covert,covert,test,-1
+1164,cow,cow,train,0
+1165,coward,coward,train,3
+1166,cowardice,cowardice,train,4
+1167,cowardly,cowardly,train,4
+1168,cowboy,cowboy,test,-1
+1169,cowboy (reckless),cowboy,train,4
+1170,cowboy (wild west),cowboy,train,0
+1171,crab,crab,train,1
+1172,crab (cranky person),crab,train,0
+1173,crab (shellfish),crab,test,-1
+1174,cradle,cradle,train,0
+1175,craft,craft,test,-1
+1176,craft (skill),craft,test,-1
+1177,craft (vessel),craft,train,2
+1178,crag,crag,train,1
+1179,cranium,cranium,train,2
+1180,crank,crank,train,1
+1181,crank (grouch),crank,test,-1
+1182,crank (winch),crank,train,3
+1183,crap,crap,test,-1
+1184,crash,crash,train,4
+1185,crater,crater,train,1
+1186,crawl,crawl,test,-1
+1187,crayon,crayon,train,0
+1188,crazy,crazy,test,-1
+1189,cream,cream,train,1
+1190,create,create,train,2
+1191,creator,creator,train,4
+1192,creature,creature,train,0
+1193,credit,credit,test,-1
+1194,credit (money),credit,test,-1
+1195,credit (praise),credit,train,2
+1196,creek,creek,train,1
+1197,creep,creep,test,-1
+1198,crest,crest,train,2
+1199,crevice,crevice,test,-1
+1200,cricket,cricket,test,-1
+1201,cricket (insect),cricket,train,1
+1202,cricket (sport),cricket,train,3
+1203,crime,crime,train,2
+1204,criminal,criminal,train,0
+1205,crisis,crisis,train,3
+1206,crisp,crisp,train,2
+1207,crisp (chip),crisp,train,1
+1208,crisp (sharp),crisp,train,2
+1209,critic,critic,test,-1
+1210,criticism,criticism,train,0
+1211,criticize,criticize,train,0
+1212,crocodile,crocodile,test,-1
+1213,crook,crook,train,1
+1214,crook (criminal),crook,train,4
+1215,crook (stick),crook,test,-1
+1216,crop,crop,train,0
+1217,crops,crops,train,4
+1218,cross,cross,train,4
+1219,cross (an object),cross,test,-1
+1220,cross (annoyed),cross,test,-1
+1221,cross (offend),cross,train,0
+1222,cross (pass),cross,train,0
+1223,crossbow,crossbow,test,-1
+1224,crossed,crossed,train,0
+1225,crow,crow,train,0
+1226,crowd,crowd,train,1
+1227,crown,crown,train,1
+1228,crucifix,crucifix,train,1
+1229,crucify,crucify,train,2
+1230,crude,crude,train,3
+1231,cruel,cruel,test,-1
+1232,cruise,cruise,train,2
+1233,crumb,crumb,train,1
+1234,crumble,crumble,train,2
+1235,crunch,crunch,test,-1
+1236,crunchy,crunchy,train,1
+1237,crush,crush,train,1
+1238,crushed,crushed,train,1
+1239,crust,crust,train,2
+1240,crutch,crutch,train,3
+1241,cry,cry,train,2
+1242,cry (shout),cry,test,-1
+1243,cry (weep),cry,train,4
+1244,crying,crying,test,-1
+1245,crystal,crystal,train,3
+1246,cube,cube,train,2
+1247,cuddle,cuddle,train,3
+1248,cues,cues,train,3
+1249,cues (prompts),cues,train,2
+1250,cues (snooker),cues,train,4
+1251,cuisine,cuisine,train,1
+1252,cultural,cultural,train,4
+1253,culture,culture,train,0
+1254,cunning,cunning,train,3
+1255,cunt,cunt,test,-1
+1256,cup,cup,train,4
+1257,curb,curb,train,1
+1258,cure,cure,train,0
+1259,curious,curious,train,3
+1260,currant,currant,train,0
+1261,currency,currency,test,-1
+1262,current,current,train,3
+1263,curry,curry,train,0
+1264,curse,curse,train,1
+1265,curtain,curtain,train,3
+1266,cushion,cushion,train,3
+1267,custom,custom,train,4
+1268,cut,cut,test,-1
+1269,cut (clip),cut,train,3
+1270,cut (of meat),cut,train,0
+1271,cut (share),cut,train,2
+1272,cut (wound),cut,test,-1
+1273,cute,cute,train,3
+1274,cycle,cycle,train,2
+1275,cyclone,cyclone,train,4
+1276,cymbals,cymbals,train,4
+1277,cynical,cynical,train,1
+1278,Dad,Dad,train,1
+1279,daffodil,daffodil,train,3
+1280,dagger,dagger,train,3
+1281,daisy,daisy,test,-1
+1282,damage,damage,train,4
+1283,damaged,damaged,train,1
+1284,Dame,Dame,train,2
+1285,damp,damp,train,3
+1286,damsel,damsel,train,2
+1287,dance,dance,train,3
+1288,dancer,dancer,train,0
+1289,dancing,dancing,train,1
+1290,dandruff,dandruff,train,3
+1291,danger,danger,train,4
+1292,dangerous,dangerous,test,-1
+1293,dangle,dangle,train,0
+1294,dapper,dapper,train,0
+1295,dare,dare,test,-1
+1296,dark,dark,train,4
+1297,darkness,darkness,train,0
+1298,darling,darling,train,1
+1299,data,data,train,1
+1300,date,date,train,4
+1301,date (calendar),date,train,3
+1302,date (fruit),date,test,-1
+1303,date (romantic),date,train,1
+1304,daughter,daughter,train,3
+1305,dawn,dawn,test,-1
+1306,daybreak,daybreak,train,4
+1307,daylight,daylight,train,3
+1308,daze,daze,train,3
+1309,dazzle,dazzle,train,1
+1310,dead,dead,train,2
+1311,deaf,deaf,train,3
+1312,deal,deal,train,4
+1313,deal (bargain),deal,train,1
+1314,deal (playing cards),deal,train,3
+1315,deal (with),deal,test,-1
+1316,dear,dear,train,2
+1317,death,death,train,2
+1318,debacle,debacle,train,3
+1319,debt,debt,test,-1
+1320,debtor,debtor,train,1
+1321,decadent,decadent,test,-1
+1322,decay,decay,test,-1
+1323,deceit,deceit,test,-1
+1324,deceive,deceive,train,4
+1325,decent,decent,train,1
+1326,deception,deception,train,1
+1327,deck,deck,train,2
+1328,deck (cards),deck,train,3
+1329,deck (ship),deck,train,4
+1330,declare,declare,test,-1
+1331,decompose,decompose,train,4
+1332,decorate,decorate,train,3
+1333,decoration,decoration,train,3
+1334,decorator,decorator,test,-1
+1335,decree,decree,train,0
+1336,deduct,deduct,train,1
+1337,deduction,deduction,train,2
+1338,deed,deed,train,0
+1339,deep,deep,train,2
+1340,deer,deer,train,0
+1341,defame,defame,train,3
+1342,defeat,defeat,train,4
+1343,defiant,defiant,train,3
+1344,define,define,test,-1
+1345,definition,definition,test,-1
+1346,deformed,deformed,train,1
+1347,defy,defy,train,2
+1348,dejected,dejected,train,4
+1349,delay,delay,train,2
+1350,delicious,delicious,test,-1
+1351,delight,delight,test,-1
+1352,delighted,delighted,train,2
+1353,delightful,delightful,train,4
+1354,delirium,delirium,train,2
+1355,delude,delude,train,3
+1356,deluded,deluded,train,1
+1357,deluge,deluge,train,2
+1358,democracy,democracy,train,4
+1359,democratic,democratic,train,2
+1360,demolish,demolish,train,0
+1361,demon,demon,test,-1
+1362,dense,dense,train,0
+1363,dentist,dentist,train,4
+1364,depress,depress,train,2
+1365,depressed,depressed,train,4
+1366,depression,depression,train,1
+1367,derelict,derelict,train,3
+1368,descend,descend,train,2
+1369,descent,descent,train,4
+1370,describe,describe,test,-1
+1371,description,description,train,0
+1372,desert,desert,train,1
+1373,deserve,deserve,train,2
+1374,deserving,deserving,test,-1
+1375,design,design,train,0
+1376,designer,designer,train,2
+1377,desirable,desirable,train,1
+1378,desire,desire,train,1
+1379,desk,desk,test,-1
+1380,desks,desks,train,3
+1381,desolate,desolate,train,2
+1382,despair,despair,train,2
+1383,desperate,desperate,train,0
+1384,desperation,desperation,train,4
+1385,despise,despise,train,2
+1386,dessert,dessert,train,3
+1387,destination,destination,train,3
+1388,destiny,destiny,train,4
+1389,destroy,destroy,train,3
+1390,destroyer,destroyer,train,2
+1391,destruction,destruction,train,0
+1392,detach,detach,test,-1
+1393,detached,detached,test,-1
+1394,detail,detail,train,3
+1395,detailed,detailed,train,1
+1396,determination,determination,train,4
+1397,determine,determine,train,0
+1398,determined,determined,train,1
+1399,detest,detest,train,2
+1400,detonate,detonate,test,-1
+1401,detonation,detonation,train,0
+1402,develop,develop,train,1
+1403,development,development,train,2
+1404,deviant,deviant,train,2
+1405,deviation,deviation,train,0
+1406,device,device,test,-1
+1407,devil,devil,train,0
+1408,devise,devise,train,2
+1409,devote,devote,train,4
+1410,devoted,devoted,test,-1
+1411,devotion,devotion,train,0
+1412,diabetes,diabetes,train,0
+1413,diamond,diamond,train,0
+1414,diamonds,diamonds,train,2
+1415,dice,dice,train,3
+1416,dictionary,dictionary,train,2
+1417,die,die,train,0
+1418,died,died,train,3
+1419,diffusion,diffusion,test,-1
+1420,digest,digest,test,-1
+1421,digestion,digestion,train,0
+1422,digit,digit,train,1
+1423,digit (finger),digit,train,2
+1424,digit (number),digit,train,0
+1425,digital,digital,test,-1
+1426,digits,digits,train,0
+1427,digits (fingers),digits,train,0
+1428,digits (numbers),digits,train,2
+1429,dignified,dignified,train,1
+1430,dignity,dignity,train,2
+1431,dildo,dildo,train,1
+1432,dim,dim,test,-1
+1433,dinner,dinner,test,-1
+1434,dinosaur,dinosaur,train,0
+1435,diploma,diploma,train,3
+1436,diplomat,diplomat,test,-1
+1437,dire,dire,train,0
+1438,direct,direct,train,0
+1439,direction,direction,train,3
+1440,dirt,dirt,train,2
+1441,dirty,dirty,train,3
+1442,disappoint,disappoint,train,2
+1443,disappointed,disappointed,train,2
+1444,disaster,disaster,train,0
+1445,disband,disband,train,4
+1446,disciple,disciple,train,2
+1447,discipline,discipline,train,3
+1448,disclose,disclose,test,-1
+1449,disclosure,disclosure,train,1
+1450,disco,disco,train,1
+1451,discomfort,discomfort,train,0
+1452,disconnect,disconnect,train,2
+1453,discourage,discourage,train,3
+1454,discover,discover,test,-1
+1455,discovery,discovery,train,1
+1456,discrete,discrete,test,-1
+1457,discretion,discretion,train,1
+1458,disdain,disdain,train,3
+1459,disease,disease,train,2
+1460,diseased,diseased,train,4
+1461,disfigured,disfigured,train,1
+1462,disgust,disgust,train,2
+1463,disgusted,disgusted,train,3
+1464,disgusting,disgusting,train,1
+1465,dish,dish,train,2
+1466,disloyal,disloyal,train,3
+1467,dismiss,dismiss,train,0
+1468,disparity,disparity,train,0
+1469,displeased,displeased,train,1
+1470,dispose,dispose,train,4
+1471,disposition,disposition,test,-1
+1472,dissent,dissent,train,3
+1473,dissident,dissident,train,2
+1474,distant,distant,train,1
+1475,distinction,distinction,train,2
+1476,distinguish,distinguish,test,-1
+1477,distract,distract,test,-1
+1478,distraction,distraction,train,4
+1479,distress,distress,train,1
+1480,distressed,distressed,test,-1
+1481,disturb,disturb,train,3
+1482,disturbed,disturbed,train,1
+1483,ditch,ditch,test,-1
+1484,dive,dive,train,4
+1485,diver,diver,test,-1
+1486,diverse,diverse,train,2
+1487,divert,divert,test,-1
+1488,divination,divination,test,-1
+1489,divine,divine,train,1
+1490,divorce,divorce,train,1
+1491,dizzy,dizzy,train,0
+1492,docile,docile,train,2
+1493,dock,dock,train,4
+1494,dock (deduct),dock,train,2
+1495,dock (ship),dock,train,4
+1496,doctor,doctor,train,2
+1497,doctrine,doctrine,train,1
+1498,document,document,train,0
+1499,dodgy,dodgy,test,-1
+1500,dog,dog,train,4
+1501,dogma,dogma,train,0
+1502,dole,dole,train,1
+1503,doll,doll,train,0
+1504,dollar,dollar,test,-1
+1505,dolls,dolls,test,-1
+1506,dolphin,dolphin,train,2
+1507,dome,dome,train,0
+1508,dominate,dominate,train,2
+1509,donkey,donkey,test,-1
+1510,doom,doom,train,1
+1511,doomed,doomed,train,2
+1512,door,door,test,-1
+1513,doorman,doorman,train,0
+1514,dope,dope,test,-1
+1515,dope (drugs),dope,train,1
+1516,dope (idiot),dope,train,4
+1517,dopey,dopey,train,1
+1518,dose,dose,train,2
+1519,doubt,doubt,train,1
+1520,dough,dough,test,-1
+1521,dough (baking),dough,train,3
+1522,dough (money),dough,train,1
+1523,dove,dove,train,2
+1524,dove (bird),dove,train,3
+1525,dove (dive),dove,train,3
+1526,down,down,test,-1
+1527,down (direction),down,train,4
+1528,down (fur),down,train,4
+1529,down (sad),down,train,4
+1530,drab,drab,train,1
+1531,draft,draft,train,4
+1532,draft (breeze),draft,train,0
+1533,draft (first version),draft,train,0
+1534,drag,drag,train,0
+1535,dragon,dragon,train,3
+1536,drama,drama,test,-1
+1537,draught,draught,train,1
+1538,draw,draw,train,0
+1539,draw (artistic),draw,test,-1
+1540,draw (attract),draw,train,4
+1541,draw (choose),draw,train,0
+1542,draw (tie),draw,train,4
+1543,drawers,drawers,test,-1
+1544,drawing,drawing,train,0
+1545,dread,dread,test,-1
+1546,dream,dream,train,2
+1547,dreams,dreams,train,3
+1548,dreary,dreary,train,0
+1549,dress,dress,train,2
+1550,dress (formal),dress,train,0
+1551,dress (put on clothes),dress,train,1
+1552,dress (skirt),dress,train,0
+1553,dressed,dressed,train,0
+1554,dresser,dresser,test,-1
+1555,drift,drift,train,3
+1556,drifter,drifter,train,1
+1557,drifting,drifting,train,0
+1558,drill,drill,train,0
+1559,drill (practice),drill,train,3
+1560,drill (tool),drill,train,3
+1561,drive,drive,test,-1
+1562,drive (car),drive,train,0
+1563,drive (motivation),drive,train,1
+1564,drop,drop,test,-1
+1565,drop (fall),drop,train,1
+1566,drop (rain),drop,test,-1
+1567,dropped,dropped,train,3
+1568,drought,drought,train,4
+1569,drown,drown,test,-1
+1570,drug,drug,train,4
+1571,drugged,drugged,train,4
+1572,drum,drum,train,1
+1573,drummer,drummer,train,4
+1574,drums,drums,train,4
+1575,drunk,drunk,train,2
+1576,dubious,dubious,train,3
+1577,duck,duck,train,2
+1578,duck (bird),duck,train,0
+1579,duck (cricket),duck,train,2
+1580,duck (crouch),duck,train,0
+1581,duet,duet,train,4
+1582,duke,duke,train,1
+1583,dull,dull,test,-1
+1584,dumb,dumb,train,2
+1585,dummy,dummy,train,4
+1586,dummy (idiot),dummy,train,0
+1587,dummy (mannequin),dummy,train,2
+1588,dummy (nipple),dummy,train,1
+1589,dump,dump,train,1
+1590,dune,dune,train,1
+1591,dung,dung,train,3
+1592,dungeon,dungeon,train,0
+1593,durable,durable,test,-1
+1594,dusk,dusk,train,1
+1595,dust,dust,test,-1
+1596,dustbin,dustbin,train,3
+1597,duster,duster,train,4
+1598,dustpan,dustpan,test,-1
+1599,dusty,dusty,test,-1
+1600,duty,duty,test,-1
+1601,duvet,duvet,train,2
+1602,dwarf,dwarf,train,1
+1603,dwell,dwell,train,4
+1604,dye,dye,train,4
+1605,dying,dying,train,4
+1606,dynamite,dynamite,train,0
+1607,dynasty,dynasty,train,3
+1608,eager,eager,train,2
+1609,eagle,eagle,train,0
+1610,ear,ear,train,1
+1611,earn,earn,test,-1
+1612,earphones,earphones,test,-1
+1613,earth,earth,train,2
+1614,earthquake,earthquake,train,0
+1615,ease,ease,test,-1
+1616,easy,easy,test,-1
+1617,easygoing,easygoing,train,0
+1618,eat,eat,test,-1
+1619,eatery,eatery,train,4
+1620,eccentric,eccentric,test,-1
+1621,economic,economic,train,1
+1622,economy,economy,train,3
+1623,ecstasy,ecstasy,train,0
+1624,ecstatic,ecstatic,train,2
+1625,edge,edge,train,4
+1626,edifice,edifice,train,0
+1627,edit,edit,train,1
+1628,edition,edition,train,3
+1629,editor,editor,train,1
+1630,educate,educate,test,-1
+1631,education,education,train,4
+1632,eel,eel,test,-1
+1633,eerie,eerie,train,4
+1634,efficient,efficient,train,0
+1635,effort,effort,train,4
+1636,egg,egg,train,4
+1637,ego,ego,train,2
+1638,elaborate,elaborate,train,2
+1639,elated,elated,train,3
+1640,elation,elation,train,3
+1641,elbow,elbow,train,1
+1642,elder,elder,train,1
+1643,eldest,eldest,test,-1
+1644,electric,electric,train,1
+1645,electrician,electrician,train,3
+1646,electricity,electricity,train,4
+1647,electronic,electronic,test,-1
+1648,elegant,elegant,train,4
+1649,elephant,elephant,train,1
+1650,elevator,elevator,test,-1
+1651,elf,elf,train,1
+1652,elite,elite,test,-1
+1653,elitist,elitist,train,2
+1654,elk,elk,test,-1
+1655,elm,elm,train,2
+1656,elude,elude,train,2
+1657,emancipation,emancipation,train,0
+1658,embarrass,embarrass,test,-1
+1659,embarrassment,embarrassment,train,1
+1660,embezzle,embezzle,train,2
+1661,embrace,embrace,train,2
+1662,emerald,emerald,train,0
+1663,emergency,emergency,train,4
+1664,emotion,emotion,train,4
+1665,emotional,emotional,test,-1
+1666,empathy,empathy,test,-1
+1667,emphasis,emphasis,train,2
+1668,emphasize,emphasize,train,4
+1669,empire,empire,train,0
+1670,employ,employ,train,0
+1671,employee,employee,train,2
+1672,employer,employer,test,-1
+1673,employment,employment,train,4
+1674,emporium,emporium,train,2
+1675,empty,empty,train,1
+1676,enact,enact,train,2
+1677,encore,encore,train,2
+1678,encyclopedia,encyclopedia,train,4
+1679,end,end,train,4
+1680,ending,ending,train,4
+1681,endless,endless,train,2
+1682,endure,endure,train,4
+1683,engage,engage,train,1
+1684,engaged,engaged,train,0
+1685,engagement,engagement,train,4
+1686,engaging,engaging,train,4
+1687,engine,engine,train,4
+1688,engineer,engineer,train,2
+1689,enhance,enhance,train,2
+1690,enjoy,enjoy,train,3
+1691,enjoyment,enjoyment,train,0
+1692,enquire,enquire,train,2
+1693,enquiry,enquiry,train,4
+1694,enraged,enraged,train,0
+1695,ensure,ensure,train,3
+1696,entail,entail,train,4
+1697,enter,enter,train,1
+1698,enterprise,enterprise,train,1
+1699,enthral,enthral,test,-1
+1700,enthusiasm,enthusiasm,train,0
+1701,enthusiastic,enthusiastic,train,3
+1702,entitle,entitle,train,0
+1703,entrepreneur,entrepreneur,train,0
+1704,entry,entry,train,3
+1705,envelope,envelope,train,0
+1706,epidemic,epidemic,train,3
+1707,episode,episode,train,4
+1708,episodic,episodic,train,3
+1709,equal,equal,train,3
+1710,equality,equality,train,1
+1711,equipment,equipment,train,3
+1712,erase,erase,train,3
+1713,erode,erode,train,3
+1714,eroded,eroded,train,1
+1715,erotic,erotic,train,4
+1716,errand,errand,train,3
+1717,error,error,test,-1
+1718,eruption,eruption,test,-1
+1719,escape,escape,train,4
+1720,escaped,escaped,train,0
+1721,escapee,escapee,train,0
+1722,escort,escort,train,4
+1723,essence,essence,train,0
+1724,estate,estate,train,3
+1725,estimate,estimate,train,2
+1726,ethnic,ethnic,test,-1
+1727,euphoria,euphoria,train,1
+1728,evaluate,evaluate,test,-1
+1729,evangelist,evangelist,test,-1
+1730,even,even,train,0
+1731,even (odd),even,train,2
+1732,even (still),even,train,0
+1733,evening,evening,train,4
+1734,event,event,train,4
+1735,ever,ever,train,2
+1736,every,every,train,1
+1737,everything,everything,train,3
+1738,evidence,evidence,test,-1
+1739,evil,evil,train,1
+1740,evoke,evoke,test,-1
+1741,exact,exact,train,0
+1742,exam,exam,train,2
+1743,examination,examination,train,0
+1744,excel,excel,train,0
+1745,excellence,excellence,train,0
+1746,excellent,excellent,train,1
+1747,excited,excited,test,-1
+1748,excitement,excitement,train,3
+1749,exciting,exciting,train,1
+1750,exclaim,exclaim,train,3
+1751,exclude,exclude,train,1
+1752,exclusion,exclusion,train,0
+1753,excrement,excrement,train,4
+1754,excuse,excuse,train,2
+1755,execute,execute,test,-1
+1756,execute (accomplish),execute,train,0
+1757,execute (kill),execute,train,4
+1758,execution,execution,train,1
+1759,executioner,executioner,train,3
+1760,exercise,exercise,test,-1
+1761,exert,exert,train,4
+1762,exertion,exertion,train,3
+1763,exhaust,exhaust,train,3
+1764,exhausted,exhausted,train,2
+1765,exhaustion,exhaustion,test,-1
+1766,exhibit,exhibit,train,2
+1767,exist,exist,train,1
+1768,existence,existence,train,3
+1769,expand,expand,test,-1
+1770,expanse,expanse,test,-1
+1771,expedition,expedition,train,3
+1772,expel,expel,train,1
+1773,expensive,expensive,test,-1
+1774,experiment,experiment,train,1
+1775,expert,expert,train,1
+1776,explain,explain,train,0
+1777,exploration,exploration,test,-1
+1778,explore,explore,train,2
+1779,explorer,explorer,train,0
+1780,export,export,train,0
+1781,express,express,train,1
+1782,expression,expression,test,-1
+1783,exquisite,exquisite,train,1
+1784,exterminate,exterminate,train,1
+1785,extravagant,extravagant,train,3
+1786,extreme,extreme,train,0
+1787,eye,eye,train,1
+1788,eyebrows,eyebrows,test,-1
+1789,eyelashes,eyelashes,test,-1
+1790,eyes,eyes,train,1
+1791,fabric,fabric,train,2
+1792,fabricate,fabricate,train,3
+1793,fabrication,fabrication,train,1
+1794,fabulous,fabulous,train,4
+1795,face,face,train,2
+1796,Facebook,Facebook,train,3
+1797,facility,facility,train,3
+1798,fact,fact,train,2
+1799,faction,faction,train,3
+1800,factory,factory,train,1
+1801,fade,fade,train,3
+1802,faded,faded,train,4
+1803,faeces,faeces,train,0
+1804,fail,fail,train,3
+1805,failure,failure,train,2
+1806,faint,faint,train,4
+1807,faint (colllapse),faint,test,-1
+1808,faint (weak),faint,train,1
+1809,fair,fair,train,3
+1810,fair (exhibition),fair,train,4
+1811,fair (honest),fair,train,2
+1812,fair (light),fair,train,1
+1813,fair (weather),fair,test,-1
+1814,fairy,fairy,train,1
+1815,faith,faith,train,0
+1816,faithful,faithful,train,4
+1817,fake,fake,test,-1
+1818,falcon,falcon,train,0
+1819,fall,fall,train,4
+1820,fall (drop),fall,test,-1
+1821,fall (season),fall,train,2
+1822,fallacy,fallacy,train,0
+1823,FALSE,FALSE,train,4
+1824,falter,falter,train,4
+1825,fame,fame,train,2
+1826,family,family,train,2
+1827,famous,famous,train,4
+1828,fanciful,fanciful,train,4
+1829,fans,fans,train,1
+1830,fans (air),fans,train,2
+1831,fans (sports),fans,test,-1
+1832,fantastic,fantastic,test,-1
+1833,fantasy,fantasy,train,1
+1834,fare,fare,train,3
+1835,fare (charge),fare,train,0
+1836,fare (food),fare,train,1
+1837,farewell,farewell,train,0
+1838,farm,farm,train,4
+1839,farmer,farmer,test,-1
+1840,fart,fart,test,-1
+1841,fascinating,fascinating,train,4
+1842,fashion,fashion,train,1
+1843,fast,fast,train,4
+1844,fast (quick),fast,train,0
+1845,fast (starve),fast,train,2
+1846,fat,fat,train,1
+1847,fatal,fatal,train,2
+1848,fate,fate,train,4
+1849,father,father,test,-1
+1850,father (dad),father,train,2
+1851,father (priest),father,train,3
+1852,fatigue,fatigue,train,4
+1853,fault,fault,train,4
+1854,favour,favour,train,3
+1855,fear,fear,train,3
+1856,fearful,fearful,train,4
+1857,feat,feat,train,3
+1858,feature,feature,train,0
+1859,feeble,feeble,train,0
+1860,feet,feet,train,0
+1861,feet (body),feet,train,1
+1862,feet (length),feet,test,-1
+1863,feline,feline,train,3
+1864,fence,fence,test,-1
+1865,ferret,ferret,train,3
+1866,ferry,ferry,train,2
+1867,festival,festival,train,0
+1868,festive,festive,train,3
+1869,feudal,feudal,train,0
+1870,feudalism,feudalism,test,-1
+1871,fever,fever,test,-1
+1872,few,few,train,0
+1873,fiber,fiber,test,-1
+1874,fibre,fibre,test,-1
+1875,fiction,fiction,train,3
+1876,fictitious,fictitious,train,0
+1877,fiddle,fiddle,test,-1
+1878,fiddle (adjust),fiddle,train,1
+1879,fiddle (violin),fiddle,train,0
+1880,fiddler,fiddler,train,1
+1881,field,field,train,0
+1882,fierce,fierce,train,2
+1883,fight,fight,train,3
+1884,fighter,fighter,train,2
+1885,fighting,fighting,train,1
+1886,figment,figment,test,-1
+1887,figure,figure,train,4
+1888,figure (body shape),figure,train,0
+1889,figure (graph),figure,train,1
+1890,figure (number),figure,train,0
+1891,figure (reckon),figure,train,0
+1892,file,file,test,-1
+1893,file (record),file,train,0
+1894,file (tool),file,train,0
+1895,fill,fill,train,4
+1896,filling,filling,train,1
+1897,film,film,test,-1
+1898,filter,filter,train,1
+1899,filth,filth,train,4
+1900,filthy,filthy,train,1
+1901,finance,finance,train,3
+1902,financial,financial,train,0
+1903,finger,finger,train,1
+1904,fingers,fingers,train,1
+1905,finish,finish,test,-1
+1906,fire,fire,train,4
+1907,fire (employment),fire,test,-1
+1908,fire (flames),fire,train,4
+1909,fire (gun),fire,train,1
+1910,fireman,fireman,train,1
+1911,fireplace,fireplace,train,2
+1912,fireworks,fireworks,train,0
+1913,firm,firm,train,3
+1914,first,first,train,3
+1915,fish,fish,train,1
+1916,fisherman,fisherman,train,2
+1917,fist,fist,train,4
+1918,fit,fit,test,-1
+1919,fit (convulsion),fit,test,-1
+1920,fit (healthy),fit,train,3
+1921,fit (suitable),fit,test,-1
+1922,fizzy,fizzy,train,2
+1923,flab,flab,train,2
+1924,flabby,flabby,train,0
+1925,flap,flap,train,3
+1926,flask,flask,train,0
+1927,flatulence,flatulence,train,3
+1928,flatulent,flatulent,train,1
+1929,flea,flea,train,2
+1930,flee,flee,train,4
+1931,fleet,fleet,train,4
+1932,flesh,flesh,train,1
+1933,flick,flick,train,3
+1934,flick (movement),flick,test,-1
+1935,flick (movie),flick,train,1
+1936,flicker,flicker,train,1
+1937,flight,flight,train,0
+1938,flint,flint,train,2
+1939,flirt,flirt,train,2
+1940,flirty,flirty,train,2
+1941,float,float,train,0
+1942,flood,flood,test,-1
+1943,florist,florist,train,1
+1944,flour,flour,train,4
+1945,flourish,flourish,train,0
+1946,flow,flow,train,1
+1947,flower,flower,train,2
+1948,fluent,fluent,train,2
+1949,fluid,fluid,train,3
+1950,flute,flute,train,2
+1951,flutter,flutter,train,3
+1952,fly,fly,train,1
+1953,fly (insect),fly,train,2
+1954,fly (through air),fly,test,-1
+1955,foam,foam,train,4
+1956,fodder,fodder,train,3
+1957,foggy,foggy,train,0
+1958,foible,foible,train,4
+1959,foil,foil,train,4
+1960,foil (metal),foil,train,2
+1961,foil (prevent),foil,train,0
+1962,fold,fold,test,-1
+1963,folder,folder,train,3
+1964,folk,folk,test,-1
+1965,follow,follow,train,0
+1966,folly,folly,test,-1
+1967,fond,fond,train,1
+1968,food,food,train,4
+1969,fool,fool,train,4
+1970,foolish,foolish,train,3
+1971,foot,foot,test,-1
+1972,foot (body),foot,train,1
+1973,foot (length),foot,test,-1
+1974,football,football,train,1
+1975,forage,forage,train,4
+1976,force,force,train,4
+1977,forceful,forceful,train,3
+1978,ford,ford,test,-1
+1979,forehead,forehead,train,2
+1980,foreign,foreign,train,3
+1981,foreigner,foreigner,train,4
+1982,forest,forest,train,4
+1983,forge,forge,train,0
+1984,forget,forget,train,4
+1985,forgetful,forgetful,train,3
+1986,fork,fork,train,4
+1987,fork (cutlery),fork,train,2
+1988,fork (road),fork,test,-1
+1989,form,form,train,3
+1990,formation,formation,train,3
+1991,former,former,train,1
+1992,fort,fort,train,0
+1993,fortress,fortress,train,3
+1994,fortuitous,fortuitous,train,4
+1995,fortunate,fortunate,train,1
+1996,fortune,fortune,train,4
+1997,forty,forty,train,3
+1998,forum,forum,train,4
+1999,fought,fought,train,2
+2000,foul,foul,train,4
+2001,foul (disgusting),foul,train,2
+2002,foul (penalty),foul,train,0
+2003,fountain,fountain,train,3
+2004,fowl,fowl,train,0
+2005,fox,fox,train,1
+2006,foxes,foxes,train,0
+2007,foxy,foxy,train,1
+2008,fragrance,fragrance,train,3
+2009,fragrant,fragrant,train,2
+2010,frail,frail,train,2
+2011,frame,frame,train,1
+2012,franchise,franchise,train,3
+2013,frank,frank,train,3
+2014,frantic,frantic,train,1
+2015,fraud,fraud,train,1
+2016,freak,freak,test,-1
+2017,freaky,freaky,train,4
+2018,freckle,freckle,train,0
+2019,free,free,train,1
+2020,freed,freed,train,3
+2021,freedom,freedom,train,1
+2022,freeze,freeze,test,-1
+2023,fresh,fresh,train,2
+2024,friction,friction,train,1
+2025,fridge,fridge,test,-1
+2026,friend,friend,train,4
+2027,friendly,friendly,train,4
+2028,friendship,friendship,train,1
+2029,fright,fright,test,-1
+2030,frightened,frightened,train,3
+2031,frightening,frightening,train,0
+2032,frigid,frigid,train,3
+2033,frock,frock,train,3
+2034,frog,frog,test,-1
+2035,froth,froth,train,3
+2036,frown,frown,train,1
+2037,frozen,frozen,train,2
+2038,frugal,frugal,train,4
+2039,frustrate,frustrate,train,4
+2040,frustrated,frustrated,train,3
+2041,frustration,frustration,train,4
+2042,fuck,fuck,test,-1
+2043,fuck (exclamation),fuck,train,3
+2044,fuck (sex),fuck,train,2
+2045,fucker,fucker,test,-1
+2046,fucks,fucks,train,3
+2047,fuel,fuel,train,4
+2048,full,full,train,4
+2049,fun,fun,train,4
+2050,function,function,train,3
+2051,fund,fund,train,3
+2052,funeral,funeral,train,0
+2053,fungal,fungal,test,-1
+2054,fungus,fungus,train,3
+2055,funky,funky,train,4
+2056,funny,funny,train,4
+2057,fur,fur,test,-1
+2058,furious,furious,train,3
+2059,furniture,furniture,train,0
+2060,furry,furry,train,4
+2061,fury,fury,train,4
+2062,fuse,fuse,train,4
+2063,fusion,fusion,train,1
+2064,fuss,fuss,train,3
+2065,futile,futile,train,4
+2066,future,future,train,2
+2067,gadget,gadget,test,-1
+2068,gag,gag,train,3
+2069,gag (choker),gag,train,1
+2070,gag (joke),gag,train,4
+2071,gaiety,gaiety,train,3
+2072,gain,gain,train,0
+2073,gala,gala,train,1
+2074,galaxy,galaxy,train,3
+2075,gale,gale,train,4
+2076,gallant,gallant,train,3
+2077,galleon,galleon,test,-1
+2078,gallery,gallery,train,1
+2079,galley,galley,train,3
+2080,game,game,train,0
+2081,game (animal),game,train,4
+2082,game (sport),game,train,4
+2083,garbage,garbage,test,-1
+2084,garden,garden,train,3
+2085,gardener,gardener,train,2
+2086,gardens,gardens,test,-1
+2087,garlic,garlic,test,-1
+2088,garment,garment,train,1
+2089,garter,garter,train,3
+2090,gash,gash,train,2
+2091,gasp,gasp,test,-1
+2092,gastric,gastric,train,1
+2093,gate,gate,test,-1
+2094,gather,gather,test,-1
+2095,gaunt,gaunt,train,0
+2096,gay,gay,train,1
+2097,gay (homosexual),gay,train,1
+2098,gay (joyous),gay,train,0
+2099,gaze,gaze,test,-1
+2100,gazelle,gazelle,train,0
+2101,gear,gear,train,0
+2102,gem,gem,train,2
+2103,gender,gender,train,0
+2104,general,general,test,-1
+2105,general (common),general,train,4
+2106,general (military),general,train,3
+2107,generation,generation,train,0
+2108,generous,generous,train,3
+2109,genes,genes,train,3
+2110,genius,genius,test,-1
+2111,genocide,genocide,train,1
+2112,gentle,gentle,train,2
+2113,gentleman,gentleman,train,3
+2114,geologist,geologist,test,-1
+2115,geology,geology,test,-1
+2116,gerbil,gerbil,train,3
+2117,germinate,germinate,test,-1
+2118,germs,germs,train,0
+2119,gesture,gesture,test,-1
+2120,ghastly,ghastly,train,3
+2121,ghetto,ghetto,test,-1
+2122,ghost,ghost,train,4
+2123,ghoul,ghoul,train,1
+2124,giant,giant,train,1
+2125,gift,gift,train,4
+2126,giggle,giggle,train,1
+2127,gin,gin,train,1
+2128,gingerbread,gingerbread,train,4
+2129,giraffe,giraffe,train,3
+2130,girdle,girdle,train,2
+2131,girl,girl,test,-1
+2132,girls,girls,train,2
+2133,girly,girly,train,1
+2134,gist,gist,train,3
+2135,give,give,train,1
+2136,glacial,glacial,train,3
+2137,glacier,glacier,train,2
+2138,glad,glad,test,-1
+2139,glamorous,glamorous,train,3
+2140,glamour,glamour,train,3
+2141,glance,glance,train,4
+2142,glanced,glanced,train,0
+2143,glass,glass,train,4
+2144,glasses,glasses,train,0
+2145,glasses (drinks),glasses,train,0
+2146,glasses (eye),glasses,test,-1
+2147,glee,glee,train,3
+2148,glimpse,glimpse,train,2
+2149,glitter,glitter,train,2
+2150,gloat,gloat,train,4
+2151,global,global,train,3
+2152,globe,globe,train,4
+2153,gloom,gloom,train,1
+2154,gloomy,gloomy,train,0
+2155,glorious,glorious,train,2
+2156,glory,glory,train,4
+2157,glove,glove,test,-1
+2158,gloves,gloves,train,4
+2159,glow,glow,train,2
+2160,glowing,glowing,train,4
+2161,glue,glue,train,3
+2162,goal,goal,train,3
+2163,goat,goat,train,3
+2164,goblet,goblet,train,0
+2165,goblin,goblin,train,4
+2166,god,god,train,2
+2167,goddess,goddess,train,0
+2168,gods,gods,test,-1
+2169,goggles,goggles,train,3
+2170,gold,gold,train,0
+2171,golden,golden,train,2
+2172,goldfish,goldfish,train,1
+2173,golf,golf,test,-1
+2174,golfer,golfer,train,1
+2175,good,good,train,3
+2176,goodbye,goodbye,train,2
+2177,goodness,goodness,train,0
+2178,goofy,goofy,train,1
+2179,goose,goose,train,2
+2180,gore,gore,train,4
+2181,gorge,gorge,test,-1
+2182,gorge (canyon),gorge,test,-1
+2183,gorge (overeat),gorge,train,2
+2184,gorgeous,gorgeous,train,1
+2185,gorilla,gorilla,train,2
+2186,gossip,gossip,train,1
+2187,gothic,gothic,test,-1
+2188,govern,govern,train,3
+2189,government,government,train,1
+2190,grab,grab,train,3
+2191,grace,grace,test,-1
+2192,graceful,graceful,train,3
+2193,grade,grade,train,4
+2194,grade (mark),grade,train,1
+2195,grade (slope),grade,test,-1
+2196,gradual,gradual,train,2
+2197,graduate,graduate,test,-1
+2198,graduation,graduation,train,3
+2199,grain,grain,train,3
+2200,grain (sand),grain,train,4
+2201,grain (wheat),grain,test,-1
+2202,grammar,grammar,train,2
+2203,grampa,grampa,train,3
+2204,grandfather,grandfather,train,3
+2205,grandma,grandma,train,4
+2206,grandmother,grandmother,train,2
+2207,grandpa,grandpa,train,2
+2208,granite,granite,train,1
+2209,granny,granny,test,-1
+2210,grape,grape,train,0
+2211,grapes,grapes,train,1
+2212,graph,graph,train,2
+2213,graphic,graphic,test,-1
+2214,grasp,grasp,train,4
+2215,grass,grass,train,0
+2216,grasshopper,grasshopper,train,2
+2217,grateful,grateful,train,1
+2218,gratitude,gratitude,test,-1
+2219,grave,grave,train,4
+2220,grave (cemetary),grave,train,1
+2221,grave (serious),grave,train,1
+2222,gravel,gravel,train,0
+2223,gravity,gravity,test,-1
+2224,grease,grease,test,-1
+2225,great,great,test,-1
+2226,greed,greed,test,-1
+2227,greedy,greedy,train,0
+2228,green,green,test,-1
+2229,green (colour),green,test,-1
+2230,green (environmental),green,train,2
+2231,green (naive),green,train,0
+2232,greet,greet,test,-1
+2233,grenade,grenade,train,0
+2234,grey,grey,train,3
+2235,griddle,griddle,train,0
+2236,grief,grief,train,0
+2237,grieve,grieve,train,4
+2238,grim,grim,train,1
+2239,grime,grime,train,2
+2240,grin,grin,test,-1
+2241,grind,grind,train,3
+2242,gripe,gripe,train,1
+2243,groom,groom,train,3
+2244,groom (bride),groom,test,-1
+2245,groom (look after),groom,test,-1
+2246,gross,gross,train,3
+2247,grotesque,grotesque,train,2
+2248,ground,ground,train,1
+2249,grow,grow,train,2
+2250,growl,growl,train,2
+2251,guard,guard,train,0
+2252,guest,guest,train,1
+2253,guide,guide,train,3
+2254,guided,guided,test,-1
+2255,guilt,guilt,train,4
+2256,guilty,guilty,train,2
+2257,guitar,guitar,train,1
+2258,gullet,gullet,train,2
+2259,gullible,gullible,test,-1
+2260,gun,gun,train,2
+2261,gym,gym,train,4
+2262,gymnast,gymnast,train,3
+2263,gymnastics,gymnastics,train,0
+2264,habit,habit,test,-1
+2265,habit (nun),habit,train,4
+2266,habit (smoking),habit,train,1
+2267,habituate,habituate,train,1
+2268,hackney,hackney,train,1
+2269,hair,hair,train,1
+2270,hairdryer,hairdryer,train,3
+2271,half,half,train,1
+2272,hall,hall,train,3
+2273,hallucination,hallucination,test,-1
+2274,hallway,hallway,train,1
+2275,ham,ham,test,-1
+2276,hamlet,hamlet,train,0
+2277,hammer,hammer,train,0
+2278,hammered,hammered,train,4
+2279,hammered (drunk),hammered,train,2
+2280,hammered (nail),hammered,train,1
+2281,hammock,hammock,train,2
+2282,hamster,hamster,train,1
+2283,hand,hand,train,2
+2284,handbag,handbag,train,0
+2285,handful,handful,train,2
+2286,handicapped,handicapped,train,4
+2287,handkerchief,handkerchief,train,0
+2288,handle,handle,test,-1
+2289,handler,handler,train,2
+2290,hands,hands,train,1
+2291,handsome,handsome,train,0
+2292,handy,handy,test,-1
+2293,hang,hang,train,2
+2294,hanged,hanged,train,4
+2295,hankering,hankering,train,1
+2296,hanky,hanky,train,4
+2297,haphazard,haphazard,train,1
+2298,happily,happily,train,0
+2299,happiness,happiness,train,0
+2300,happy,happy,train,4
+2301,harbour,harbour,train,1
+2302,hard,hard,test,-1
+2303,hard (not easy),hard,train,1
+2304,hard (not soft),hard,test,-1
+2305,hardship,hardship,train,1
+2306,harm,harm,test,-1
+2307,harmful,harmful,train,1
+2308,harmonica,harmonica,train,1
+2309,harmony,harmony,train,0
+2310,harness,harness,train,2
+2311,harp,harp,test,-1
+2312,harp (instrument),harp,test,-1
+2313,harp (pick on),harp,train,0
+2314,harpsichord,harpsichord,train,0
+2315,harsh,harsh,train,1
+2316,harvest,harvest,test,-1
+2317,hat,hat,train,0
+2318,hatch,hatch,train,0
+2319,hate,hate,train,1
+2320,hatred,hatred,train,2
+2321,have,have,train,1
+2322,haven,haven,train,3
+2323,hawk,hawk,train,0
+2324,hawk (bird),hawk,train,4
+2325,hawk (sell),hawk,train,2
+2326,hay,hay,train,4
+2327,hazard,hazard,train,4
+2328,haze,haze,test,-1
+2329,head,head,train,0
+2330,head (body),head,test,-1
+2331,head (leader),head,train,1
+2332,head (semen),head,train,3
+2333,headache,headache,train,0
+2334,headlights,headlights,train,3
+2335,headphones,headphones,train,3
+2336,headquarters,headquarters,train,3
+2337,heal,heal,train,0
+2338,health,health,train,2
+2339,healthy,healthy,test,-1
+2340,hear,hear,train,3
+2341,heard,heard,train,0
+2342,hearing,hearing,test,-1
+2343,hearing (court),hearing,train,3
+2344,hearing (ear),hearing,test,-1
+2345,heart,heart,train,2
+2346,hearth,hearth,test,-1
+2347,heater,heater,test,-1
+2348,heaven,heaven,train,0
+2349,heavy,heavy,train,3
+2350,hedgehog,hedgehog,test,-1
+2351,heel,heel,train,0
+2352,heir,heir,train,2
+2353,helicopter,helicopter,train,3
+2354,hell,hell,train,1
+2355,help,help,train,2
+2356,helpful,helpful,train,3
+2357,helpless,helpless,train,0
+2358,hen,hen,train,2
+2359,hen (chicken),hen,train,2
+2360,hen (woman),hen,train,3
+2361,henchman,henchman,train,1
+2362,herb,herb,train,4
+2363,herbal,herbal,train,4
+2364,herd,herd,test,-1
+2365,heredity,heredity,train,3
+2366,hernia,hernia,test,-1
+2367,hero,hero,train,1
+2368,heroin,heroin,train,4
+2369,heroine,heroine,train,0
+2370,heroism,heroism,train,0
+2371,herring,herring,train,3
+2372,hesitant,hesitant,train,1
+2373,hesitate,hesitate,train,0
+2374,hesitation,hesitation,train,1
+2375,hidden,hidden,train,2
+2376,hide,hide,train,4
+2377,hideaway,hideaway,test,-1
+2378,hierarchy,hierarchy,test,-1
+2379,high,high,train,1
+2380,highway,highway,train,0
+2381,hilarious,hilarious,train,3
+2382,hill,hill,train,3
+2383,hinder,hinder,train,3
+2384,hint,hint,train,0
+2385,hippie,hippie,train,4
+2386,hippo,hippo,train,4
+2387,hippopotamus,hippopotamus,train,1
+2388,historical,historical,test,-1
+2389,history,history,train,1
+2390,hit,hit,train,2
+2391,hit (beat on),hit,train,4
+2392,hit (music),hit,train,2
+2393,hobble,hobble,train,4
+2394,hockey,hockey,train,1
+2395,hog,hog,train,1
+2396,hold,hold,train,3
+2397,hold (grasp),hold,train,4
+2398,hold (store),hold,train,2
+2399,holiday,holiday,train,0
+2400,holidays,holidays,train,1
+2401,hollow,hollow,train,2
+2402,holy,holy,test,-1
+2403,home,home,train,3
+2404,homicide,homicide,train,0
+2405,honest,honest,test,-1
+2406,honesty,honesty,test,-1
+2407,honey,honey,train,1
+2408,honeycomb,honeycomb,train,2
+2409,honeymoon,honeymoon,train,1
+2410,honour,honour,train,0
+2411,hood,hood,train,2
+2412,hooded,hooded,train,1
+2413,hoof,hoof,train,1
+2414,hook,hook,train,0
+2415,hooker,hooker,train,2
+2416,hooker (prostitute),hooker,test,-1
+2417,hooker (rugby),hooker,train,1
+2418,hooves,hooves,test,-1
+2419,hope,hope,train,3
+2420,hopeful,hopeful,test,-1
+2421,horn,horn,train,3
+2422,horrible,horrible,train,0
+2423,horrid,horrid,train,1
+2424,horror,horror,train,3
+2425,horse,horse,train,2
+2426,hospital,hospital,train,1
+2427,host,host,train,4
+2428,hostage,hostage,train,3
+2429,hostess,hostess,train,2
+2430,hostile,hostile,train,3
+2431,hotel,hotel,train,2
+2432,hound,hound,test,-1
+2433,hound (dog),hound,train,4
+2434,hound (persist),hound,train,3
+2435,hour,hour,train,4
+2436,house,house,test,-1
+2437,hover,hover,train,0
+2438,hovercraft,hovercraft,train,1
+2439,hug,hug,train,1
+2440,hull,hull,train,0
+2441,human,human,test,-1
+2442,humane,humane,train,2
+2443,humanitarian,humanitarian,train,3
+2444,humanity,humanity,train,4
+2445,humble,humble,test,-1
+2446,humiliate,humiliate,train,2
+2447,humiliated,humiliated,test,-1
+2448,humiliation,humiliation,train,3
+2449,hummingbird,hummingbird,train,3
+2450,humorous,humorous,train,1
+2451,humour,humour,test,-1
+2452,hurdle,hurdle,train,2
+2453,hurricane,hurricane,train,2
+2454,hurry,hurry,train,4
+2455,hurt,hurt,train,4
+2456,husband,husband,train,0
+2457,hush,hush,test,-1
+2458,hydrant,hydrant,train,0
+2459,hymn,hymn,train,0
+2460,hypothesis,hypothesis,train,2
+2461,ice,ice,train,3
+2462,iceberg,iceberg,test,-1
+2463,icing,icing,test,-1
+2464,idea,idea,test,-1
+2465,ideal,ideal,train,0
+2466,identity,identity,train,3
+2467,idiot,idiot,train,3
+2468,idiotic,idiotic,train,2
+2469,idle,idle,train,3
+2470,idol,idol,train,1
+2471,igloo,igloo,test,-1
+2472,ignorant,ignorant,train,4
+2473,ignore,ignore,train,0
+2474,ill,ill,train,2
+2475,illness,illness,train,2
+2476,illusion,illusion,test,-1
+2477,illustration,illustration,train,1
+2478,image,image,train,1
+2479,imagination,imagination,train,4
+2480,imaginative,imaginative,train,0
+2481,imagine,imagine,test,-1
+2482,imam,imam,train,4
+2483,immature,immature,train,2
+2484,immense,immense,train,0
+2485,immoral,immoral,train,4
+2486,immune,immune,test,-1
+2487,immunity,immunity,train,0
+2488,impact,impact,train,0
+2489,impair,impair,train,4
+2490,impaired,impaired,train,3
+2491,import,import,train,4
+2492,important,important,train,1
+2493,imported,imported,train,2
+2494,impose,impose,train,2
+2495,imposing,imposing,train,1
+2496,impossible,impossible,train,2
+2497,impotent,impotent,test,-1
+2498,impress,impress,test,-1
+2499,impression,impression,train,1
+2500,impressionism,impressionism,train,2
+2501,impressive,impressive,train,2
+2502,impropriety,impropriety,train,4
+2503,improve,improve,test,-1
+2504,improvement,improvement,train,4
+2505,impulse,impulse,train,0
+2506,impulsive,impulsive,train,3
+2507,inane,inane,train,3
+2508,incentive,incentive,train,4
+2509,incest,incest,test,-1
+2510,inch,inch,train,2
+2511,incident,incident,train,4
+2512,incompetent,incompetent,train,1
+2513,incredible,incredible,test,-1
+2514,indentify,indentify,train,3
+2515,independence,independence,test,-1
+2516,independent,independent,train,0
+2517,index,index,train,0
+2518,indifferent,indifferent,test,-1
+2519,indoor,indoor,train,0
+2520,induce,induce,train,2
+2521,industrial,industrial,test,-1
+2522,industry,industry,train,1
+2523,inebriated,inebriated,test,-1
+2524,inefficient,inefficient,train,4
+2525,infant,infant,test,-1
+2526,infatuation,infatuation,train,0
+2527,infect,infect,test,-1
+2528,infection,infection,train,2
+2529,infectious,infectious,train,2
+2530,inferior,inferior,train,2
+2531,infinite,infinite,test,-1
+2532,infinity,infinity,train,2
+2533,infirm,infirm,train,1
+2534,infirmary,infirmary,train,0
+2535,inflame,inflame,test,-1
+2536,infringe,infringe,test,-1
+2537,ingratitude,ingratitude,train,4
+2538,inhabitant,inhabitant,train,3
+2539,injury,injury,train,4
+2540,ink,ink,train,2
+2541,inkling,inkling,train,3
+2542,inn,inn,train,2
+2543,innate,innate,test,-1
+2544,innocent,innocent,train,2
+2545,input,input,train,2
+2546,insane,insane,train,4
+2547,insanity,insanity,train,2
+2548,insect,insect,train,3
+2549,insecticide,insecticide,train,1
+2550,insecure,insecure,test,-1
+2551,insecurity,insecurity,train,4
+2552,insincere,insincere,test,-1
+2553,insolent,insolent,train,3
+2554,inspect,inspect,test,-1
+2555,inspection,inspection,train,1
+2556,inspector,inspector,train,4
+2557,inspiration,inspiration,train,4
+2558,inspire,inspire,train,4
+2559,inspired,inspired,test,-1
+2560,install,install,train,3
+2561,installed,installed,train,0
+2562,instance,instance,train,2
+2563,instant,instant,train,4
+2564,instinct,instinct,train,2
+2565,institution,institution,train,4
+2566,instructor,instructor,train,2
+2567,instrument,instrument,train,2
+2568,insufficient,insufficient,train,4
+2569,insult,insult,train,1
+2570,insulting,insulting,test,-1
+2571,insurance,insurance,test,-1
+2572,intellect,intellect,train,0
+2573,intellectual,intellectual,train,3
+2574,intelligence,intelligence,test,-1
+2575,intelligent,intelligent,train,1
+2576,intend,intend,train,1
+2577,intense,intense,test,-1
+2578,intercontinental,intercontinental,train,2
+2579,intercourse,intercourse,train,3
+2580,interest,interest,test,-1
+2581,interest (attention),interest,train,2
+2582,interest (monetary),interest,test,-1
+2583,interesting,interesting,train,2
+2584,interim,interim,train,1
+2585,interview,interview,test,-1
+2586,intimate,intimate,train,1
+2587,introduce,introduce,train,2
+2588,introduction,introduction,train,2
+2589,intruder,intruder,test,-1
+2590,invader,invader,train,4
+2591,inventor,inventor,train,1
+2592,invest,invest,test,-1
+2593,investigation,investigation,train,4
+2594,investment,investment,test,-1
+2595,invoice,invoice,train,4
+2596,iron,iron,train,1
+2597,iron (metal),iron,train,3
+2598,iron (press),iron,train,0
+2599,ironing,ironing,train,3
+2600,irony,irony,train,0
+2601,irresistible,irresistible,train,2
+2602,irritate,irritate,train,1
+2603,irritating,irritating,test,-1
+2604,irritation,irritation,train,3
+2605,island,island,test,-1
+2606,islander,islander,train,2
+2607,isle,isle,test,-1
+2608,issue,issue,train,2
+2609,issue (distribute),issue,train,0
+2610,issue (topic),issue,train,1
+2611,itchy,itchy,train,0
+2612,item,item,train,4
+2613,ivory,ivory,train,4
+2614,jackal,jackal,train,1
+2615,jacket,jacket,test,-1
+2616,jacuzzi,jacuzzi,train,4
+2617,jaguar,jaguar,train,0
+2618,jail,jail,test,-1
+2619,jailer,jailer,test,-1
+2620,jam,jam,train,0
+2621,jam (preserve),jam,train,3
+2622,jam (traffic),jam,test,-1
+2623,jargon,jargon,train,1
+2624,jazz,jazz,train,3
+2625,jealous,jealous,train,4
+2626,jealousy,jealousy,train,3
+2627,jeans,jeans,train,1
+2628,jeep,jeep,train,2
+2629,jelly,jelly,train,0
+2630,jellyfish,jellyfish,train,2
+2631,jeopardy,jeopardy,train,2
+2632,jet,jet,train,3
+2633,jewel,jewel,test,-1
+2634,jewellery,jewellery,train,2
+2635,jewels,jewels,train,3
+2636,jigsaw,jigsaw,train,3
+2637,job,job,train,2
+2638,jockey,jockey,train,0
+2639,jog,jog,train,3
+2640,jogging,jogging,train,0
+2641,joiner,joiner,test,-1
+2642,joint,joint,test,-1
+2643,joint (elbow),joint,train,1
+2644,joint (meat),joint,test,-1
+2645,joke,joke,train,3
+2646,jolly,jolly,train,0
+2647,journal,journal,train,0
+2648,joy,joy,train,1
+2649,joyful,joyful,train,2
+2650,jubilant,jubilant,train,1
+2651,judge,judge,train,1
+2652,judge (courtroom),judge,train,2
+2653,judge (evaluate),judge,test,-1
+2654,jug,jug,train,0
+2655,juggle,juggle,test,-1
+2656,juggler,juggler,test,-1
+2657,jumble,jumble,train,3
+2658,jumper,jumper,train,0
+2659,jumper (athlete),jumper,train,1
+2660,jumper (sweater),jumper,train,4
+2661,jungle,jungle,train,2
+2662,junk,junk,test,-1
+2663,jury,jury,test,-1
+2664,justice,justice,train,1
+2665,justify,justify,train,2
+2666,kangaroo,kangaroo,train,2
+2667,keen,keen,train,3
+2668,keg,keg,train,2
+2669,ketchup,ketchup,test,-1
+2670,key,key,train,1
+2671,key (crucial),key,train,0
+2672,key (keyboard),key,train,2
+2673,key (lock),key,test,-1
+2674,key (musical),key,train,3
+2675,keyboard,keyboard,train,4
+2676,keys,keys,train,2
+2677,kick,kick,train,0
+2678,kidnap,kidnap,train,0
+2679,kidnapped,kidnapped,train,3
+2680,kidney,kidney,train,0
+2681,kids,kids,train,4
+2682,kids (children),kids,train,3
+2683,kids (goats),kids,train,0
+2684,kill,kill,train,2
+2685,killed,killed,train,0
+2686,killer,killer,train,1
+2687,kilt,kilt,train,0
+2688,kin,kin,train,1
+2689,kind,kind,test,-1
+2690,kind (nice),kind,train,4
+2691,kind (type),kind,train,2
+2692,king,king,train,0
+2693,kingdom,kingdom,train,4
+2694,kinky,kinky,train,1
+2695,kipper,kipper,train,4
+2696,kiss,kiss,train,1
+2697,kissing,kissing,train,2
+2698,kite,kite,train,0
+2699,kite (bird),kite,train,0
+2700,kite (toy),kite,train,0
+2701,kitten,kitten,train,4
+2702,kiwi,kiwi,test,-1
+2703,kiwi (bird),kiwi,train,4
+2704,kiwi (fruit),kiwi,test,-1
+2705,kiwi (New Zealander),kiwi,test,-1
+2706,kneel,kneel,train,0
+2707,knife,knife,train,0
+2708,knifed,knifed,train,3
+2709,knight,knight,train,4
+2710,knit,knit,train,2
+2711,knock,knock,train,3
+2712,knot,knot,train,3
+2713,knots,knots,train,3
+2714,knots (rope),knots,train,0
+2715,knots (speed),knots,test,-1
+2716,know,know,train,2
+2717,knowledge,knowledge,train,3
+2718,knuckle,knuckle,train,0
+2719,knuckles,knuckles,train,3
+2720,koala,koala,train,3
+2721,label,label,test,-1
+2722,lace,lace,test,-1
+2723,laced,laced,test,-1
+2724,laces,laces,train,4
+2725,lacking,lacking,train,2
+2726,lad,lad,test,-1
+2727,ladder,ladder,train,1
+2728,ladies,ladies,test,-1
+2729,lady,lady,train,4
+2730,ladybird,ladybird,train,3
+2731,lager,lager,train,4
+2732,lagoon,lagoon,test,-1
+2733,lake,lake,train,4
+2734,lamb,lamb,train,4
+2735,lamp,lamp,train,4
+2736,lance,lance,train,3
+2737,land,land,train,3
+2738,landing,landing,train,4
+2739,landing (plane),landing,train,4
+2740,landing (stairs),landing,train,2
+2741,landscape,landscape,train,0
+2742,lane,lane,train,1
+2743,language,language,train,2
+2744,lantern,lantern,train,4
+2745,lapel,lapel,train,4
+2746,large,large,test,-1
+2747,lark,lark,train,4
+2748,lark (bird),lark,test,-1
+2749,lark (fun),lark,train,1
+2750,last,last,train,0
+2751,latent,latent,train,0
+2752,laugh,laugh,train,3
+2753,laughter,laughter,test,-1
+2754,launch,launch,test,-1
+2755,lavish,lavish,train,0
+2756,law,law,train,4
+2757,lawn,lawn,train,1
+2758,lawsuit,lawsuit,train,1
+2759,lawyer,lawyer,test,-1
+2760,lazy,lazy,train,0
+2761,lead,lead,train,3
+2762,lead (direct),lead,train,4
+2763,lead (heavy metal),lead,train,0
+2764,lead (leash),lead,train,1
+2765,leader,leader,test,-1
+2766,leaf,leaf,train,4
+2767,leaflet,leaflet,train,1
+2768,league,league,train,3
+2769,lean,lean,train,3
+2770,lean (skinny),lean,train,0
+2771,lean (tilt),lean,train,1
+2772,learn,learn,train,2
+2773,learning,learning,train,4
+2774,least,least,train,4
+2775,leather,leather,train,0
+2776,leaves,leaves,train,1
+2777,lecture,lecture,train,4
+2778,lecturer,lecturer,test,-1
+2779,ledge,ledge,train,4
+2780,leg,leg,train,0
+2781,leg (component),leg,train,3
+2782,leg (limb),leg,train,4
+2783,legal,legal,train,4
+2784,legend,legend,train,0
+2785,legend (key),legend,train,2
+2786,legend (tale),legend,train,4
+2787,leggings,leggings,test,-1
+2788,legion,legion,train,0
+2789,legislation,legislation,train,1
+2790,legislator,legislator,train,4
+2791,legs,legs,train,2
+2792,leisure,leisure,train,1
+2793,lemon,lemon,train,2
+2794,lemonade,lemonade,train,0
+2795,lend,lend,test,-1
+2796,length,length,train,2
+2797,leopard,leopard,train,4
+2798,leprosy,leprosy,train,2
+2799,lesbian,lesbian,train,3
+2800,lesson,lesson,train,3
+2801,letter,letter,test,-1
+2802,letter (alphabet),letter,train,0
+2803,letter (correspondence),letter,train,1
+2804,letters,letters,train,1
+2805,letters (alphabet),letters,train,0
+2806,letters (correspondence),letters,train,4
+2807,lettuce,lettuce,train,1
+2808,liar,liar,train,4
+2809,liberty,liberty,train,1
+2810,librarian,librarian,train,1
+2811,library,library,train,4
+2812,lice,lice,train,1
+2813,lid,lid,train,2
+2814,lie,lie,train,4
+2815,lie (position),lie,test,-1
+2816,lie (untruth),lie,train,4
+2817,lies,lies,train,2
+2818,lies (position),lies,train,1
+2819,lies (untruths),lies,train,0
+2820,life,life,test,-1
+2821,lift,lift,train,3
+2822,lift (elevator),lift,train,1
+2823,lift (raise),lift,train,2
+2824,light,light,train,4
+2825,light (brightness),light,train,2
+2826,light (weight),light,train,0
+2827,lightbulb,lightbulb,train,0
+2828,lighthouse,lighthouse,train,2
+2829,lighting,lighting,test,-1
+2830,lightning,lightning,train,2
+2831,lights,lights,train,4
+2832,like,like,train,4
+2833,like (love),like,train,0
+2834,like (similar to),like,train,0
+2835,lilac,lilac,test,-1
+2836,limb,limb,train,0
+2837,limb (body),limb,train,2
+2838,limb (tree),limb,train,4
+2839,limber,limber,train,4
+2840,lime,lime,train,2
+2841,limit,limit,test,-1
+2842,limited,limited,train,0
+2843,limousine,limousine,test,-1
+2844,limp,limp,train,3
+2845,line,line,train,1
+2846,linear,linear,train,0
+2847,link,link,test,-1
+2848,lion,lion,train,3
+2849,lioness,lioness,train,4
+2850,lip,lip,test,-1
+2851,lips,lips,test,-1
+2852,lipstick,lipstick,train,3
+2853,liquid,liquid,train,3
+2854,liquor,liquor,train,3
+2855,list,list,test,-1
+2856,listless,listless,train,0
+2857,literature,literature,test,-1
+2858,litre,litre,train,0
+2859,litter,litter,train,0
+2860,litter (animal babies),litter,train,1
+2861,litter (trash),litter,train,3
+2862,little,little,train,1
+2863,live,live,train,2
+2864,live (not recorded),live,test,-1
+2865,live (to exist),live,train,0
+2866,lively,lively,train,3
+2867,lizard,lizard,test,-1
+2868,llama,llama,train,0
+2869,load,load,train,4
+2870,loaf,loaf,train,4
+2871,loaf (be lazy),loaf,train,4
+2872,loaf (bread),loaf,train,3
+2873,loan,loan,train,1
+2874,lobster,lobster,train,1
+2875,locate,locate,train,2
+2876,location,location,train,0
+2877,lock,lock,test,-1
+2878,lock (door),lock,train,4
+2879,lock (hair),lock,train,1
+2880,locker,locker,train,2
+2881,locket,locket,test,-1
+2882,log,log,train,1
+2883,log (record),log,train,2
+2884,log (wood),log,train,3
+2885,logs,logs,train,1
+2886,logs (records),logs,train,1
+2887,logs (wood),logs,train,0
+2888,loins,loins,train,4
+2889,lonely,lonely,train,2
+2890,long,long,test,-1
+2891,long (not short),long,train,3
+2892,long (yearn),long,test,-1
+2893,longing,longing,train,1
+2894,loop,loop,test,-1
+2895,loophole,loophole,train,0
+2896,loose,loose,train,4
+2897,lord,lord,test,-1
+2898,lorry,lorry,train,3
+2899,lose,lose,train,1
+2900,loser,loser,train,1
+2901,lost,lost,train,4
+2902,lottery,lottery,train,1
+2903,loud,loud,train,0
+2904,louse,louse,train,4
+2905,lousy,lousy,test,-1
+2906,lovable,lovable,train,2
+2907,love,love,train,2
+2908,lovely,lovely,train,1
+2909,lover,lover,train,3
+2910,loving,loving,train,0
+2911,low,low,train,4
+2912,loyal,loyal,train,3
+2913,loyalty,loyalty,train,3
+2914,lubricant,lubricant,train,4
+2915,lubricate,lubricate,train,0
+2916,luck,luck,train,1
+2917,lucky,lucky,test,-1
+2918,luggage,luggage,train,3
+2919,lumber,lumber,train,4
+2920,lumber (move slowly),lumber,train,3
+2921,lumber (wood),lumber,train,1
+2922,lump,lump,test,-1
+2923,lunch,lunch,train,4
+2924,lunching,lunching,test,-1
+2925,lungs,lungs,train,1
+2926,lure,lure,train,1
+2927,luscious,luscious,test,-1
+2928,lush,lush,train,4
+2929,lust,lust,train,0
+2930,luxury,luxury,train,3
+2931,lynx,lynx,train,4
+2932,lyrics,lyrics,test,-1
+2933,macabre,macabre,train,4
+2934,macaroni,macaroni,train,2
+2935,machine,machine,train,3
+2936,mad,mad,train,3
+2937,mad (angry),mad,test,-1
+2938,mad (crazy),mad,train,4
+2939,madman,madman,train,2
+2940,madness,madness,train,1
+2941,magazine,magazine,test,-1
+2942,magazine (ammunition),magazine,test,-1
+2943,magazine (publication),magazine,test,-1
+2944,maggot,maggot,train,0
+2945,magic,magic,train,1
+2946,magical,magical,train,3
+2947,magnificent,magnificent,train,4
+2948,magnitude,magnitude,test,-1
+2949,maid,maid,train,2
+2950,maiden,maiden,train,4
+2951,maids,maids,test,-1
+2952,mail,mail,train,1
+2953,main,main,train,3
+2954,maize,maize,train,0
+2955,major,major,train,0
+2956,majority,majority,train,4
+2957,make,make,test,-1
+2958,malady,malady,train,4
+2959,malaria,malaria,train,4
+2960,malice,malice,train,0
+2961,malicious,malicious,train,4
+2962,mall,mall,train,0
+2963,mallet,mallet,train,3
+2964,mammal,mammal,train,2
+2965,mammoth,mammoth,train,3
+2966,man,man,train,3
+2967,management,management,train,4
+2968,manager,manager,test,-1
+2969,mangle,mangle,train,3
+2970,maniac,maniac,train,1
+2971,manic,manic,train,3
+2972,mankind,mankind,train,0
+2973,manner,manner,train,0
+2974,mansion,mansion,train,0
+2975,manure,manure,train,4
+2976,many,many,train,4
+2977,marital,marital,train,1
+2978,mark,mark,train,2
+2979,mark (grade),mark,train,3
+2980,mark (smudge),mark,test,-1
+2981,market,market,train,1
+2982,marquee,marquee,train,4
+2983,marriage,marriage,train,3
+2984,married,married,train,1
+2985,marry,marry,train,1
+2986,marsh,marsh,test,-1
+2987,marshal,marshal,train,2
+2988,martial,martial,train,2
+2989,marvel,marvel,train,2
+2990,mask,mask,train,2
+2991,mask (cover),mask,train,2
+2992,mask (face),mask,train,2
+2993,mass,mass,train,4
+2994,mass (large number),mass,train,3
+2995,mass (religious),mass,test,-1
+2996,mass (weight),mass,test,-1
+2997,massacre,massacre,train,0
+2998,massive,massive,train,1
+2999,mast,mast,train,4
+3000,master,master,test,-1
+3001,masturbate,masturbate,train,0
+3002,masturbation,masturbation,train,1
+3003,match,match,train,3
+3004,match (fire),match,train,3
+3005,match (game),match,train,4
+3006,match (pairing),match,train,2
+3007,matches,matches,train,0
+3008,mate,mate,train,1
+3009,mate (copulate),mate,train,4
+3010,mate (friend),mate,train,0
+3011,material,material,train,1
+3012,mates,mates,train,1
+3013,mathematics,mathematics,train,1
+3014,matrix,matrix,train,0
+3015,matron,matron,train,2
+3016,mattress,mattress,train,2
+3017,mauve,mauve,train,0
+3018,maximum,maximum,train,2
+3019,maze,maze,train,4
+3020,meadow,meadow,train,3
+3021,meagre,meagre,train,2
+3022,mean,mean,train,2
+3023,mean (average),mean,train,1
+3024,mean (intend),mean,train,0
+3025,mean (nasty),mean,train,3
+3026,mean (stingy),mean,test,-1
+3027,measles,measles,train,2
+3028,measure,measure,train,3
+3029,meat,meat,train,2
+3030,mechanic,mechanic,train,3
+3031,mechanism,mechanism,train,4
+3032,medal,medal,train,2
+3033,medallion,medallion,train,0
+3034,meddle,meddle,train,2
+3035,medicine,medicine,train,1
+3036,medieval,medieval,train,2
+3037,medium,medium,train,4
+3038,medium (intermediate),medium,train,1
+3039,medium (spiritualist),medium,train,1
+3040,meek,meek,train,2
+3041,meet,meet,train,3
+3042,meeting,meeting,train,3
+3043,melody,melody,train,1
+3044,melon,melon,train,0
+3045,melt,melt,test,-1
+3046,melted,melted,train,2
+3047,memoirs,memoirs,train,1
+3048,memory,memory,train,2
+3049,menace,menace,test,-1
+3050,merchant,merchant,test,-1
+3051,merciful,merciful,train,4
+3052,mercy,mercy,train,3
+3053,mermaid,mermaid,train,0
+3054,merry,merry,train,3
+3055,mess,mess,train,2
+3056,message,message,train,3
+3057,messenger,messenger,train,3
+3058,messy,messy,train,2
+3059,metal,metal,train,4
+3060,methane,methane,train,4
+3061,method,method,train,3
+3062,metre,metre,train,0
+3063,metric,metric,test,-1
+3064,metropolis,metropolis,train,2
+3065,mice,mice,test,-1
+3066,microphone,microphone,train,0
+3067,microscope,microscope,train,4
+3068,microwave,microwave,train,3
+3069,middle,middle,train,4
+3070,midget,midget,test,-1
+3071,midst,midst,test,-1
+3072,midwife,midwife,train,4
+3073,might,might,train,4
+3074,might (possibly),might,train,0
+3075,might (strength),might,test,-1
+3076,mighty,mighty,train,1
+3077,mild,mild,train,0
+3078,mildew,mildew,train,2
+3079,mile,mile,train,3
+3080,mileage,mileage,train,0
+3081,military,military,train,3
+3082,milk,milk,test,-1
+3083,mill,mill,train,3
+3084,million,million,train,2
+3085,millionaire,millionaire,test,-1
+3086,mimic,mimic,train,4
+3087,mind,mind,train,4
+3088,miner,miner,train,2
+3089,mingle,mingle,test,-1
+3090,minimum,minimum,train,0
+3091,minister,minister,train,1
+3092,mink,mink,train,4
+3093,minor,minor,train,3
+3094,minority,minority,train,2
+3095,mint,mint,test,-1
+3096,mint (food),mint,train,1
+3097,mint (money),mint,train,2
+3098,minute,minute,train,1
+3099,minute (small),minute,train,4
+3100,minute (time),minute,test,-1
+3101,miracle,miracle,train,1
+3102,miraculous,miraculous,train,0
+3103,mirage,mirage,train,1
+3104,mirror,mirror,train,4
+3105,mischief,mischief,train,1
+3106,mischievous,mischievous,test,-1
+3107,misconception,misconception,train,1
+3108,miser,miser,train,4
+3109,miserable,miserable,train,0
+3110,misery,misery,train,3
+3111,missile,missile,train,3
+3112,mission,mission,test,-1
+3113,mistake,mistake,train,1
+3114,mistress,mistress,train,0
+3115,mob,mob,train,3
+3116,mobility,mobility,train,1
+3117,mock,mock,train,4
+3118,mode,mode,train,4
+3119,model,model,train,0
+3120,modest,modest,train,4
+3121,moist,moist,train,1
+3122,moisture,moisture,train,4
+3123,mole,mole,test,-1
+3124,mole (animal),mole,train,4
+3125,mole (skin),mole,train,0
+3126,mole (spy),mole,test,-1
+3127,molecule,molecule,train,1
+3128,Mom,Mom,train,0
+3129,moment,moment,train,0
+3130,momentum,momentum,train,1
+3131,monarch,monarch,train,2
+3132,monarchy,monarchy,train,0
+3133,money,money,train,1
+3134,monk,monk,train,2
+3135,monkey,monkey,train,1
+3136,monster,monster,train,4
+3137,month,month,train,0
+3138,monument,monument,train,2
+3139,mood,mood,test,-1
+3140,moody,moody,train,4
+3141,moon,moon,train,4
+3142,mooring,mooring,train,1
+3143,moose,moose,train,1
+3144,moral,moral,train,3
+3145,morality,morality,test,-1
+3146,morbid,morbid,train,4
+3147,morgue,morgue,train,4
+3148,morsel,morsel,train,1
+3149,mosque,mosque,train,1
+3150,mosquito,mosquito,train,2
+3151,moss,moss,train,2
+3152,most,most,train,4
+3153,moth,moth,train,0
+3154,mother,mother,test,-1
+3155,motherfucker,motherfucker,train,3
+3156,motion,motion,train,3
+3157,motor,motor,train,4
+3158,motorbike,motorbike,train,1
+3159,motorway,motorway,train,0
+3160,mould,mould,train,3
+3161,mound,mound,test,-1
+3162,mount,mount,train,1
+3163,mountain,mountain,train,2
+3164,mountains,mountains,train,1
+3165,mounted,mounted,test,-1
+3166,mouse,mouse,test,-1
+3167,mouth,mouth,train,2
+3168,move,move,test,-1
+3169,movie,movie,train,0
+3170,muck,muck,train,4
+3171,mucous,mucous,train,4
+3172,muddy,muddy,train,2
+3173,muffin,muffin,train,2
+3174,mug,mug,train,3
+3175,mug (cup),mug,train,4
+3176,mug (face),mug,test,-1
+3177,mugged,mugged,train,4
+3178,mule,mule,train,3
+3179,multiplication,multiplication,train,2
+3180,multiply,multiply,train,3
+3181,Mum,Mum,train,1
+3182,mumble,mumble,train,0
+3183,Mummy,Mummy,train,4
+3184,mural,mural,test,-1
+3185,murder,murder,train,0
+3186,murderer,murderer,train,3
+3187,murmur,murmur,train,0
+3188,muscle,muscle,train,3
+3189,muscular,muscular,train,2
+3190,museum,museum,train,3
+3191,mushroom,mushroom,train,4
+3192,mushroom (expand),mushroom,train,3
+3193,mushroom (food),mushroom,test,-1
+3194,music,music,train,2
+3195,musical,musical,test,-1
+3196,musician,musician,train,2
+3197,musket,musket,train,1
+3198,musketeers,musketeers,train,3
+3199,mussel,mussel,train,1
+3200,mustang,mustang,test,-1
+3201,mustard,mustard,train,3
+3202,mutation,mutation,train,4
+3203,mutilate,mutilate,test,-1
+3204,mystery,mystery,train,0
+3205,mystic,mystic,train,3
+3206,myth,myth,train,2
+3207,mythology,mythology,test,-1
+3208,nail,nail,train,2
+3209,nail (finger),nail,test,-1
+3210,nail (hammer),nail,test,-1
+3211,naive,naive,train,0
+3212,naked,naked,train,3
+3213,name,name,train,1
+3214,named,named,train,1
+3215,namesake,namesake,train,2
+3216,nanny,nanny,train,3
+3217,narcotic,narcotic,train,0
+3218,narrow,narrow,train,3
+3219,nasty,nasty,train,4
+3220,nation,nation,train,0
+3221,national,national,test,-1
+3222,natural,natural,train,4
+3223,nature,nature,train,3
+3224,naughty,naughty,train,3
+3225,nausea,nausea,train,2
+3226,naval,naval,train,2
+3227,navel,navel,test,-1
+3228,navy,navy,train,3
+3229,near,near,train,2
+3230,neat,neat,train,2
+3231,necessary,necessary,train,2
+3232,necessity,necessity,train,2
+3233,neck,neck,train,3
+3234,necklace,necklace,train,4
+3235,nectar,nectar,train,0
+3236,need,need,train,4
+3237,needle,needle,train,3
+3238,needy,needy,train,2
+3239,negative,negative,train,3
+3240,neglect,neglect,train,0
+3241,neglected,neglected,train,3
+3242,negotiate,negotiate,train,4
+3243,negotiation,negotiation,test,-1
+3244,negotiator,negotiator,train,2
+3245,neighbour,neighbour,test,-1
+3246,neon,neon,train,1
+3247,nephew,nephew,test,-1
+3248,nervous,nervous,test,-1
+3249,nest,nest,train,2
+3250,net,net,train,2
+3251,nettle,nettle,train,4
+3252,network,network,test,-1
+3253,neural,neural,train,0
+3254,neurotic,neurotic,train,0
+3255,neutral,neutral,train,4
+3256,neutron,neutron,train,1
+3257,new,new,test,-1
+3258,news,news,train,0
+3259,nice,nice,test,-1
+3260,niece,niece,train,1
+3261,night,night,train,4
+3262,nightfall,nightfall,train,1
+3263,nightmare,nightmare,train,2
+3264,nimble,nimble,train,2
+3265,nipple,nipple,train,0
+3266,noise,noise,train,4
+3267,noisy,noisy,train,4
+3268,nonchalant,nonchalant,train,1
+3269,none,none,train,0
+3270,nonsense,nonsense,train,0
+3271,noon,noon,train,1
+3272,noose,noose,train,4
+3273,norm,norm,train,2
+3274,nose,nose,train,1
+3275,note,note,train,3
+3276,notebook,notebook,test,-1
+3277,notepad,notepad,train,2
+3278,notice,notice,train,4
+3279,notion,notion,train,0
+3280,noun,noun,train,3
+3281,nourish,nourish,train,3
+3282,nourishment,nourishment,train,2
+3283,novel,novel,train,4
+3284,novel (book),novel,train,4
+3285,novel (new),novel,test,-1
+3286,novice,novice,train,2
+3287,nucleus,nucleus,train,4
+3288,nude,nude,test,-1
+3289,nugget,nugget,train,2
+3290,nuisance,nuisance,test,-1
+3291,nun,nun,train,2
+3292,nuptials,nuptials,train,2
+3293,nurse,nurse,train,3
+3294,nursery,nursery,train,4
+3295,nurture,nurture,train,0
+3296,nut,nut,train,1
+3297,nut (bolt),nut,train,0
+3298,nut (crazy person),nut,train,1
+3299,nut (food),nut,train,0
+3300,nutmeg,nutmeg,train,3
+3301,nutrient,nutrient,train,4
+3302,nutrition,nutrition,train,4
+3303,nutritious,nutritious,train,0
+3304,nuts,nuts,train,4
+3305,nuts (bolts),nuts,train,1
+3306,nuts (crazy),nuts,train,0
+3307,nuts (food),nuts,train,2
+3308,nuts (testicles),nuts,train,3
+3309,nylon,nylon,train,0
+3310,nymph,nymph,train,3
+3311,oak,oak,test,-1
+3312,oath,oath,train,2
+3313,oats,oats,test,-1
+3314,obedience,obedience,train,4
+3315,obedient,obedient,train,0
+3316,obese,obese,train,2
+3317,obesity,obesity,test,-1
+3318,obey,obey,test,-1
+3319,object,object,train,2
+3320,object (disagree),object,test,-1
+3321,object (thing),object,test,-1
+3322,objective,objective,train,0
+3323,oblige,oblige,test,-1
+3324,obliging,obliging,train,4
+3325,oblivion,oblivion,train,3
+3326,oblivious,oblivious,test,-1
+3327,obnoxious,obnoxious,train,4
+3328,oboe,oboe,test,-1
+3329,obscene,obscene,train,3
+3330,obscenity,obscenity,train,4
+3331,obscure,obscure,train,2
+3332,observation,observation,train,1
+3333,observe,observe,train,1
+3334,obsess,obsess,train,0
+3335,obsession,obsession,train,3
+3336,obsessive,obsessive,test,-1
+3337,obstacle,obstacle,train,0
+3338,obvious,obvious,train,2
+3339,occasion,occasion,test,-1
+3340,occasionally,occasionally,train,1
+3341,occupation,occupation,train,2
+3342,occupy,occupy,train,4
+3343,occur,occur,train,4
+3344,occurrence,occurrence,train,3
+3345,ocean,ocean,train,4
+3346,octopus,octopus,train,1
+3347,odd,odd,train,3
+3348,odour,odour,train,4
+3349,offence,offence,test,-1
+3350,offend,offend,train,2
+3351,offensive,offensive,train,2
+3352,office,office,train,0
+3353,officer,officer,train,0
+3354,offshoot,offshoot,train,4
+3355,oil,oil,train,1
+3356,older,older,train,4
+3357,olive,olive,test,-1
+3358,omission,omission,train,1
+3359,omit,omit,train,3
+3360,onion,onion,test,-1
+3361,only,only,test,-1
+3362,onslaught,onslaught,train,1
+3363,open,open,train,3
+3364,opening,opening,train,2
+3365,opinion,opinion,train,1
+3366,opium,opium,train,2
+3367,opportunist,opportunist,train,3
+3368,opportunity,opportunity,train,3
+3369,oppose,oppose,train,4
+3370,opposition,opposition,train,0
+3371,oppress,oppress,train,2
+3372,optimal,optimal,train,2
+3373,optimism,optimism,train,4
+3374,optimist,optimist,train,4
+3375,optimistic,optimistic,train,1
+3376,option,option,train,4
+3377,oral,oral,train,2
+3378,orange,orange,test,-1
+3379,orange (colour),orange,test,-1
+3380,orange (fruit),orange,train,3
+3381,orangutan,orangutan,train,1
+3382,orbit,orbit,train,1
+3383,orchard,orchard,test,-1
+3384,orchestra,orchestra,train,1
+3385,ordain,ordain,train,4
+3386,ordeal,ordeal,train,2
+3387,ordinary,ordinary,train,3
+3388,organ,organ,train,1
+3389,organ (liver),organ,train,3
+3390,organ (piano),organ,test,-1
+3391,organise,organise,train,3
+3392,organised,organised,train,0
+3393,organism,organism,train,2
+3394,orgasm,orgasm,train,4
+3395,origin,origin,test,-1
+3396,ornament,ornament,train,2
+3397,ostrich,ostrich,train,4
+3398,other,other,train,1
+3399,otter,otter,test,-1
+3400,ounce,ounce,train,2
+3401,outbreak,outbreak,train,3
+3402,outcast,outcast,train,1
+3403,outcome,outcome,train,1
+3404,outdoors,outdoors,train,1
+3405,outlook,outlook,train,1
+3406,output,output,test,-1
+3407,outrage,outrage,train,0
+3408,outside,outside,train,2
+3409,outsider,outsider,test,-1
+3410,outstanding,outstanding,test,-1
+3411,oval,oval,test,-1
+3412,oven,oven,train,2
+3413,over,over,train,1
+3414,over (above),over,test,-1
+3415,over (cricket),over,train,3
+3416,over (finished),over,train,2
+3417,overcast,overcast,train,3
+3418,overdose,overdose,train,1
+3419,overt,overt,train,4
+3420,owl,owl,train,4
+3421,own,own,train,4
+3422,owner,owner,train,2
+3423,ownership,ownership,train,3
+3424,oxygen,oxygen,train,1
+3425,oyster,oyster,test,-1
+3426,pacifism,pacifism,test,-1
+3427,pacifist,pacifist,train,3
+3428,pack,pack,train,1
+3429,pack (fill),pack,test,-1
+3430,pack (group),pack,train,3
+3431,package,package,test,-1
+3432,packet,packet,train,3
+3433,pact,pact,train,2
+3434,padlock,padlock,test,-1
+3435,page,page,train,2
+3436,page (call),page,train,4
+3437,page (paper),page,train,2
+3438,page (ward),page,test,-1
+3439,pail,pail,test,-1
+3440,pain,pain,train,4
+3441,painful,painful,train,3
+3442,paint,paint,test,-1
+3443,paintbrush,paintbrush,test,-1
+3444,painter,painter,train,4
+3445,pair,pair,train,4
+3446,palace,palace,train,4
+3447,pale,pale,train,2
+3448,pamphlet,pamphlet,train,4
+3449,pan,pan,train,3
+3450,pan (camera),pan,train,2
+3451,pan (criticise),pan,train,3
+3452,pan (pot),pan,train,3
+3453,pancake,pancake,train,3
+3454,panda,panda,train,1
+3455,panic,panic,test,-1
+3456,panorama,panorama,test,-1
+3457,panther,panther,train,4
+3458,paper,paper,test,-1
+3459,paperclip,paperclip,train,1
+3460,parachute,parachute,test,-1
+3461,parade,parade,train,4
+3462,paradise,paradise,train,3
+3463,paradox,paradox,train,2
+3464,paragraph,paragraph,train,2
+3465,paralyse,paralyse,train,4
+3466,paralysis,paralysis,train,3
+3467,paranoid,paranoid,train,2
+3468,parasite,parasite,test,-1
+3469,parcel,parcel,train,0
+3470,parish,parish,test,-1
+3471,park,park,test,-1
+3472,park (car),park,train,4
+3473,park (public land),park,train,0
+3474,parlour,parlour,train,4
+3475,parochial,parochial,test,-1
+3476,parole,parole,train,3
+3477,parrot,parrot,train,2
+3478,parsley,parsley,train,2
+3479,part,part,train,0
+3480,part (divide),part,test,-1
+3481,part (portion),part,train,2
+3482,partial,partial,train,2
+3483,particular,particular,train,1
+3484,parts,parts,test,-1
+3485,party,party,train,2
+3486,party (celebration),party,train,4
+3487,party (group),party,train,0
+3488,pass,pass,test,-1
+3489,pass (move past),pass,train,1
+3490,pass (permission),pass,train,4
+3491,pass (route),pass,test,-1
+3492,passage,passage,train,1
+3493,passageway,passageway,train,0
+3494,passion,passion,train,2
+3495,passionate,passionate,train,3
+3496,passive,passive,train,3
+3497,pasta,pasta,train,2
+3498,paste,paste,train,4
+3499,pastry,pastry,train,2
+3500,patch,patch,train,3
+3501,patch (area),patch,train,1
+3502,patch (repair),patch,train,3
+3503,patent,patent,train,0
+3504,path,path,train,0
+3505,patient,patient,train,0
+3506,patient (medical),patient,train,4
+3507,patient (tolerant),patient,train,3
+3508,patriot,patriot,train,3
+3509,patrol,patrol,train,2
+3510,patron,patron,train,4
+3511,pause,pause,train,3
+3512,payment,payment,train,4
+3513,payroll,payroll,train,0
+3514,pea,pea,train,4
+3515,peace,peace,train,0
+3516,peaceful,peaceful,train,1
+3517,peach,peach,train,4
+3518,peacock,peacock,test,-1
+3519,peal,peal,train,0
+3520,peanut,peanut,train,1
+3521,pear,pear,train,3
+3522,pearl,pearl,train,4
+3523,peas,peas,test,-1
+3524,pebble,pebble,test,-1
+3525,pecan,pecan,train,2
+3526,peck,peck,train,3
+3527,peculiar,peculiar,train,2
+3528,peddle,peddle,test,-1
+3529,peek,peek,train,1
+3530,peel,peel,train,3
+3531,peep,peep,train,3
+3532,peer,peer,train,2
+3533,peer (colleague),peer,train,3
+3534,peer (look),peer,train,3
+3535,peers,peers,train,0
+3536,peg,peg,train,0
+3537,pelt,pelt,train,0
+3538,pelvis,pelvis,train,0
+3539,pen,pen,train,1
+3540,pen (cage),pen,train,2
+3541,pen (ink),pen,test,-1
+3542,penalty,penalty,train,0
+3543,pence,pence,train,2
+3544,pencil,pencil,train,2
+3545,penguin,penguin,train,1
+3546,penicillin,penicillin,train,4
+3547,penis,penis,test,-1
+3548,penny,penny,test,-1
+3549,pension,pension,train,3
+3550,pensive,pensive,test,-1
+3551,penthouse,penthouse,train,0
+3552,people,people,test,-1
+3553,pepper,pepper,train,3
+3554,pepper (black),pepper,train,2
+3555,pepper (lightly cover),pepper,test,-1
+3556,pepper (vegetable),pepper,train,4
+3557,perceive,perceive,train,2
+3558,percent,percent,test,-1
+3559,perception,perception,train,0
+3560,perform,perform,train,2
+3561,performance,performance,train,4
+3562,performer,performer,test,-1
+3563,perfume,perfume,train,1
+3564,period,period,train,3
+3565,periodical,periodical,train,0
+3566,periodical (intermittent),periodical,train,3
+3567,periodical (newspaper),periodical,test,-1
+3568,perjury,perjury,train,2
+3569,perky,perky,train,3
+3570,permanent,permanent,train,1
+3571,permission,permission,test,-1
+3572,perpetrator,perpetrator,train,3
+3573,persecute,persecute,train,2
+3574,persecution,persecution,train,0
+3575,persist,persist,test,-1
+3576,persistent,persistent,train,2
+3577,person,person,train,4
+3578,personal,personal,test,-1
+3579,personality,personality,train,4
+3580,perspiration,perspiration,train,0
+3581,pervert,pervert,train,4
+3582,pessimist,pessimist,train,4
+3583,pest,pest,train,2
+3584,pester,pester,train,4
+3585,pet,pet,train,0
+3586,petal,petal,train,0
+3587,petrol,petrol,train,3
+3588,petty,petty,test,-1
+3589,phantom,phantom,test,-1
+3590,pharmacist,pharmacist,train,0
+3591,pharmacy,pharmacy,train,3
+3592,phase,phase,test,-1
+3593,pheasant,pheasant,train,0
+3594,phenomenal,phenomenal,train,3
+3595,phenomenon,phenomenon,train,3
+3596,philosophy,philosophy,train,4
+3597,phone,phone,train,3
+3598,photo,photo,train,3
+3599,photographer,photographer,train,2
+3600,phrase,phrase,train,3
+3601,physical,physical,test,-1
+3602,physician,physician,train,4
+3603,physics,physics,test,-1
+3604,pianist,pianist,train,2
+3605,piano,piano,train,0
+3606,pick,pick,train,1
+3607,picket,picket,train,2
+3608,pickle,pickle,test,-1
+3609,pickle (difficulty),pickle,train,3
+3610,pickle (preserve),pickle,train,3
+3611,picture,picture,train,1
+3612,pie,pie,train,0
+3613,piece,piece,test,-1
+3614,pier,pier,test,-1
+3615,pig,pig,train,0
+3616,pigeon,pigeon,test,-1
+3617,pile,pile,test,-1
+3618,pill,pill,test,-1
+3619,pillow,pillow,train,0
+3620,pilot,pilot,train,0
+3621,pimp,pimp,train,0
+3622,pimple,pimple,test,-1
+3623,pin,pin,train,3
+3624,pinch,pinch,test,-1
+3625,pine,pine,test,-1
+3626,pine (long for),pine,train,2
+3627,pine (tree/wood),pine,train,4
+3628,pineapple,pineapple,train,0
+3629,pink,pink,train,3
+3630,pint,pint,train,1
+3631,pint (beer),pint,test,-1
+3632,pint (volume),pint,train,0
+3633,pioneer,pioneer,train,3
+3634,pipe,pipe,train,0
+3635,pipe (tobacco),pipe,train,2
+3636,pipe (water),pipe,train,4
+3637,pistol,pistol,train,4
+3638,piston,piston,train,3
+3639,pitch,pitch,train,1
+3640,pitch (field of play),pitch,train,3
+3641,pitch (musical),pitch,train,0
+3642,pitch (tar),pitch,train,3
+3643,pitch (throw),pitch,train,4
+3644,pitiful,pitiful,train,4
+3645,pity,pity,train,4
+3646,pizza,pizza,train,0
+3647,plain,plain,train,2
+3648,plan,plan,test,-1
+3649,plane,plane,train,2
+3650,plane (aircraft),plane,train,2
+3651,plane (surface),plane,train,1
+3652,plane (wood),plane,train,1
+3653,planet,planet,train,0
+3654,plank,plank,test,-1
+3655,plant,plant,train,1
+3656,plant (factory),plant,test,-1
+3657,plant (flower),plant,train,2
+3658,plant (position),plant,train,1
+3659,plantation,plantation,test,-1
+3660,plasma,plasma,train,0
+3661,plaster,plaster,train,1
+3662,plaster (bandage),plaster,train,2
+3663,plaster (wall),plaster,train,3
+3664,plate,plate,train,0
+3665,platter,platter,train,3
+3666,play,play,train,0
+3667,play (game),play,test,-1
+3668,play (stage performance),play,test,-1
+3669,player,player,train,1
+3670,playful,playful,train,1
+3671,plea,plea,train,1
+3672,plead,plead,train,4
+3673,please,please,train,2
+3674,pleasure,pleasure,train,2
+3675,pledge,pledge,train,4
+3676,pliers,pliers,train,3
+3677,plight,plight,train,4
+3678,plot,plot,train,1
+3679,plot (conspiracy),plot,train,1
+3680,plot (graph),plot,test,-1
+3681,plot (land),plot,train,3
+3682,plot (story),plot,test,-1
+3683,plough,plough,train,1
+3684,ploy,ploy,test,-1
+3685,plug,plug,test,-1
+3686,plug (blockage),plug,test,-1
+3687,plug (electric),plug,train,3
+3688,plum,plum,train,3
+3689,plumber,plumber,train,1
+3690,plump,plump,train,0
+3691,plural,plural,train,0
+3692,poach,poach,train,0
+3693,poach (cook),poach,train,1
+3694,poach (hunt),poach,train,2
+3695,pocket,pocket,train,3
+3696,poet,poet,train,4
+3697,poetry,poetry,train,2
+3698,point,point,train,0
+3699,point (argument),point,test,-1
+3700,point (finger),point,train,0
+3701,point (location),point,train,3
+3702,poison,poison,train,3
+3703,poisoned,poisoned,train,0
+3704,poke,poke,test,-1
+3705,poker,poker,train,0
+3706,poker (cards),poker,train,1
+3707,poker (rod),poker,train,1
+3708,polar,polar,train,0
+3709,pole,pole,train,4
+3710,police,police,train,2
+3711,policeman,policeman,train,0
+3712,polish,polish,test,-1
+3713,polite,polite,train,4
+3714,politician,politician,train,3
+3715,poll,poll,train,1
+3716,pollute,pollute,train,1
+3717,pollution,pollution,train,1
+3718,polyester,polyester,train,0
+3719,ponce,ponce,train,4
+3720,pond,pond,test,-1
+3721,pony,pony,train,0
+3722,poodle,poodle,test,-1
+3723,pool,pool,train,4
+3724,pool (billiards),pool,train,1
+3725,pool (shared),pool,train,2
+3726,pool (water),pool,train,3
+3727,poor,poor,test,-1
+3728,pope,pope,train,2
+3729,population,population,test,-1
+3730,pork,pork,train,4
+3731,porpoise,porpoise,train,3
+3732,port,port,test,-1
+3733,port (harbour),port,train,0
+3734,port (wine),port,test,-1
+3735,portal,portal,train,4
+3736,porter,porter,train,4
+3737,portion,portion,train,3
+3738,portrait,portrait,train,3
+3739,position,position,train,2
+3740,positive,positive,test,-1
+3741,possess,possess,train,3
+3742,possession,possession,train,2
+3743,possessive,possessive,train,4
+3744,post,post,train,4
+3745,post (mail),post,test,-1
+3746,post (pole),post,train,4
+3747,post (position),post,train,3
+3748,poster,poster,train,4
+3749,postman,postman,train,0
+3750,posture,posture,train,0
+3751,pot,pot,train,1
+3752,pot (drugs),pot,train,1
+3753,pot (pan),pot,test,-1
+3754,potato,potato,train,2
+3755,potent,potent,train,1
+3756,pottery,pottery,train,3
+3757,poultry,poultry,train,2
+3758,pound,pound,train,2
+3759,pound (dogs),pound,test,-1
+3760,pound (hammer),pound,train,3
+3761,pound (money),pound,train,0
+3762,pound (weight),pound,train,3
+3763,poverty,poverty,train,4
+3764,power,power,test,-1
+3765,powerful,powerful,train,2
+3766,powerless,powerless,train,4
+3767,practical,practical,test,-1
+3768,practice,practice,train,0
+3769,prairie,prairie,train,4
+3770,praise,praise,train,1
+3771,pram,pram,train,3
+3772,prawn,prawn,train,4
+3773,pray,pray,train,1
+3774,prayer,prayer,train,2
+3775,precise,precise,train,4
+3776,predicament,predicament,train,3
+3777,preface,preface,train,4
+3778,prefix,prefix,train,3
+3779,premium,premium,train,2
+3780,present,present,train,1
+3781,present (gift),present,test,-1
+3782,present (show),present,train,0
+3783,president,president,train,1
+3784,pressure,pressure,train,2
+3785,prestige,prestige,train,0
+3786,pretty,pretty,train,1
+3787,pretzel,pretzel,test,-1
+3788,prevent,prevent,train,3
+3789,preview,preview,test,-1
+3790,prick,prick,train,0
+3791,prick (dick),prick,train,4
+3792,prick (stab),prick,test,-1
+3793,pride,pride,test,-1
+3794,pride (feeling),pride,train,3
+3795,pride (lions),pride,test,-1
+3796,primal,primal,test,-1
+3797,primary,primary,train,3
+3798,prince,prince,train,4
+3799,princess,princess,train,1
+3800,print,print,train,2
+3801,prior,prior,train,0
+3802,prison,prison,train,1
+3803,prisoner,prisoner,train,2
+3804,privacy,privacy,train,3
+3805,private,private,train,2
+3806,prize,prize,train,1
+3807,probe,probe,train,2
+3808,process,process,train,3
+3809,process (modify),process,test,-1
+3810,process (procedure),process,train,3
+3811,process (understand),process,train,3
+3812,procession,procession,train,4
+3813,product,product,train,1
+3814,production,production,train,3
+3815,profession,profession,train,1
+3816,professional,professional,train,0
+3817,professor,professor,test,-1
+3818,profile,profile,train,4
+3819,profit,profit,train,1
+3820,profound,profound,test,-1
+3821,programme,programme,train,0
+3822,progress,progress,train,2
+3823,progression,progression,train,4
+3824,project,project,test,-1
+3825,project (enterprise),project,test,-1
+3826,project (protrude),project,train,2
+3827,projector,projector,test,-1
+3828,prolong,prolong,test,-1
+3829,promote,promote,train,2
+3830,promotion,promotion,train,0
+3831,prone,prone,test,-1
+3832,pronoun,pronoun,train,0
+3833,proof,proof,test,-1
+3834,proper,proper,train,2
+3835,property,property,train,1
+3836,prophet,prophet,train,0
+3837,propose,propose,train,1
+3838,proprietor,proprietor,train,1
+3839,prose,prose,train,2
+3840,prosecute,prosecute,train,4
+3841,prosecution,prosecution,train,2
+3842,prosecutor,prosecutor,train,2
+3843,prosper,prosper,train,4
+3844,prosperity,prosperity,train,2
+3845,prosperous,prosperous,train,3
+3846,prostitute,prostitute,test,-1
+3847,protect,protect,train,4
+3848,protected,protected,train,0
+3849,protection,protection,train,1
+3850,protest,protest,train,3
+3851,proud,proud,train,4
+3852,prove,prove,train,0
+3853,provide,provide,train,3
+3854,proxy,proxy,train,4
+3855,prudent,prudent,test,-1
+3856,prune,prune,train,2
+3857,prune (fruit),prune,train,2
+3858,prune (trim),prune,test,-1
+3859,psychiatrist,psychiatrist,train,2
+3860,psychologist,psychologist,train,3
+3861,psychology,psychology,test,-1
+3862,psychopath,psychopath,train,1
+3863,psychotic,psychotic,train,4
+3864,public,public,test,-1
+3865,pudding,pudding,test,-1
+3866,puffin,puffin,test,-1
+3867,puke,puke,train,0
+3868,pull,pull,test,-1
+3869,pull (attratcion),pull,train,1
+3870,pull (drag),pull,train,0
+3871,pulley,pulley,test,-1
+3872,pulpit,pulpit,train,2
+3873,pulse,pulse,train,2
+3874,pulse (e.g. beans),pulse,train,0
+3875,pulse (heartbeat),pulse,train,1
+3876,pump,pump,train,3
+3877,pumpkin,pumpkin,test,-1
+3878,pumps,pumps,test,-1
+3879,pumps (equipment),pumps,test,-1
+3880,pumps (shoes),pumps,train,0
+3881,punch,punch,train,1
+3882,punch (drink),punch,train,1
+3883,punch (strike),punch,train,3
+3884,pungent,pungent,train,4
+3885,punish,punish,train,2
+3886,punishment,punishment,train,1
+3887,pupil,pupil,train,0
+3888,pupil (eye),pupil,train,3
+3889,pupil (school),pupil,train,1
+3890,puppy,puppy,train,4
+3891,pure,pure,train,2
+3892,purple,purple,train,1
+3893,purse,purse,train,0
+3894,pursue,pursue,train,3
+3895,pursued,pursued,test,-1
+3896,pursuit,pursuit,train,0
+3897,pus,pus,train,2
+3898,push,push,test,-1
+3899,pussy,pussy,train,3
+3900,pussy (cat),pussy,train,4
+3901,pussy (vagina),pussy,train,1
+3902,pussy (wimp),pussy,train,3
+3903,putrid,putrid,test,-1
+3904,puzzle,puzzle,train,1
+3905,puzzle (jigsaw),puzzle,train,1
+3906,puzzle (mystery),puzzle,train,2
+3907,pyramid,pyramid,test,-1
+3908,python,python,train,3
+3909,quack,quack,test,-1
+3910,quack (charlatan),quack,test,-1
+3911,quack (duck),quack,train,3
+3912,quality,quality,train,2
+3913,quantity,quantity,train,4
+3914,quantum,quantum,train,0
+3915,quarrel,quarrel,train,2
+3916,quarry,quarry,train,0
+3917,quay,quay,train,2
+3918,queen,queen,test,-1
+3919,queen (gay),queen,train,1
+3920,queen (king),queen,train,3
+3921,quest,quest,train,1
+3922,question,question,train,2
+3923,queue,queue,train,4
+3924,quibble,quibble,train,3
+3925,quick,quick,train,4
+3926,quiescent,quiescent,test,-1
+3927,quiet,quiet,test,-1
+3928,quietly,quietly,train,2
+3929,quill,quill,train,2
+3930,quit,quit,train,3
+3931,quite,quite,train,1
+3932,quitter,quitter,test,-1
+3933,rabbi,rabbi,train,0
+3934,rabbit,rabbit,train,2
+3935,rabies,rabies,train,2
+3936,raccoon,raccoon,train,3
+3937,race,race,train,0
+3938,race (colour),race,train,2
+3939,race (contest),race,train,2
+3940,racist,racist,train,1
+3941,racket,racket,train,2
+3942,racket (noise),racket,train,2
+3943,racket (tennis),racket,train,4
+3944,radiant,radiant,train,2
+3945,radiator,radiator,train,1
+3946,radio,radio,train,3
+3947,rage,rage,train,2
+3948,rail,rail,train,1
+3949,railroad,railroad,test,-1
+3950,rain,rain,train,0
+3951,rainbow,rainbow,train,2
+3952,rainforest,rainforest,train,4
+3953,raise,raise,train,3
+3954,raise (bring up),raise,train,1
+3955,raise (increase),raise,train,2
+3956,raise (lift),raise,train,2
+3957,raisin,raisin,test,-1
+3958,ranch,ranch,train,2
+3959,rancid,rancid,train,3
+3960,random,random,train,0
+3961,randy,randy,test,-1
+3962,range,range,train,4
+3963,range (array),range,train,3
+3964,range (outdoors),range,train,0
+3965,ranger,ranger,train,3
+3966,rank,rank,train,3
+3967,rank (foul),rank,test,-1
+3968,rank (position),rank,train,0
+3969,rape,rape,train,4
+3970,rapist,rapist,train,3
+3971,rare,rare,test,-1
+3972,rare (uncommon),rare,train,3
+3973,rare (uncooked),rare,train,2
+3974,rash,rash,train,4
+3975,rash (reckless),rash,train,2
+3976,rash (skin),rash,test,-1
+3977,raspberry,raspberry,test,-1
+3978,rat,rat,train,0
+3979,rat (animal),rat,test,-1
+3980,rat (inform),rat,test,-1
+3981,rate,rate,train,4
+3982,rather,rather,test,-1
+3983,rating,rating,train,3
+3984,ration,ration,test,-1
+3985,rattle,rattle,test,-1
+3986,rattlesnake,rattlesnake,train,0
+3987,raven,raven,train,4
+3988,razor,razor,train,1
+3989,react,react,test,-1
+3990,reaction,reaction,train,3
+3991,read,read,train,4
+3992,real,real,test,-1
+3993,realize,realize,train,4
+3994,rear,rear,test,-1
+3995,rear (behind),rear,test,-1
+3996,rear (raise),rear,test,-1
+3997,reason,reason,train,2
+3998,reasonable,reasonable,train,3
+3999,reassure,reassure,train,3
+4000,reassuring,reassuring,train,4
+4001,rebound,rebound,train,0
+4002,recall,recall,train,0
+4003,recent,recent,train,2
+4004,recital,recital,train,0
+4005,recite,recite,train,0
+4006,recognition,recognition,train,2
+4007,recognize,recognize,train,4
+4008,record,record,train,0
+4009,record (information),record,train,3
+4010,record (to register),record,test,-1
+4011,rectangle,rectangle,train,1
+4012,red,red,train,2
+4013,reduce,reduce,train,0
+4014,reef,reef,train,4
+4015,reel,reel,train,3
+4016,refill,refill,train,1
+4017,reflect,reflect,train,2
+4018,reflection,reflection,train,3
+4019,reflex,reflex,test,-1
+4020,refresh,refresh,test,-1
+4021,refreshment,refreshment,train,3
+4022,refrigerator,refrigerator,train,1
+4023,refugee,refugee,test,-1
+4024,reggae,reggae,test,-1
+4025,regime,regime,train,1
+4026,region,region,train,3
+4027,regional,regional,train,4
+4028,register,register,train,1
+4029,regret,regret,train,4
+4030,regular,regular,train,1
+4031,regulation,regulation,test,-1
+4032,reindeer,reindeer,train,1
+4033,reject,reject,train,3
+4034,rejected,rejected,train,1
+4035,relate,relate,test,-1
+4036,relation,relation,train,3
+4037,relative,relative,train,3
+4038,relax,relax,train,0
+4039,relaxing,relaxing,train,3
+4040,relay,relay,train,1
+4041,release,release,train,2
+4042,reliable,reliable,train,4
+4043,relic,relic,test,-1
+4044,relieved,relieved,train,2
+4045,religion,religion,train,4
+4046,relish,relish,train,1
+4047,remark,remark,train,2
+4048,remarkable,remarkable,train,0
+4049,remedy,remedy,train,0
+4050,remind,remind,train,0
+4051,reminder,reminder,test,-1
+4052,remorse,remorse,train,3
+4053,remorseful,remorseful,test,-1
+4054,remote,remote,test,-1
+4055,remote (controller),remote,test,-1
+4056,remote (distant),remote,train,1
+4057,rendezvous,rendezvous,train,4
+4058,rent,rent,train,1
+4059,repel,repel,test,-1
+4060,repent,repent,test,-1
+4061,replace,replace,train,4
+4062,replacement,replacement,train,3
+4063,report,report,train,2
+4064,reporter,reporter,train,3
+4065,reptile,reptile,train,2
+4066,reptilian,reptilian,train,0
+4067,request,request,train,4
+4068,rescue,rescue,train,3
+4069,research,research,train,3
+4070,researcher,researcher,train,4
+4071,resent,resent,train,1
+4072,resentful,resentful,train,0
+4073,resentment,resentment,train,1
+4074,reserve,reserve,train,2
+4075,reserved,reserved,train,0
+4076,reset,reset,train,1
+4077,resident,resident,train,1
+4078,residential,residential,train,1
+4079,residual,residual,train,4
+4080,residue,residue,test,-1
+4081,resign,resign,train,2
+4082,resort,resort,train,2
+4083,respect,respect,train,1
+4084,responsibility,responsibility,train,0
+4085,responsible,responsible,train,0
+4086,rest,rest,train,2
+4087,restaurant,restaurant,train,1
+4088,restore,restore,train,0
+4089,retail,retail,train,1
+4090,retailer,retailer,train,4
+4091,reunion,reunion,train,0
+4092,reunite,reunite,train,3
+4093,reverent,reverent,train,3
+4094,reverse,reverse,train,1
+4095,review,review,test,-1
+4096,revoke,revoke,train,1
+4097,revolt,revolt,train,4
+4098,revolting,revolting,train,1
+4099,revolution,revolution,train,1
+4100,revolve,revolve,test,-1
+4101,revolver,revolver,train,1
+4102,reward,reward,train,0
+4103,rhapsody,rhapsody,train,1
+4104,rheumatism,rheumatism,test,-1
+4105,rhino,rhino,train,2
+4106,rhinoceros,rhinoceros,train,3
+4107,rhyme,rhyme,train,4
+4108,rhythm,rhythm,train,0
+4109,ribs,ribs,test,-1
+4110,rice,rice,test,-1
+4111,rich,rich,train,3
+4112,riches,riches,test,-1
+4113,riddle,riddle,train,1
+4114,ride,ride,train,0
+4115,rider,rider,train,4
+4116,ridicule,ridicule,test,-1
+4117,ridiculous,ridiculous,train,4
+4118,rifle,rifle,test,-1
+4119,right,right,train,3
+4120,right (correct),right,train,3
+4121,right (left),right,test,-1
+4122,right (legal claim),right,train,3
+4123,rigid,rigid,train,4
+4124,ring,ring,train,3
+4125,ring (jewellery),ring,train,1
+4126,ring (sound),ring,train,0
+4127,ring (surround),ring,train,2
+4128,riot,riot,train,3
+4129,ripe,ripe,train,0
+4130,risk,risk,train,2
+4131,risky,risky,train,4
+4132,ritual,ritual,train,4
+4133,ritualistic,ritualistic,train,3
+4134,rival,rival,train,4
+4135,river,river,train,3
+4136,road,road,train,4
+4137,roar,roar,train,3
+4138,robber,robber,train,4
+4139,robbery,robbery,test,-1
+4140,robe,robe,train,1
+4141,robin,robin,test,-1
+4142,rock,rock,train,4
+4143,rocket,rocket,train,4
+4144,rocket (go quickly),rocket,train,0
+4145,rocket (leaves),rocket,train,3
+4146,rocket (projectile),rocket,train,4
+4147,rod,rod,test,-1
+4148,rogue,rogue,train,1
+4149,role,role,train,2
+4150,roll,roll,train,3
+4151,roll (bread),roll,test,-1
+4152,roll (turn over),roll,train,0
+4153,rollercoaster,rollercoaster,train,3
+4154,rolling,rolling,train,0
+4155,romance,romance,train,0
+4156,romantic,romantic,train,4
+4157,romanticize,romanticize,train,0
+4158,roof,roof,train,4
+4159,roofer,roofer,train,2
+4160,rooster,rooster,train,3
+4161,root,root,train,2
+4162,rose,rose,train,0
+4163,rot,rot,train,3
+4164,rotten,rotten,train,4
+4165,rough,rough,train,1
+4166,royal,royal,train,2
+4167,rubble,rubble,train,0
+4168,ruby,ruby,train,0
+4169,rude,rude,train,1
+4170,ruffle,ruffle,train,4
+4171,rugby,rugby,train,4
+4172,ruin,ruin,train,2
+4173,ruined,ruined,train,3
+4174,ruler,ruler,train,1
+4175,ruler (leader),ruler,train,4
+4176,ruler (measure),ruler,train,0
+4177,rumour,rumour,train,3
+4178,run,run,train,4
+4179,run (race),run,test,-1
+4180,run (series),run,train,1
+4181,run (stockings),run,train,1
+4182,run (test),run,test,-1
+4183,runner,runner,test,-1
+4184,rural,rural,train,2
+4185,rust,rust,train,4
+4186,rusty,rusty,train,4
+4187,sack,sack,train,1
+4188,sad,sad,train,4
+4189,sadness,sadness,train,1
+4190,safe,safe,train,2
+4191,safely,safely,train,4
+4192,safety,safety,train,1
+4193,sage,sage,train,3
+4194,sage (herb),sage,train,3
+4195,sage (wise man),sage,train,2
+4196,sail,sail,train,2
+4197,sailor,sailor,train,3
+4198,saint,saint,train,2
+4199,salad,salad,train,4
+4200,salary,salary,train,0
+4201,sale,sale,train,0
+4202,salmon,salmon,train,4
+4203,saloon,saloon,train,3
+4204,salsa,salsa,train,0
+4205,salt,salt,train,1
+4206,salty,salty,train,4
+4207,salutation,salutation,train,3
+4208,salute,salute,train,4
+4209,salvage,salvage,train,3
+4210,salvaged,salvaged,train,0
+4211,same,same,train,1
+4212,sandals,sandals,train,3
+4213,sandwich,sandwich,test,-1
+4214,sane,sane,test,-1
+4215,sanity,sanity,train,1
+4216,sapphire,sapphire,train,0
+4217,satire,satire,train,0
+4218,satisfaction,satisfaction,train,4
+4219,satisfied,satisfied,train,2
+4220,sauce,sauce,test,-1
+4221,sauna,sauna,train,1
+4222,sausage,sausage,train,3
+4223,savant,savant,train,3
+4224,saviour,saviour,train,3
+4225,saxophone,saxophone,train,3
+4226,scab,scab,train,3
+4227,scald,scald,train,3
+4228,scale,scale,train,2
+4229,scale (fish),scale,test,-1
+4230,scale (magnitude),scale,train,2
+4231,scale (musical),scale,train,1
+4232,scale (weighing),scale,train,3
+4233,scalp,scalp,train,2
+4234,scalpel,scalpel,train,4
+4235,scandal,scandal,test,-1
+4236,scapegoat,scapegoat,test,-1
+4237,scar,scar,train,2
+4238,scarce,scarce,train,0
+4239,scare,scare,train,0
+4240,scarecrow,scarecrow,train,1
+4241,scared,scared,train,0
+4242,scarf,scarf,train,3
+4243,scarlet,scarlet,train,3
+4244,scars,scars,train,1
+4245,scary,scary,test,-1
+4246,scent,scent,test,-1
+4247,sceptic,sceptic,test,-1
+4248,sceptical,sceptical,train,1
+4249,scheme,scheme,train,4
+4250,scholar,scholar,test,-1
+4251,school,school,train,0
+4252,science,science,test,-1
+4253,scientific,scientific,test,-1
+4254,scientist,scientist,test,-1
+4255,scissors,scissors,train,0
+4256,scoop,scoop,train,0
+4257,scooter,scooter,train,1
+4258,scope,scope,train,3
+4259,scorch,scorch,train,0
+4260,score,score,test,-1
+4261,scored,scored,train,4
+4262,scorn,scorn,test,-1
+4263,scorpion,scorpion,train,3
+4264,scrap,scrap,train,1
+4265,scream,scream,train,0
+4266,screaming,screaming,test,-1
+4267,screw,screw,train,2
+4268,screw (builder),screw,train,4
+4269,screw (sex),screw,train,2
+4270,screwdriver,screwdriver,train,1
+4271,script,script,test,-1
+4272,scrum,scrum,train,2
+4273,scum,scum,train,2
+4274,scurvy,scurvy,test,-1
+4275,sea,sea,train,2
+4276,seahorse,seahorse,train,4
+4277,seal,seal,train,3
+4278,seal (animal),seal,train,3
+4279,seal (close),seal,test,-1
+4280,seasick,seasick,train,1
+4281,season,season,test,-1
+4282,season (add spice),season,train,4
+4283,season (period of time),season,train,1
+4284,seasonal,seasonal,train,3
+4285,seasonings,seasonings,train,4
+4286,seat,seat,train,1
+4287,second,second,test,-1
+4288,second (position),second,train,1
+4289,second (unit of time),second,train,4
+4290,secretary,secretary,train,0
+4291,section,section,train,1
+4292,sector,sector,test,-1
+4293,secure,secure,train,1
+4294,sediment,sediment,train,2
+4295,seduce,seduce,train,0
+4296,seduction,seduction,train,1
+4297,seed,seed,train,4
+4298,seek,seek,train,4
+4299,seesaw,seesaw,train,2
+4300,seize,seize,train,4
+4301,seldom,seldom,test,-1
+4302,select,select,train,2
+4303,select (choose),select,test,-1
+4304,select (elite),select,train,0
+4305,selection,selection,train,0
+4306,selfish,selfish,train,1
+4307,sell,sell,test,-1
+4308,semester,semester,train,3
+4309,send,send,train,0
+4310,senior,senior,train,2
+4311,sensation,sensation,train,3
+4312,sensational,sensational,train,4
+4313,sense,sense,train,0
+4314,sense (common),sense,test,-1
+4315,sense (feel),sense,train,0
+4316,sensible,sensible,test,-1
+4317,sensitive,sensitive,test,-1
+4318,sensual,sensual,train,0
+4319,sentence,sentence,test,-1
+4320,sentence (phrase),sentence,train,1
+4321,sentence (prison),sentence,train,2
+4322,sentiment,sentiment,test,-1
+4323,sentimental,sentimental,test,-1
+4324,septic,septic,train,4
+4325,serene,serene,train,0
+4326,series,series,test,-1
+4327,serious,serious,test,-1
+4328,sermon,sermon,train,0
+4329,serve,serve,test,-1
+4330,serve (perform duties),serve,train,4
+4331,serve (tennis),serve,train,2
+4332,service,service,train,0
+4333,services,services,test,-1
+4334,session,session,train,2
+4335,set,set,test,-1
+4336,set (determined),set,train,0
+4337,set (group),set,test,-1
+4338,set (solidify),set,train,2
+4339,setback,setback,train,3
+4340,settle,settle,train,2
+4341,settlement,settlement,train,4
+4342,several,several,test,-1
+4343,severe,severe,train,2
+4344,sew,sew,train,4
+4345,sewer,sewer,train,1
+4346,sex,sex,train,2
+4347,sex (gender),sex,train,2
+4348,sex (intercourse),sex,train,0
+4349,sexual,sexual,train,0
+4350,sexy,sexy,train,0
+4351,shade,shade,train,3
+4352,shade (out of the sun),shade,train,2
+4353,shade (tint),shade,train,2
+4354,shadow,shadow,train,0
+4355,shaft,shaft,train,0
+4356,shake,shake,test,-1
+4357,shaky,shaky,train,1
+4358,shallow,shallow,train,1
+4359,shame,shame,train,0
+4360,shameful,shameful,train,4
+4361,shampoo,shampoo,test,-1
+4362,shape,shape,test,-1
+4363,share,share,train,4
+4364,shark,shark,train,4
+4365,sharp,sharp,train,2
+4366,sharp (blade),sharp,train,3
+4367,sharp (smart),sharp,test,-1
+4368,sharpen,sharpen,train,2
+4369,shave,shave,train,2
+4370,shawl,shawl,train,0
+4371,shear,shear,train,3
+4372,sheep,sheep,train,0
+4373,sheepskin,sheepskin,test,-1
+4374,sheer,sheer,train,1
+4375,sheer (thin),sheer,train,1
+4376,sheer (utter),sheer,train,0
+4377,shelf,shelf,train,1
+4378,shell,shell,train,1
+4379,shell (military),shell,train,0
+4380,shell (sea),shell,train,4
+4381,shelter,shelter,train,0
+4382,sherry,sherry,train,0
+4383,shield,shield,train,2
+4384,shine,shine,train,3
+4385,shiny,shiny,train,1
+4386,ship,ship,train,3
+4387,ship (boat),ship,test,-1
+4388,ship (transport),ship,train,0
+4389,ships,ships,train,4
+4390,shirt,shirt,train,3
+4391,shit,shit,train,3
+4392,shock,shock,test,-1
+4393,shocking,shocking,train,2
+4394,shoe,shoe,train,3
+4395,shoes,shoes,test,-1
+4396,shoot,shoot,test,-1
+4397,shoot (film),shoot,test,-1
+4398,shoot (gun),shoot,train,1
+4399,shoot (plant),shoot,test,-1
+4400,shooting,shooting,test,-1
+4401,shore,shore,train,3
+4402,short,short,train,1
+4403,shortage,shortage,train,1
+4404,shot,shot,train,0
+4405,shot (gun),shot,train,0
+4406,shot (injection),shot,train,2
+4407,shotgun,shotgun,test,-1
+4408,show,show,train,3
+4409,shrew,shrew,train,0
+4410,shrewd,shrewd,train,2
+4411,shriek,shriek,train,1
+4412,shrill,shrill,train,0
+4413,shrimp,shrimp,train,4
+4414,shroud,shroud,train,2
+4415,shrug,shrug,train,4
+4416,shudder,shudder,train,0
+4417,shuddering,shuddering,train,1
+4418,shy,shy,train,0
+4419,sick,sick,train,2
+4420,sick (disgusting),sick,test,-1
+4421,sick (ill),sick,train,1
+4422,sickness,sickness,train,3
+4423,sigh,sigh,train,2
+4424,signal,signal,train,1
+4425,silence,silence,train,3
+4426,silent,silent,train,4
+4427,silk,silk,train,1
+4428,silly,silly,test,-1
+4429,simmer,simmer,train,4
+4430,simple,simple,train,1
+4431,sin,sin,train,3
+4432,sincere,sincere,train,4
+4433,sing,sing,train,4
+4434,singer,singer,train,1
+4435,singular,singular,train,1
+4436,sinister,sinister,test,-1
+4437,sink,sink,train,0
+4438,sink (dishes),sink,test,-1
+4439,sink (go down),sink,test,-1
+4440,sins,sins,train,3
+4441,sissy,sissy,train,2
+4442,sister,sister,train,0
+4443,sit,sit,train,1
+4444,situation,situation,train,1
+4445,skeleton,skeleton,train,3
+4446,sketch,sketch,train,1
+4447,sketch (drawing),sketch,train,2
+4448,sketch (play),sketch,train,0
+4449,ski,ski,train,3
+4450,skiing,skiing,test,-1
+4451,skijump,skijump,train,3
+4452,skill,skill,train,4
+4453,skilled,skilled,test,-1
+4454,skin,skin,test,-1
+4455,skinny,skinny,train,4
+4456,skirt,skirt,train,0
+4457,skirt (clothes),skirt,test,-1
+4458,skirt (go around),skirt,train,2
+4459,skis,skis,train,2
+4460,skull,skull,test,-1
+4461,skunk,skunk,train,2
+4462,sky,sky,train,2
+4463,skyline,skyline,train,2
+4464,skyscraper,skyscraper,test,-1
+4465,slab,slab,train,4
+4466,slack,slack,train,2
+4467,slap,slap,train,0
+4468,slash,slash,train,4
+4469,slaughter,slaughter,train,4
+4470,slaughterhouse,slaughterhouse,train,1
+4471,slave,slave,test,-1
+4472,sleek,sleek,train,3
+4473,sleep,sleep,train,2
+4474,sleepy,sleepy,train,4
+4475,slide,slide,test,-1
+4476,slight,slight,train,0
+4477,slight (little),slight,train,1
+4478,slight (offend),slight,train,2
+4479,slime,slime,test,-1
+4480,slimy,slimy,train,1
+4481,slip,slip,train,1
+4482,slip (mistake),slip,train,2
+4483,slip (notepaper),slip,train,1
+4484,slip (slide),slip,train,2
+4485,slippers,slippers,train,4
+4486,slippery,slippery,train,3
+4487,slope,slope,train,0
+4488,slow,slow,train,4
+4489,slug,slug,train,2
+4490,slug (hit),slug,train,2
+4491,slug (insect),slug,train,4
+4492,sluggish,sluggish,train,4
+4493,slum,slum,train,4
+4494,slump,slump,train,1
+4495,slush,slush,train,4
+4496,small,small,train,4
+4497,smallpox,smallpox,train,3
+4498,smart,smart,train,0
+4499,smart (intelligent),smart,train,4
+4500,smart (well-dressed),smart,train,0
+4501,smash,smash,train,0
+4502,smear,smear,train,2
+4503,smell,smell,train,3
+4504,smelly,smelly,test,-1
+4505,smile,smile,train,0
+4506,smiling,smiling,train,2
+4507,smoke,smoke,train,1
+4508,smoker,smoker,train,3
+4509,smooth,smooth,test,-1
+4510,snack,snack,train,2
+4511,snail,snail,train,1
+4512,snake,snake,test,-1
+4513,snaked,snaked,train,1
+4514,snap,snap,train,4
+4515,snapped,snapped,train,2
+4516,snatch,snatch,train,1
+4517,snob,snob,test,-1
+4518,snort,snort,train,2
+4519,snow,snow,train,3
+4520,snowman,snowman,test,-1
+4521,snuggle,snuggle,train,2
+4522,soak,soak,test,-1
+4523,soar,soar,train,3
+4524,sob,sob,test,-1
+4525,sober,sober,train,1
+4526,sobriety,sobriety,train,2
+4527,social,social,train,1
+4528,socialist,socialist,train,0
+4529,society,society,train,1
+4530,sock,sock,train,4
+4531,sock (clothes),sock,train,0
+4532,sock (hit),sock,train,3
+4533,sofa,sofa,train,4
+4534,soft,soft,train,3
+4535,softly,softly,train,0
+4536,soil,soil,test,-1
+4537,soil (earth),soil,train,0
+4538,soil (mess up),soil,train,1
+4539,solar,solar,train,2
+4540,soldier,soldier,train,1
+4541,sole,sole,train,1
+4542,sole (fish),sole,train,4
+4543,sole (only),sole,train,2
+4544,sole (shoe),sole,train,4
+4545,solemn,solemn,test,-1
+4546,solid,solid,train,1
+4547,solution,solution,train,0
+4548,solution (answer),solution,train,4
+4549,solution (chemical),solution,train,3
+4550,son,son,test,-1
+4551,sonar,sonar,train,4
+4552,song,song,train,2
+4553,sonic,sonic,train,0
+4554,sonnet,sonnet,test,-1
+4555,soothe,soothe,train,4
+4556,soothing,soothing,train,0
+4557,sore,sore,test,-1
+4558,sorrow,sorrow,train,0
+4559,soul,soul,test,-1
+4560,soup,soup,train,3
+4561,sour,sour,test,-1
+4562,source,source,test,-1
+4563,sovereign,sovereign,train,1
+4564,sow,sow,train,2
+4565,soya,soya,train,4
+4566,spa,spa,train,1
+4567,space,space,train,1
+4568,space (galaxies),space,train,3
+4569,space (room),space,train,4
+4570,spaceship,spaceship,test,-1
+4571,spade,spade,train,4
+4572,spade (cards),spade,train,2
+4573,spade (shovel),spade,test,-1
+4574,spank,spank,train,1
+4575,spanner,spanner,train,0
+4576,spark,spark,test,-1
+4577,sparkle,sparkle,train,3
+4578,speak,speak,train,3
+4579,speaker,speaker,train,3
+4580,speaker (amplifier),speaker,train,4
+4581,speaker (orator),speaker,train,2
+4582,spear,spear,train,3
+4583,special,special,train,4
+4584,speciality,speciality,train,3
+4585,spectacular,spectacular,train,2
+4586,speech,speech,test,-1
+4587,speed,speed,test,-1
+4588,speedy,speedy,train,0
+4589,spell,spell,train,0
+4590,spell (alphabet),spell,test,-1
+4591,spell (magical),spell,train,2
+4592,spell (time period),spell,train,4
+4593,spelling,spelling,train,0
+4594,sperm,sperm,test,-1
+4595,sphere,sphere,train,3
+4596,spherical,spherical,test,-1
+4597,spider,spider,train,2
+4598,spin,spin,train,4
+4599,spinach,spinach,train,3
+4600,spine,spine,train,0
+4601,spire,spire,train,3
+4602,spirit,spirit,test,-1
+4603,spirit (drink),spirit,train,1
+4604,spirit (ghost),spirit,train,0
+4605,spirit (intention),spirit,train,3
+4606,spirit (soul),spirit,train,1
+4607,spit,spit,train,1
+4608,split,split,test,-1
+4609,sponge,sponge,test,-1
+4610,sponsor,sponsor,train,2
+4611,spooky,spooky,train,4
+4612,spoon,spoon,train,1
+4613,sport,sport,train,4
+4614,sports,sports,train,1
+4615,spot,spot,train,2
+4616,spot (pimple),spot,train,3
+4617,spot (stain),spot,train,3
+4618,spouse,spouse,train,2
+4619,spray,spray,train,2
+4620,spread,spread,test,-1
+4621,spread (food),spread,train,4
+4622,spread (open),spread,train,3
+4623,spree,spree,train,0
+4624,spring,spring,train,1
+4625,spring (coil),spring,train,2
+4626,spring (jump),spring,train,1
+4627,spring (season),spring,train,4
+4628,spur,spur,train,2
+4629,spurs,spurs,train,1
+4630,squad,squad,train,1
+4631,square,square,train,2
+4632,squash,squash,train,4
+4633,squash (crush),squash,train,2
+4634,squash (sport),squash,train,3
+4635,squash (vegetable),squash,test,-1
+4636,squat,squat,train,4
+4637,squat (crouch),squat,train,4
+4638,squat (short),squat,train,0
+4639,squeeze,squeeze,train,2
+4640,squid,squid,train,3
+4641,squirrel,squirrel,test,-1
+4642,stab,stab,train,4
+4643,stack,stack,train,2
+4644,stadium,stadium,train,3
+4645,staff,staff,train,1
+4646,staff (stick),staff,train,4
+4647,staff (workforce),staff,test,-1
+4648,stag,stag,train,0
+4649,stage,stage,train,0
+4650,stagecoach,stagecoach,train,0
+4651,stagnant,stagnant,train,0
+4652,stain,stain,train,0
+4653,stake,stake,train,1
+4654,stake (investment),stake,train,4
+4655,stake (wooden),stake,train,1
+4656,stale,stale,train,3
+4657,stall,stall,train,1
+4658,stall (hesitate),stall,train,4
+4659,stall (kiosk),stall,train,4
+4660,stallion,stallion,train,3
+4661,stammer,stammer,train,0
+4662,stamp,stamp,train,3
+4663,stance,stance,train,3
+4664,stand,stand,train,3
+4665,staple,staple,test,-1
+4666,staple (mainstay),staple,train,2
+4667,staple (stationery),staple,train,2
+4668,stapler,stapler,test,-1
+4669,star,star,train,1
+4670,star (celebrity),star,test,-1
+4671,star (sky),star,train,0
+4672,stare,stare,train,1
+4673,starfish,starfish,train,4
+4674,stark,stark,test,-1
+4675,start,start,train,3
+4676,startle,startle,train,3
+4677,starve,starve,train,1
+4678,starving,starving,train,2
+4679,statue,statue,train,3
+4680,status,status,test,-1
+4681,statute,statute,test,-1
+4682,stay,stay,train,4
+4683,steak,steak,train,2
+4684,steal,steal,test,-1
+4685,stealth,stealth,train,1
+4686,steam,steam,train,0
+4687,steel,steel,train,3
+4688,steep,steep,train,2
+4689,steer,steer,train,0
+4690,steer (cows),steer,train,0
+4691,steer (direct),steer,train,0
+4692,stem,stem,train,0
+4693,stem (origin),stem,train,1
+4694,stem (plant),stem,train,0
+4695,stench,stench,train,3
+4696,stereotype,stereotype,train,2
+4697,stern,stern,train,3
+4698,stern (attitude),stern,train,1
+4699,stern (ship),stern,train,4
+4700,steroids,steroids,train,3
+4701,stethoscope,stethoscope,train,2
+4702,steward,steward,train,0
+4703,stick,stick,train,1
+4704,stick (glue),stick,train,1
+4705,stick (thin piece of wood),stick,train,1
+4706,sticky,sticky,test,-1
+4707,stiff,stiff,test,-1
+4708,sting,sting,train,3
+4709,stingy,stingy,train,1
+4710,stink,stink,train,0
+4711,stir,stir,train,0
+4712,stir (cook),stir,train,3
+4713,stir (make trouble),stir,test,-1
+4714,stir (move),stir,test,-1
+4715,stock,stock,train,1
+4716,stock (finance),stock,test,-1
+4717,stock (inventory),stock,test,-1
+4718,stock (soup),stock,train,4
+4719,stolen,stolen,train,4
+4720,stomach,stomach,train,4
+4721,stone,stone,train,4
+4722,stone (rock),stone,test,-1
+4723,stone (weight),stone,train,4
+4724,stool,stool,train,1
+4725,stool (chair),stool,train,2
+4726,stool (faeces),stool,train,2
+4727,stop,stop,train,2
+4728,storage,storage,train,0
+4729,store,store,train,4
+4730,store (put away for future),store,train,1
+4731,store (shop),store,train,1
+4732,storeroom,storeroom,train,2
+4733,storm,storm,train,0
+4734,story,story,train,1
+4735,stout,stout,train,4
+4736,stove,stove,train,4
+4737,strain,strain,train,4
+4738,strand,strand,train,0
+4739,strange,strange,test,-1
+4740,stranger,stranger,test,-1
+4741,strangle,strangle,train,0
+4742,strap,strap,train,0
+4743,straw,straw,test,-1
+4744,straw (drinking),straw,train,4
+4745,straw (hay),straw,train,2
+4746,strawberry,strawberry,train,2
+4747,stray,stray,train,0
+4748,streak,streak,train,4
+4749,stream,stream,train,1
+4750,street,street,train,0
+4751,strength,strength,train,2
+4752,stress,stress,train,4
+4753,stressful,stressful,train,0
+4754,stretch,stretch,train,4
+4755,strict,strict,train,2
+4756,strictly,strictly,test,-1
+4757,stride,stride,train,2
+4758,strife,strife,train,3
+4759,strike,strike,train,2
+4760,strike (hit),strike,train,0
+4761,strike (picket),strike,train,0
+4762,string,string,train,2
+4763,strip,strip,train,3
+4764,strip (naked),strip,train,1
+4765,strip (narrow piece),strip,train,0
+4766,strip (street),strip,test,-1
+4767,stripper,stripper,test,-1
+4768,stroke,stroke,test,-1
+4769,stroke (brain),stroke,train,1
+4770,stroke (pet),stroke,train,1
+4771,stroll,stroll,train,2
+4772,strong,strong,train,3
+4773,struggle,struggle,train,3
+4774,stubble,stubble,train,1
+4775,stuck,stuck,train,2
+4776,student,student,train,1
+4777,study,study,train,4
+4778,stumble,stumble,train,0
+4779,stupid,stupid,train,4
+4780,style,style,train,4
+4781,stylish,stylish,train,0
+4782,subdue,subdue,train,2
+4783,subject,subject,train,0
+4784,subjective,subjective,train,4
+4785,sublime,sublime,test,-1
+4786,submarine,submarine,train,0
+4787,substance,substance,train,2
+4788,substantial,substantial,train,0
+4789,substitute,substitute,train,2
+4790,subtle,subtle,train,1
+4791,subtract,subtract,train,1
+4792,suburb,suburb,train,0
+4793,suburbs,suburbs,train,1
+4794,success,success,train,1
+4795,successful,successful,train,1
+4796,suffer,suffer,train,1
+4797,suffering,suffering,train,1
+4798,suffix,suffix,train,4
+4799,suffocate,suffocate,train,4
+4800,sugar,sugar,test,-1
+4801,suicidal,suicidal,train,0
+4802,suicide,suicide,train,2
+4803,suit,suit,train,3
+4804,suit (legal),suit,train,4
+4805,suit (playing cards),suit,train,0
+4806,suit (special clothes),suit,train,4
+4807,suit (to be fit for),suit,train,2
+4808,suitcase,suitcase,train,0
+4809,sulk,sulk,train,4
+4810,sulky,sulky,train,0
+4811,sulphur,sulphur,train,3
+4812,sultan,sultan,train,4
+4813,summary,summary,train,1
+4814,summer,summer,train,1
+4815,sun,sun,train,1
+4816,sunburn,sunburn,test,-1
+4817,sunk,sunk,train,3
+4818,sunlight,sunlight,train,2
+4819,sunny,sunny,test,-1
+4820,sunrise,sunrise,train,4
+4821,sunset,sunset,train,0
+4822,sunshine,sunshine,train,2
+4823,super,super,train,1
+4824,superb,superb,train,1
+4825,supermarket,supermarket,train,1
+4826,supplication,supplication,train,4
+4827,support,support,train,2
+4828,supportive,supportive,test,-1
+4829,suppress,suppress,train,0
+4830,suppression,suppression,train,4
+4831,supreme,supreme,train,3
+4832,sure,sure,train,1
+4833,surf,surf,train,3
+4834,surf (breaking waves),surf,test,-1
+4835,surf (riding waves),surf,train,4
+4836,surfer,surfer,test,-1
+4837,surge,surge,train,0
+4838,surgeon,surgeon,train,2
+4839,surgery,surgery,train,1
+4840,surplus,surplus,train,0
+4841,surprise,surprise,train,0
+4842,surprising,surprising,train,2
+4843,surrender,surrender,train,4
+4844,surveyor,surveyor,train,4
+4845,survive,survive,train,0
+4846,survivor,survivor,train,4
+4847,suspect,suspect,train,1
+4848,suspend,suspend,train,3
+4849,suspended,suspended,train,4
+4850,suspension,suspension,train,2
+4851,suspicion,suspicion,train,3
+4852,sustain,sustain,train,0
+4853,sustenance,sustenance,train,3
+4854,swamp,swamp,train,2
+4855,swan,swan,train,1
+4856,swarm,swarm,train,0
+4857,sway,sway,train,1
+4858,sweat,sweat,test,-1
+4859,sweater,sweater,train,4
+4860,sweatshirt,sweatshirt,test,-1
+4861,sweaty,sweaty,test,-1
+4862,sweep,sweep,test,-1
+4863,sweeper,sweeper,train,1
+4864,sweet,sweet,train,1
+4865,sweet (nice),sweet,train,0
+4866,sweet (sugar),sweet,train,1
+4867,sweetheart,sweetheart,train,0
+4868,sweets,sweets,test,-1
+4869,swift,swift,train,4
+4870,swift (bird),swift,test,-1
+4871,swift (quick),swift,train,3
+4872,swim,swim,train,3
+4873,swimmer,swimmer,test,-1
+4874,swimming,swimming,test,-1
+4875,swindle,swindle,train,4
+4876,swing,swing,test,-1
+4877,sword,sword,train,3
+4878,syllable,syllable,train,4
+4879,symbol,symbol,train,1
+4880,sympathy,sympathy,train,0
+4881,symphony,symphony,train,0
+4882,symptom,symptom,test,-1
+4883,synagogue,synagogue,train,4
+4884,syphilis,syphilis,train,2
+4885,syringe,syringe,train,0
+4886,system,system,test,-1
+4887,table,table,train,4
+4888,table (chart),table,test,-1
+4889,table (desk),table,train,0
+4890,tablespoon,tablespoon,test,-1
+4891,taboo,taboo,train,4
+4892,tact,tact,test,-1
+4893,tail,tail,train,4
+4894,take,take,train,3
+4895,tale,tale,train,2
+4896,talent,talent,train,1
+4897,talented,talented,train,3
+4898,tall,tall,test,-1
+4899,tame,tame,test,-1
+4900,tamper,tamper,train,2
+4901,tandem,tandem,train,1
+4902,tangerine,tangerine,test,-1
+4903,tango,tango,train,0
+4904,tango (dance),tango,test,-1
+4905,tango (drink),tango,train,1
+4906,tank,tank,train,4
+4907,tank (army),tank,train,1
+4908,tank (fish),tank,train,2
+4909,tank (storage),tank,train,1
+4910,tanker,tanker,train,4
+4911,tape,tape,train,4
+4912,taper,taper,train,0
+4913,tapestry,tapestry,train,0
+4914,tarantula,tarantula,train,3
+4915,target,target,train,0
+4916,tariff,tariff,train,3
+4917,taser,taser,test,-1
+4918,taste,taste,train,1
+4919,tasty,tasty,train,3
+4920,taught,taught,train,2
+4921,taxi,taxi,train,4
+4922,teach,teach,train,1
+4923,teacher,teacher,train,3
+4924,team,team,train,4
+4925,tease,tease,train,2
+4926,teasing,teasing,train,0
+4927,teaspoon,teaspoon,train,2
+4928,technical,technical,train,1
+4929,technicality,technicality,train,4
+4930,technician,technician,train,1
+4931,tedious,tedious,train,4
+4932,teeth,teeth,train,0
+4933,telephone,telephone,train,4
+4934,telescope,telescope,train,1
+4935,television,television,train,1
+4936,temerity,temerity,train,2
+4937,tempest,tempest,train,0
+4938,temple,temple,test,-1
+4939,temple (forehead),temple,train,2
+4940,temple (worship),temple,train,1
+4941,tempo,tempo,train,3
+4942,tempt,tempt,train,2
+4943,temptation,temptation,train,0
+4944,tendency,tendency,train,3
+4945,tender,tender,train,2
+4946,tender (sensitive),tender,train,4
+4947,tender (soft),tender,test,-1
+4948,tennis,tennis,train,3
+4949,tense,tense,test,-1
+4950,tense (strained),tense,train,2
+4951,tense (verb),tense,train,1
+4952,tension,tension,train,4
+4953,tent,tent,test,-1
+4954,tepid,tepid,train,1
+4955,termite,termite,train,2
+4956,terrible,terrible,train,1
+4957,terrific,terrific,train,0
+4958,terrify,terrify,train,2
+4959,terrifying,terrifying,train,4
+4960,terror,terror,train,0
+4961,terrorist,terrorist,train,1
+4962,test,test,train,2
+4963,text,text,train,3
+4964,text (phone message),text,train,3
+4965,text (written work),text,train,1
+4966,texture,texture,train,1
+4967,thank,thank,train,3
+4968,thankful,thankful,train,4
+4969,thanks,thanks,train,2
+4970,theatre,theatre,train,0
+4971,theatrical,theatrical,train,1
+4972,thematic,thematic,train,2
+4973,theme,theme,train,4
+4974,theologian,theologian,test,-1
+4975,theology,theology,train,0
+4976,theoretical,theoretical,train,4
+4977,theory,theory,train,2
+4978,therapist,therapist,test,-1
+4979,therapy,therapy,train,4
+4980,thermometer,thermometer,train,4
+4981,thesaurus,thesaurus,train,1
+4982,thick,thick,train,1
+4983,thicket,thicket,train,4
+4984,thief,thief,train,4
+4985,thigh,thigh,train,2
+4986,thighs,thighs,train,2
+4987,thimble,thimble,train,2
+4988,thin,thin,train,3
+4989,thinner,thinner,test,-1
+4990,third,third,train,4
+4991,thirst,thirst,train,1
+4992,thirsty,thirsty,train,4
+4993,thistle,thistle,train,1
+4994,thorn,thorn,train,1
+4995,thought,thought,train,2
+4996,thoughtful,thoughtful,train,4
+4997,thoughtless,thoughtless,test,-1
+4998,threat,threat,train,0
+4999,threatening,threatening,train,2
+5000,thrifty,thrifty,train,0
+5001,thrill,thrill,train,3
+5002,thrilling,thrilling,train,2
+5003,throat,throat,train,0
+5004,throne,throne,test,-1
+5005,throw,throw,train,2
+5006,thrust,thrust,train,4
+5007,thumb,thumb,train,1
+5008,ticket,ticket,test,-1
+5009,ticket (admission),ticket,train,1
+5010,ticket (parking),ticket,train,2
+5011,tickle,tickle,train,0
+5012,ticklish,ticklish,train,2
+5013,tidy,tidy,train,2
+5014,tie,tie,train,3
+5015,tie (bind),tie,train,1
+5016,tie (neck),tie,train,4
+5017,tie (stalemate),tie,train,4
+5018,tiger,tiger,train,0
+5019,tight,tight,test,-1
+5020,till,till,train,2
+5021,tilt,tilt,train,4
+5022,time,time,train,3
+5023,timid,timid,train,0
+5024,tinsel,tinsel,test,-1
+5025,tiny,tiny,train,0
+5026,tire,tire,test,-1
+5027,tired,tired,train,3
+5028,titan,titan,train,2
+5029,titanic,titanic,test,-1
+5030,titanic (ship),titanic,train,0
+5031,titanic (size),titanic,train,1
+5032,toad,toad,train,3
+5033,toast,toast,train,0
+5034,toast (bread),toast,train,3
+5035,toast (speech),toast,test,-1
+5036,toaster,toaster,test,-1
+5037,tobacco,tobacco,train,3
+5038,toddler,toddler,train,4
+5039,toe,toe,train,3
+5040,toes,toes,train,1
+5041,toga,toga,train,1
+5042,toilet,toilet,train,3
+5043,toll,toll,train,3
+5044,tomahawk,tomahawk,train,1
+5045,tomato,tomato,train,0
+5046,tomb,tomb,train,4
+5047,tone,tone,test,-1
+5048,tone (colour),tone,train,1
+5049,tone (music),tone,train,1
+5050,tone (voice),tone,train,3
+5051,tongue,tongue,train,4
+5052,tool,tool,train,4
+5053,tooth,tooth,train,4
+5054,toothache,toothache,train,0
+5055,toothbrush,toothbrush,train,0
+5056,top,top,train,4
+5057,top (apex),top,train,0
+5058,top (shirt),top,test,-1
+5059,top (spinning),top,train,3
+5060,torch,torch,test,-1
+5061,torch (burn),torch,train,4
+5062,torch (flashlight),torch,train,0
+5063,torment,torment,train,1
+5064,tornado,tornado,test,-1
+5065,tortoise,tortoise,train,3
+5066,torture,torture,train,2
+5067,torturer,torturer,train,3
+5068,toss,toss,train,4
+5069,tosser,tosser,train,0
+5070,toucan,toucan,train,3
+5071,touch,touch,train,0
+5072,touchy,touchy,train,3
+5073,tough,tough,train,2
+5074,tour,tour,train,4
+5075,tourist,tourist,train,3
+5076,toward,toward,train,2
+5077,towel,towel,train,0
+5078,tower,tower,train,0
+5079,town,town,train,2
+5080,toxic,toxic,test,-1
+5081,toxin,toxin,train,0
+5082,toy,toy,train,3
+5083,toys,toys,train,2
+5084,trace,trace,train,3
+5085,trace (copy),trace,test,-1
+5086,trace (small amount),trace,test,-1
+5087,track,track,train,0
+5088,traction,traction,train,4
+5089,traction (grip),traction,test,-1
+5090,traction (medical),traction,train,4
+5091,tractor,tractor,train,0
+5092,trade,trade,train,4
+5093,traffic,traffic,test,-1
+5094,tragedy,tragedy,train,2
+5095,tragic,tragic,train,4
+5096,trailer,trailer,test,-1
+5097,train,train,test,-1
+5098,train (bridal),train,train,1
+5099,train (practice),train,train,1
+5100,train (procession),train,train,2
+5101,train (vehicle),train,test,-1
+5102,trainer,trainer,train,1
+5103,trainer (coach),trainer,train,1
+5104,trainer (shoe),trainer,train,4
+5105,traitor,traitor,train,4
+5106,tram,tram,train,0
+5107,trample,trample,test,-1
+5108,trampled,trampled,train,2
+5109,trance,trance,train,0
+5110,tranquil,tranquil,test,-1
+5111,transit,transit,train,2
+5112,transition,transition,train,1
+5113,transportation,transportation,test,-1
+5114,trap,trap,train,0
+5115,trapped,trapped,train,1
+5116,trash,trash,train,4
+5117,trauma,trauma,train,1
+5118,traumatic,traumatic,train,3
+5119,travel,travel,train,2
+5120,traveller,traveller,test,-1
+5121,tray,tray,train,0
+5122,tread,tread,train,2
+5123,treason,treason,test,-1
+5124,treasure,treasure,train,1
+5125,treasurer,treasurer,train,0
+5126,treat,treat,train,4
+5127,treaty,treaty,test,-1
+5128,treble,treble,train,3
+5129,treble (music),treble,train,1
+5130,treble (triple),treble,test,-1
+5131,tree,tree,train,1
+5132,trellis,trellis,train,2
+5133,tremble,tremble,train,0
+5134,trench,trench,train,4
+5135,trend,trend,test,-1
+5136,trial,trial,train,2
+5137,trial (courtroom),trial,test,-1
+5138,trial (test),trial,test,-1
+5139,triangle,triangle,train,1
+5140,triangular,triangular,train,1
+5141,tribal,tribal,train,1
+5142,tribe,tribe,train,4
+5143,tribute,tribute,test,-1
+5144,trick,trick,train,0
+5145,tricky,tricky,train,4
+5146,trim,trim,test,-1
+5147,trimmer,trimmer,train,4
+5148,trinity,trinity,train,4
+5149,trinket,trinket,train,0
+5150,trio,trio,train,2
+5151,triple,triple,train,4
+5152,tripod,tripod,train,1
+5153,triumph,triumph,train,1
+5154,triumphant,triumphant,train,3
+5155,troll,troll,train,1
+5156,trophy,trophy,test,-1
+5157,trot,trot,train,3
+5158,trouble,trouble,train,1
+5159,troublesome,troublesome,test,-1
+5160,troubling,troubling,train,1
+5161,trousers,trousers,train,3
+5162,trout,trout,train,2
+5163,truce,truce,test,-1
+5164,truck,truck,train,0
+5165,TRUE,TRUE,test,-1
+5166,trumpet,trumpet,train,2
+5167,truncheon,truncheon,train,2
+5168,trunk,trunk,train,4
+5169,trunk (elephant),trunk,train,3
+5170,trunk (luggage),trunk,train,0
+5171,trunk (tree/body),trunk,train,1
+5172,trust,trust,train,4
+5173,trustee,trustee,train,4
+5174,trustworthy,trustworthy,train,0
+5175,truth,truth,train,4
+5176,tsunami,tsunami,train,2
+5177,tube,tube,test,-1
+5178,tubular,tubular,train,4
+5179,tulip,tulip,train,1
+5180,tumble,tumble,test,-1
+5181,tumbler,tumbler,test,-1
+5182,tumour,tumour,train,3
+5183,tune,tune,train,0
+5184,turf,turf,train,1
+5185,turtle,turtle,train,4
+5186,TV,TV,test,-1
+5187,tweed,tweed,train,3
+5188,tweet,tweet,train,4
+5189,tweet (bird),tweet,train,3
+5190,tweet (Twitter),tweet,train,0
+5191,tweezers,tweezers,train,4
+5192,twig,twig,train,0
+5193,twilight,twilight,test,-1
+5194,twin,twin,train,0
+5195,twins,twins,train,2
+5196,Twitter,Twitter,test,-1
+5197,type,type,train,4
+5198,type (category),type,train,3
+5199,type (typeface),type,train,0
+5200,typewriter,typewriter,train,0
+5201,typhoon,typhoon,train,0
+5202,tyranny,tyranny,train,4
+5203,tyrant,tyrant,train,1
+5204,tyre,tyre,test,-1
+5205,ugly,ugly,train,3
+5206,ulcer,ulcer,test,-1
+5207,umbrella,umbrella,train,2
+5208,unbelievable,unbelievable,train,0
+5209,uncle,uncle,train,2
+5210,uncomfortable,uncomfortable,train,3
+5211,under,under,train,1
+5212,underworld,underworld,test,-1
+5213,undesirable,undesirable,train,2
+5214,uneasy,uneasy,train,2
+5215,unfaithful,unfaithful,train,3
+5216,unhappy,unhappy,train,2
+5217,unicorn,unicorn,train,0
+5218,unify,unify,test,-1
+5219,unique,unique,train,1
+5220,unit,unit,train,3
+5221,unit (item),unit,test,-1
+5222,unit (measure),unit,train,0
+5223,unite,unite,train,3
+5224,universal,universal,train,2
+5225,universe,universe,train,4
+5226,university,university,train,4
+5227,unsuccessful,unsuccessful,train,2
+5228,untroubled,untroubled,test,-1
+5229,unusual,unusual,train,1
+5230,up,up,train,2
+5231,upgrade,upgrade,test,-1
+5232,upheld,upheld,train,4
+5233,uphold,uphold,train,2
+5234,upkeep,upkeep,train,2
+5235,uplift,uplift,train,3
+5236,uplifting,uplifting,train,3
+5237,upset,upset,train,2
+5238,upset (sad),upset,train,2
+5239,upset (unbalance),upset,train,1
+5240,upset (unlikely victory),upset,train,1
+5241,upward,upward,test,-1
+5242,urban,urban,train,1
+5243,urge,urge,train,0
+5244,urgent,urgent,test,-1
+5245,urine,urine,train,0
+5246,use,use,test,-1
+5247,used,used,train,4
+5248,useful,useful,train,4
+5249,useless,useless,train,4
+5250,usher,usher,train,0
+5251,usual,usual,train,2
+5252,utensil,utensil,test,-1
+5253,vacant,vacant,train,3
+5254,vacation,vacation,train,4
+5255,vaccinate,vaccinate,train,3
+5256,vaccination,vaccination,train,1
+5257,vaccine,vaccine,test,-1
+5258,vacuum,vacuum,train,4
+5259,vagina,vagina,test,-1
+5260,vague,vague,train,2
+5261,vain,vain,train,1
+5262,valentine,valentine,train,4
+5263,valley,valley,train,1
+5264,valour,valour,test,-1
+5265,valuable,valuable,test,-1
+5266,value,value,train,3
+5267,vampire,vampire,train,3
+5268,van,van,test,-1
+5269,vandal,vandal,train,3
+5270,vanish,vanish,train,3
+5271,vanity,vanity,train,2
+5272,vaporize,vaporize,train,3
+5273,vapour,vapour,train,4
+5274,varied,varied,train,0
+5275,various,various,test,-1
+5276,varnish,varnish,train,4
+5277,vary,vary,train,2
+5278,vase,vase,train,2
+5279,vast,vast,train,4
+5280,veal,veal,train,1
+5281,vegetable,vegetable,train,3
+5282,vehicle,vehicle,train,2
+5283,veil,veil,train,3
+5284,vein,vein,train,2
+5285,veins,veins,train,0
+5286,velocity,velocity,train,2
+5287,venom,venom,train,0
+5288,venture,venture,train,3
+5289,verb,verb,train,0
+5290,verbal,verbal,train,0
+5291,verge,verge,train,2
+5292,verse,verse,test,-1
+5293,verse (poetry),verse,train,2
+5294,verse (stanza),verse,train,1
+5295,version,version,train,1
+5296,versus,versus,test,-1
+5297,vessel,vessel,train,1
+5298,vest,vest,train,1
+5299,vestibule,vestibule,train,0
+5300,vet,vet,train,2
+5301,vet (investigate),vet,train,0
+5302,vet (veteran),vet,train,3
+5303,vet (veterinarian),vet,test,-1
+5304,vicar,vicar,train,1
+5305,vicious,vicious,train,3
+5306,victim,victim,train,4
+5307,victory,victory,train,4
+5308,video,video,train,3
+5309,vigilance,vigilance,train,3
+5310,vigilant,vigilant,train,1
+5311,vigorous,vigorous,train,4
+5312,vigour,vigour,train,4
+5313,vile,vile,train,0
+5314,village,village,test,-1
+5315,vinegar,vinegar,train,2
+5316,viola,viola,train,3
+5317,violate,violate,train,3
+5318,violation,violation,train,2
+5319,violence,violence,train,2
+5320,violent,violent,train,3
+5321,violet,violet,train,2
+5322,violin,violin,train,0
+5323,virgin,virgin,train,1
+5324,virile,virile,train,3
+5325,virtue,virtue,train,2
+5326,virtuous,virtuous,test,-1
+5327,virus,virus,test,-1
+5328,visa,visa,train,3
+5329,vision,vision,train,0
+5330,vision (dream),vision,train,0
+5331,vision (sight),vision,train,1
+5332,visit,visit,train,1
+5333,vitamin,vitamin,train,0
+5334,vivid,vivid,train,4
+5335,vocation,vocation,train,4
+5336,vodka,vodka,train,4
+5337,voice,voice,train,1
+5338,void,void,train,1
+5339,volcano,volcano,train,0
+5340,vole,vole,test,-1
+5341,volume,volume,train,2
+5342,volume (amount),volume,train,2
+5343,volume (loudness),volume,train,0
+5344,voluminous,voluminous,train,2
+5345,vomit,vomit,train,1
+5346,vote,vote,train,1
+5347,voter,voter,train,3
+5348,vow,vow,train,1
+5349,vowel,vowel,train,4
+5350,vows,vows,train,0
+5351,voyage,voyage,train,0
+5352,voyager,voyager,train,4
+5353,vulgar,vulgar,train,4
+5354,vulture,vulture,train,2
+5355,wagon,wagon,train,0
+5356,waist,waist,test,-1
+5357,waistcoat,waistcoat,train,2
+5358,wait,wait,train,4
+5359,waiter,waiter,train,1
+5360,waitress,waitress,train,0
+5361,wake,wake,train,2
+5362,wake (awake),wake,train,3
+5363,wake (funeral),wake,train,1
+5364,wake (ship),wake,train,1
+5365,wall,wall,train,1
+5366,wallet,wallet,train,1
+5367,walnut,walnut,train,2
+5368,walrus,walrus,train,4
+5369,waltz,waltz,train,3
+5370,wand,wand,train,0
+5371,wank,wank,train,0
+5372,wanker,wanker,train,3
+5373,war,war,train,1
+5374,warble,warble,train,2
+5375,ward,ward,train,3
+5376,ward (child),ward,test,-1
+5377,ward (hospital),ward,test,-1
+5378,wardrobe,wardrobe,test,-1
+5379,warehouse,warehouse,train,1
+5380,warm,warm,test,-1
+5381,warmth,warmth,train,1
+5382,warn,warn,train,1
+5383,warning,warning,train,4
+5384,warrant,warrant,train,1
+5385,warrant (justify),warrant,train,2
+5386,warrant (search),warrant,train,3
+5387,wart,wart,test,-1
+5388,wasp,wasp,train,1
+5389,waste,waste,train,0
+5390,wasteful,wasteful,train,4
+5391,watch,watch,train,3
+5392,watch (look),watch,test,-1
+5393,watch (wrist),watch,train,4
+5394,water,water,train,1
+5395,waterfall,waterfall,train,1
+5396,wave,wave,train,0
+5397,wave (gesture),wave,train,0
+5398,wave (water),wave,train,2
+5399,weak,weak,train,4
+5400,weakness,weakness,train,1
+5401,wealth,wealth,train,0
+5402,wealthy,wealthy,test,-1
+5403,weapon,weapon,train,0
+5404,weary,weary,train,4
+5405,weasel,weasel,train,4
+5406,weave,weave,test,-1
+5407,web,web,test,-1
+5408,web (internet),web,train,2
+5409,web (spider),web,train,2
+5410,wed,wed,train,2
+5411,wedding,wedding,train,3
+5412,wee,wee,train,3
+5413,week,week,train,1
+5414,weekend,weekend,train,0
+5415,weigh,weigh,train,4
+5416,weight,weight,test,-1
+5417,weird,weird,train,1
+5418,weirdo,weirdo,test,-1
+5419,welcome,welcome,train,1
+5420,welfare,welfare,train,4
+5421,well,well,test,-1
+5422,well (healthy),well,train,1
+5423,well (water),well,train,0
+5424,wench,wench,train,1
+5425,whale,whale,train,1
+5426,whalebone,whalebone,test,-1
+5427,wharf,wharf,train,2
+5428,wheat,wheat,test,-1
+5429,wheel,wheel,train,2
+5430,wheelbarrow,wheelbarrow,train,2
+5431,which,which,train,4
+5432,whiff,whiff,test,-1
+5433,whimper,whimper,test,-1
+5434,whine,whine,test,-1
+5435,whip,whip,test,-1
+5436,whisker,whisker,train,1
+5437,whisky,whisky,train,3
+5438,whisper,whisper,train,3
+5439,whistle,whistle,train,0
+5440,white,white,train,3
+5441,whole,whole,test,-1
+5442,wholesale,wholesale,train,1
+5443,wholesaler,wholesaler,train,3
+5444,whore,whore,train,4
+5445,wicked,wicked,test,-1
+5446,wife,wife,train,1
+5447,wiggle,wiggle,train,0
+5448,wigwam,wigwam,train,3
+5449,wild,wild,train,3
+5450,wildebeest,wildebeest,test,-1
+5451,wilderness,wilderness,train,3
+5452,wilds,wilds,test,-1
+5453,wilt,wilt,test,-1
+5454,win,win,train,4
+5455,wind,wind,train,2
+5456,wind (breeze),wind,test,-1
+5457,wind (wrap around),wind,train,2
+5458,windmill,windmill,test,-1
+5459,window,window,train,0
+5460,wine,wine,train,2
+5461,wing,wing,train,0
+5462,wing (building),wing,train,2
+5463,wing (improvise),wing,train,3
+5464,wing (plane),wing,test,-1
+5465,wink,wink,train,4
+5466,winner,winner,train,3
+5467,winter,winter,train,2
+5468,wiped,wiped,train,1
+5469,wire,wire,test,-1
+5470,wired,wired,train,3
+5471,wired (electric),wired,train,4
+5472,wired (hyper),wired,train,0
+5473,wisdom,wisdom,train,3
+5474,wise,wise,train,1
+5475,wish,wish,train,3
+5476,wistful,wistful,train,4
+5477,wit,wit,train,1
+5478,witch,witch,train,4
+5479,withdraw,withdraw,train,2
+5480,wither,wither,train,2
+5481,witty,witty,train,3
+5482,wizard,wizard,train,3
+5483,woe,woe,train,2
+5484,wolf,wolf,train,0
+5485,woman,woman,train,2
+5486,womb,womb,train,4
+5487,women,women,test,-1
+5488,wonder,wonder,train,0
+5489,wonderful,wonderful,train,2
+5490,wonky,wonky,train,2
+5491,wood,wood,train,3
+5492,wood (forest),wood,train,4
+5493,wood (lumber),wood,train,3
+5494,woods,woods,train,4
+5495,wool,wool,train,4
+5496,word,word,train,2
+5497,words,words,train,1
+5498,work,work,train,3
+5499,workhouse,workhouse,train,4
+5500,world,world,train,1
+5501,worm,worm,train,4
+5502,worn,worn,train,3
+5503,worried,worried,train,3
+5504,worry,worry,test,-1
+5505,worse,worse,test,-1
+5506,worship,worship,train,3
+5507,worst,worst,train,0
+5508,worth,worth,test,-1
+5509,worthy,worthy,train,0
+5510,wound,wound,train,2
+5511,wound (cut),wound,train,0
+5512,wound (wrap around),wound,test,-1
+5513,wrap,wrap,train,1
+5514,wrapper,wrapper,train,1
+5515,wrath,wrath,test,-1
+5516,wreck,wreck,train,2
+5517,wrench,wrench,train,0
+5518,wrestle,wrestle,train,3
+5519,wrestler,wrestler,train,3
+5520,wrestling,wrestling,train,2
+5521,wrist,wrist,train,2
+5522,write,write,test,-1
+5523,writer,writer,test,-1
+5524,wrong,wrong,test,-1
+5525,yacht,yacht,train,2
+5526,yak,yak,train,3
+5527,yak (animal),yak,train,3
+5528,yak (gab),yak,train,2
+5529,yard,yard,train,3
+5530,yard (distance),yard,train,3
+5531,yard (lawn),yard,train,3
+5532,yarn,yarn,train,4
+5533,yarn (fabric),yarn,train,4
+5534,yarn (tale),yarn,train,0
+5535,yeast,yeast,train,0
+5536,yellow,yellow,train,3
+5537,yeti,yeti,test,-1
+5538,yield,yield,train,2
+5539,yo-yo,yo-yo,test,-1
+5540,yoga,yoga,train,3
+5541,yolk,yolk,train,4
+5542,young,young,train,0
+5543,youth,youth,train,4
+5544,youthful,youthful,train,2
+5545,zeal,zeal,train,3
+5546,zebra,zebra,test,-1
+5547,zephyr,zephyr,test,-1
+5548,zeppelin,zeppelin,train,1
+5549,zero,zero,test,-1
+5550,zest,zest,train,0
+5551,zoo,zoo,train,0
+5552,zoology,zoology,train,0

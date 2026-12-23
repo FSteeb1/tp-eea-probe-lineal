@@ -1,0 +1,13 @@
+{
+  "modelo": "unsloth/gemma-3-4b-it",
+  "revision": null,
+  "transformers": "5.22.1",
+  "dimension": "VAL",
+  "puntos": 9,
+  "n_palabras": 5553,
+  "n_capas": 35,
+  "dim_vector": 2560,
+  "ejemplo_consigna": "In this task, you will rate words on a scale that assesses one aspect of word meaning.\nSometimes words have more than one meaning – for example, the word “nail” has one meaning related to fingers and one related to hammers. In such cases, we will display the word in one of its meanings – “nail (finger)” or “nail (hammer)” – or just by itself as “nail”. Please rate these words according to your first impression.\nIt may sometimes be difficult to rate a word on a given scale. For example, the word “desk” might be difficult to categorise as either being a masculine or feminine thing. Likewise, the word “amusing” might be difficult to categorise as something that is big or small. When you are faced with such difficult decisions, please respond as best as you can without thinking too deeply – go with your intuitions.\n\nValence is a measure of value or worth. A word is POSITIVE if it represents something considered good, whereas a word is NEGATIVE if it represents something considered bad.\nPlease indicate the valence of each word on a scale of VERY NEGATIVE to VERY POSITIVE, with the midpoint representing NEUTRAL.\n\nIn your ratings, please note the following: there are no correct or incorrect answers – each person will have differing opinions; trust your intuitions – do not spend a long time thinking about each word as your initial reaction is often the most accurate; and try to use the whole range of the scale.\n\nScale (1 to 9): 1 = VERY NEGATIVE, 5 = NEUTRAL, 9 = VERY POSITIVE\n\nAnswer with a single number from 1 to 9.\n\nWord: <WORD>",
+  "activaciones": "activaciones_ultimo.npy: [palabra, capa, vector] float32; capa 0 = embeddings; último token de la palabra completa, incluida la aclaración entre paréntesis",
+  "fecha": "2026-11-04T23:16"
+}

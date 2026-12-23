@@ -1,0 +1,13 @@
+{
+  "modelo": "unsloth/gemma-3-4b-it",
+  "revision": null,
+  "transformers": "5.22.1",
+  "dimension": "DOM",
+  "puntos": 9,
+  "n_palabras": 5553,
+  "n_capas": 35,
+  "dim_vector": 2560,
+  "ejemplo_consigna": "What is the meaning of the word <WORD>?",
+  "activaciones": "activaciones_ultimo.npy: [palabra, capa, vector] float32; capa 0 = embeddings; último token de la palabra completa, incluida la aclaración entre paréntesis",
+  "fecha": "2026-11-05T18:56"
+}

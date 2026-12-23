@@ -1,0 +1,19 @@
+# Versiones fijas: las del entorno local (Python 3.9.6) donde corrieron los scripts de
+# codigo/figuras_castellano/ y codigo/analisis_residuos/error_compartido_ruido.py.
+numpy==2.0.2
+pandas==2.3.3
+matplotlib==3.9.4
+scipy==1.13.1
+
+# Versiones mínimas: sofiallav2.ipynb y los notebooks de residuos se corrieron en Google Colab
+# (noviembre de 2026) y no declaran versiones. En el entorno local había scikit-learn 1.6.1 y
+# torch 2.8.0 (CPU), pero no consta que se hayan usado para estos resultados.
+scikit-learn>=1.5
+statsmodels>=0.14
+torch>=2.4          # solo para sofiallav2.ipynb (ridge en GPU)
+jupyter             # para correr los notebooks fuera de Colab
+
+# Solo para extraer activaciones de Gemma (Colab, GPU).
+# La versión de transformers figura en los info.json de resultados/:
+# transformers==5.22.1
+# accelerate
